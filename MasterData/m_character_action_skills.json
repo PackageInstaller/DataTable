@@ -1,0 +1,1283 @@
+[
+  {
+    "id": 1100001000,
+    "m_character_id": 1100001,
+    "trigger_type": 20,
+    "name": "粉骨砕身",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【2】付与"
+  },
+  {
+    "id": 1100001001,
+    "m_character_id": 1100001,
+    "trigger_type": 30,
+    "name": "粉骨砕身",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1100002000,
+    "m_character_id": 1100002,
+    "trigger_type": 20,
+    "name": "大地の御加護",
+    "description": "HPが最も低い味方を中心とした範囲内にいる味方全体に自身の最大HP【{[PRJCTL.THROW.RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1100002001,
+    "m_character_id": 1100002,
+    "trigger_type": 30,
+    "name": "大地の御加護",
+    "description": "さらに自身に紋章：情熱を【3】付与 / 紋章：情熱が5以上のとき、対象に自身の最大HP【{[PRJCTL.THROW.ZEAL.BARRIER.RATE]}】分のバリア【15秒】を付与"
+  },
+  {
+    "id": 1100003000,
+    "m_character_id": 1100003,
+    "trigger_type": 20,
+    "name": "ライトニングアッパー",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1100003001,
+    "m_character_id": 1100003,
+    "trigger_type": 30,
+    "name": "ライトニングアッパー",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_FIRST_PERCENT]}】上昇"
+  },
+  {
+    "id": 1100004000,
+    "m_character_id": 1100004,
+    "trigger_type": 20,
+    "name": "龍神の怒り",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【2】付与"
+  },
+  {
+    "id": 1100004001,
+    "m_character_id": 1100004,
+    "trigger_type": 30,
+    "name": "龍神の怒り",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[PRJCTL.THROW.IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】上昇"
+  },
+  {
+    "id": 1100005000,
+    "m_character_id": 1100005,
+    "trigger_type": 20,
+    "name": "アローレイン",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【3HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1100005001,
+    "m_character_id": 1100005,
+    "trigger_type": 30,
+    "name": "アローレイン",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[PRJCTL.THROW.IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】上昇"
+  },
+  {
+    "id": 1100006000,
+    "m_character_id": 1100006,
+    "trigger_type": 20,
+    "name": "清泉の癒し",
+    "description": "HP割合が最も低い味方1体に通常回復の【{[RECOVER.HEAL_PERCENT]}】回復 / 会心率UP【{[CRITICALUP.FIXED_PERCENT]} / 10秒】を付与"
+  },
+  {
+    "id": 1100006001,
+    "m_character_id": 1100006,
+    "trigger_type": 30,
+    "name": "清泉の癒し",
+    "description": "会心率UPが【{[CRITICALUP.FIXED_PERCENT]} / 15秒】に変化 / 紋章：情熱が5以上のとき、自身に攻撃力UP【{[ZEAL.ATTACKUP.RATE_PERCENT]} / 永続】を付与"
+  },
+  {
+    "id": 1100007000,
+    "m_character_id": 1100007,
+    "trigger_type": 20,
+    "name": "私刑執行",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1100007001,
+    "m_character_id": 1100007,
+    "trigger_type": 30,
+    "name": "私刑執行",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、自身に攻撃力UP【{[ZEAL.ATTACKUP.RATE_PERCENT]} / 永続】を付与"
+  },
+  {
+    "id": 1100008000,
+    "m_character_id": 1100008,
+    "trigger_type": 20,
+    "name": "ガチ恋エール",
+    "description": "味方フロントからランダム1体に会心率UP【{[PRJCTL.THROW.CRITICALUP.FIXED_PERCENT]} / 10秒】を付与"
+  },
+  {
+    "id": 1100008001,
+    "m_character_id": 1100008,
+    "trigger_type": 30,
+    "name": "ガチ恋エール",
+    "description": "紋章：衝撃を5消費し、味方フロント全体に会心ダメージ倍率UP【{[PRJCTL.THROW.IMPACT.CRITICALDAMAGERATEUP.FIXED_PERCENT]}/ 10秒】を付与"
+  },
+  {
+    "id": 1100009000,
+    "m_character_id": 1100009,
+    "trigger_type": 20,
+    "name": "お手製爆弾",
+    "description": "最も近い敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 防御力DOWN【{[PRJCTL.LAND.DEFENCEDOWN.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1100009001,
+    "m_character_id": 1100009,
+    "trigger_type": 30,
+    "name": "お手製爆弾",
+    "description": "自身に紋章：情熱を【3】付与 / 紋章：情熱が5以上のとき、火・水・土属性の味方フロント全体に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1100010000,
+    "m_character_id": 1100010,
+    "trigger_type": 20,
+    "name": "霊符解放",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1100010001,
+    "m_character_id": 1100010,
+    "trigger_type": 30,
+    "name": "霊符解放",
+    "description": "紋章：衝撃を5消費し、自身に最大HP【{[IMPACT.RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1100011000,
+    "m_character_id": 1100011,
+    "trigger_type": 20,
+    "name": "エクスプロージョンバレット",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1100011001,
+    "m_character_id": 1100011,
+    "trigger_type": 30,
+    "name": "エクスプロージョンバレット",
+    "description": "自身に紋章：情熱を【3】付与 / 紋章：情熱が5以上のとき、対象に炎上【{[ZEAL.ABNORMAL.DURATION]秒} / 成功率:50%】を付与"
+  },
+  {
+    "id": 1100012000,
+    "m_character_id": 1100012,
+    "trigger_type": 20,
+    "name": "ターゲット・ロックオン",
+    "description": "最も遠い敵1体に【1HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1100012001,
+    "m_character_id": 1100012,
+    "trigger_type": 30,
+    "name": "ターゲット・ロックオン",
+    "description": "ダメージ倍率が【{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、防御力DOWN【15% / {[PRJCTL.THROW.ZEAL .DEFENCEDOWN.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1100013000,
+    "m_character_id": 1100013,
+    "trigger_type": 20,
+    "name": "スパーキング・スラッシュ",
+    "description": "自身の前方範囲内にいる敵全体に【10HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身にスキルチャージ効率UP【10% / 15秒】を付与"
+  },
+  {
+    "id": 1100013001,
+    "m_character_id": 1100013,
+    "trigger_type": 30,
+    "name": "スパーキング・スラッシュ",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、自身のスキルを【{[ZEAL.SKILL_CHARGE.CHARGE_VALUE]}】チャージ"
+  },
+  {
+    "id": 1100014000,
+    "m_character_id": 1100014,
+    "trigger_type": 20,
+    "name": "百花繚乱",
+    "description": "自身に最大HP【10%】分の回復 / 最も近い敵1体に【6HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1100014001,
+    "m_character_id": 1100014,
+    "trigger_type": 30,
+    "name": "百花繚乱",
+    "description": "最大HP【{[RECOVER.HEAL_PERCENT]}】分の回復に変化"
+  },
+  {
+    "id": 1100015000,
+    "m_character_id": 1100015,
+    "trigger_type": 20,
+    "name": "ガーディアン・クリスタル",
+    "description": "味方フロント全体に防御力UP【{[DEFENCEUP.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1100015001,
+    "m_character_id": 1100015,
+    "trigger_type": 30,
+    "name": "ガーディアン・クリスタル",
+    "description": "紋章：衝撃を5消費し、光・闇・無属性の味方フロント全体に紋章：衝撃を【2】付与"
+  },
+  {
+    "id": 1100016000,
+    "m_character_id": 1100016,
+    "trigger_type": 20,
+    "name": "アイスワークス",
+    "description": "最もHPが高い敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【5】付与 / 凍結【10秒 / 成功率:50%】を付与"
+  },
+  {
+    "id": 1100016001,
+    "m_character_id": 1100016,
+    "trigger_type": 30,
+    "name": "アイスワークス",
+    "description": "凍結が【15秒 / 成功率:50%】に変化"
+  },
+  {
+    "id": 1200001000,
+    "m_character_id": 1200001,
+    "trigger_type": 20,
+    "name": "セレスティアルスラッシュ",
+    "description": "最もHPが高い敵1体に【6HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200001001,
+    "m_character_id": 1200001,
+    "trigger_type": 30,
+    "name": "セレスティアルスラッシュ",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1200002000,
+    "m_character_id": 1200002,
+    "trigger_type": 20,
+    "name": "ファイアボール",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200002001,
+    "m_character_id": 1200002,
+    "trigger_type": 30,
+    "name": "ファイアボール",
+    "description": "さらに自身に紋章：情熱を【3】付与 / 攻撃力UP【10% / {[ATTACKUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1200003000,
+    "m_character_id": 1200003,
+    "trigger_type": 20,
+    "name": "ヒールポーション",
+    "description": "HPが最も低い味方を中心とした範囲内にいる味方全体に通常回復の【{[PRJCTL.AOE.RECOVER.HEAL_PERCENT]}】回復 / 自身に紋章：情熱を【2】付与"
+  },
+  {
+    "id": 1200003001,
+    "m_character_id": 1200003,
+    "trigger_type": 30,
+    "name": "ヒールポーション",
+    "description": "回復倍率が【{[PRJCTL.AOE.RECOVER.HEAL_PERCENT]}】に変化 / 対象の火・水・土属性の味方全体に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1200004000,
+    "m_character_id": 1200004,
+    "trigger_type": 20,
+    "name": "スモークバースト",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.AOE.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【2】付与"
+  },
+  {
+    "id": 1200004001,
+    "m_character_id": 1200004,
+    "trigger_type": 30,
+    "name": "スモークバースト",
+    "description": "紋章：衝撃を5消費し、対象に防御力DOWN【{[IMPACTSUCCEED.PRJCTL.AOE.DEFENCEDOWN.RATE_PERCENT]} / 20秒】を付与"
+  },
+  {
+    "id": 1200005000,
+    "m_character_id": 1200005,
+    "trigger_type": 20,
+    "name": "魅惑の矢",
+    "description": "最もHP割合が高い敵1体に【1HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 魅了【{[PRJCTL.THROW.ABNORMAL.DURATION]秒} / 成功率:50%】を付与"
+  },
+  {
+    "id": 1200005001,
+    "m_character_id": 1200005,
+    "trigger_type": 30,
+    "name": "魅惑の矢",
+    "description": "魅了の付与秒数が【{[PRJCTL.THROW.ABNORMAL.DURATION]秒}】に変化 / 紋章：衝撃を5消費し、ダメージ倍率が【{[PRJCTL.THROW.IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1200006000,
+    "m_character_id": 1200006,
+    "trigger_type": 20,
+    "name": "水の型・逆袈裟",
+    "description": "最も近い敵1体に【4HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200006001,
+    "m_character_id": 1200006,
+    "trigger_type": 30,
+    "name": "水の型・逆袈裟",
+    "description": "さらに防御力DOWN【{[DEFENCEDOWN.RATE_PERCENT]} / 15秒】を付与 / ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、自身に最大HP【{[ZEAL.RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1200008000,
+    "m_character_id": 1200008,
+    "trigger_type": 20,
+    "name": "雷閃",
+    "description": "ランダムな敵1体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT:1]}】ダメージを与える攻撃を3回行う"
+  },
+  {
+    "id": 1200008001,
+    "m_character_id": 1200008,
+    "trigger_type": 30,
+    "name": "雷閃",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT:1]}】に変化 / 紋章：衝撃を5消費し、攻撃ごとに麻痺【10秒 / 成功率:{[IMPACTSUCCEED.ABNORMAL.APPLY_PROBABILITY:1]}】を付与"
+  },
+  {
+    "id": 1200009000,
+    "m_character_id": 1200009,
+    "trigger_type": 20,
+    "name": "未設定",
+    "description": "未設定"
+  },
+  {
+    "id": 1200010000,
+    "m_character_id": 1200010,
+    "trigger_type": 20,
+    "name": "大地の穿牙",
+    "description": "最も近い敵1体に【4HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1200010001,
+    "m_character_id": 1200010,
+    "trigger_type": 30,
+    "name": "大地の穿牙",
+    "description": "ダメージ倍率が【{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、火・水・土属性の味方フロント・バック全体に自身の最大HP【5%】分のバリア【{[ZEAL.BARRIER.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1200011000,
+    "m_character_id": 1200011,
+    "trigger_type": 20,
+    "name": "聖女の祈り",
+    "description": "味方全体に自身の最大HP【{[RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1200011001,
+    "m_character_id": 1200011,
+    "trigger_type": 30,
+    "name": "聖女の祈り",
+    "description": "紋章：衝撃を5消費し、さらに自身の最大HP【{[IMPACT.RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1200012000,
+    "m_character_id": 1200012,
+    "trigger_type": 20,
+    "name": "瞬きの死",
+    "description": "最も近い敵1体に【4HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200012001,
+    "m_character_id": 1200012,
+    "trigger_type": 30,
+    "name": "瞬きの死",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：衝撃を5消費し、防御力DOWN【{[IMPACT.DEFENCEDOWN.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1200013000,
+    "m_character_id": 1200013,
+    "trigger_type": 20,
+    "name": "魔眼の一突き",
+    "description": "最も近い敵1体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200013001,
+    "m_character_id": 1200013,
+    "trigger_type": 30,
+    "name": "魔眼の一突き",
+    "description": "さらに自身に挑発【25秒】を付与 / 紋章：衝撃を5消費し、自身に最大HP【{[IMPACT.BARRIER.RATE]}】分のバリア【15秒】を付与"
+  },
+  {
+    "id": 1200014000,
+    "m_character_id": 1200014,
+    "trigger_type": 20,
+    "name": "マジカルスモーキング",
+    "description": "味方全体に攻撃力UP【{[ATTACKUP1.RATE_PERCENT]} / 15秒】を付与 / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1200014001,
+    "m_character_id": 1200014,
+    "trigger_type": 30,
+    "name": "マジカルスモーキング",
+    "description": "さらにマナを【{[MANA_CHARGE.CHARGE_VALUE]}】チャージ"
+  },
+  {
+    "id": 1200015000,
+    "m_character_id": 1200015,
+    "trigger_type": 20,
+    "name": "バーニングナックル",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1200015001,
+    "m_character_id": 1200015,
+    "trigger_type": 30,
+    "name": "バーニングナックル",
+    "description": "さらに対象に炎上【{[ABNORMAL.DURATION]秒} / 成功率:50%】を付与"
+  },
+  {
+    "id": 1200016000,
+    "m_character_id": 1200016,
+    "trigger_type": 20,
+    "name": "ソードオブマーキス",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200016001,
+    "m_character_id": 1200016,
+    "trigger_type": 30,
+    "name": "ソードオブマーキス",
+    "description": "紋章：衝撃を5消費し、自身に防御力UP【{[IMPACTSUCCEED.DEFENCEUP.RATE_PERCENT]} / 15秒】を付与 / ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1200017000,
+    "m_character_id": 1200017,
+    "trigger_type": 20,
+    "name": "ノヴァブラスト",
+    "description": "自身の前方範囲内にいる敵全体に【15HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200017001,
+    "m_character_id": 1200017,
+    "trigger_type": 30,
+    "name": "ノヴァブラスト",
+    "description": "自身に攻撃力UP【{[ATTACKUP.RATE_PERCENT]}  / 15秒】を付与 / 紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1200018000,
+    "m_character_id": 1200018,
+    "trigger_type": 20,
+    "name": "ワイルドラッシュ",
+    "description": "最もHPが高い敵1体に【6HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1200018001,
+    "m_character_id": 1200018,
+    "trigger_type": 30,
+    "name": "ワイルドラッシュ",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、自身に会心率UP【20% / {[ZEAL.CRITICALUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1200019000,
+    "m_character_id": 1200019,
+    "trigger_type": 20,
+    "name": "冥府への使役",
+    "description": "最も遠い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ  /  石化【{[PRJCTL.LAND.ABNORMAL.DURATION]秒} / 成功率:20%】を付与"
+  },
+  {
+    "id": 1200019001,
+    "m_character_id": 1200019,
+    "trigger_type": 30,
+    "name": "冥府への使役",
+    "description": "自身に紋章：衝撃を【3】付与  /  紋章：衝撃を5消費し、石化の成功率が【{[PRJCTL.LAND.IMPACTSUCCEED.ABNORMAL.APPLY_PROBABILITY]}】に変化"
+  },
+  {
+    "id": 1300001000,
+    "m_character_id": 1300001,
+    "trigger_type": 20,
+    "name": "バーニングロンド",
+    "description": "HPが最も高い敵1体に【8HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300001001,
+    "m_character_id": 1300001,
+    "trigger_type": 30,
+    "name": "バーニングロンド",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に上昇 / 紋章：情熱が5以上のとき、自身のスキルを【{[ZEAL.SKILL_CHARGE.CHARGE_VALUE]}】チャージ"
+  },
+  {
+    "id": 1300002000,
+    "m_character_id": 1300002,
+    "trigger_type": 20,
+    "name": "一目千両桜",
+    "description": "自身の前方範囲内にいる敵全体に【9HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300002001,
+    "m_character_id": 1300002,
+    "trigger_type": 30,
+    "name": "一目千両桜",
+    "description": "さらに自身に自身の最大HP【{[BARRIER.RATE]}】分のバリア【15秒】を付与 / 紋章：情熱が5以上のとき、自身にスキルチャージ効率UP【20% / {[ZEALOVER.SKILLCHARGEQUANTITYUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1300003000,
+    "m_character_id": 1300003,
+    "trigger_type": 20,
+    "name": "シルバーバレット",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300003001,
+    "m_character_id": 1300003,
+    "trigger_type": 30,
+    "name": "シルバーバレット",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[PRJCTL.THROW.IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300004000,
+    "m_character_id": 1300004,
+    "trigger_type": 20,
+    "name": "カースドポーション",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 攻撃力DOWN【{[PRJCTL.LAND.ATTACKDOWN.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300004001,
+    "m_character_id": 1300004,
+    "trigger_type": 30,
+    "name": "カースドポーション",
+    "description": "紋章：衝撃を5消費し、対象に魅了【{[PRJCTL.LAND.IMPACTSUCCEED.ABNORMAL.DURATION]秒} / 成功率:100%】を付与"
+  },
+  {
+    "id": 1300005000,
+    "m_character_id": 1300005,
+    "trigger_type": 20,
+    "name": "ゴーストライド",
+    "description": "自身にノワール憑依【5秒】と紋章：衝撃を【1】付与 / 自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300005001,
+    "m_character_id": 1300005,
+    "trigger_type": 30,
+    "name": "ゴーストライド",
+    "description": "自身に会心ダメージ倍率UP【{[CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 15秒】を付与 / 紋章：衝撃を5消費し、ノワール憑依が【20秒】に変化 / ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300006000,
+    "m_character_id": 1300006,
+    "trigger_type": 20,
+    "name": "ドリルミサイル",
+    "description": "自身に紋章：情熱を【1】付与 / HPが最も高い敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300006001,
+    "m_character_id": 1300006,
+    "trigger_type": 30,
+    "name": "ドリルミサイル",
+    "description": "ダメージ倍率が【{[ZEALOVER.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が10以上のとき、対象に防御力DOWN【{[ZEALOVER.PRJCTL.LAND.DEFENCEDOWN.RATE_PERCENT]} / {[ZEALOVER.PRJCTL.LAND.DEFENCEDOWN.DURATION]}秒】を付与"
+  },
+  {
+    "id": 1300007000,
+    "m_character_id": 1300007,
+    "trigger_type": 20,
+    "name": "ヴァーミリオンアロー",
+    "description": "最も近い敵1体に【4HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300007001,
+    "m_character_id": 1300007,
+    "trigger_type": 30,
+    "name": "ヴァーミリオンアロー",
+    "description": "ダメージ倍率が【{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300008000,
+    "m_character_id": 1300008,
+    "trigger_type": 20,
+    "name": "レーザーガトリング",
+    "description": "自身の前方範囲内にいる敵全体に【15HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【3】付与"
+  },
+  {
+    "id": 1300008001,
+    "m_character_id": 1300008,
+    "trigger_type": 30,
+    "name": "レーザーガトリング",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300009000,
+    "m_character_id": 1300009,
+    "trigger_type": 20,
+    "name": "フロストスパイク",
+    "description": "敵1体を中心とした範囲内にいる敵全体に【2HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象に凍結【{[PRJCTL.LAND.ABNORMAL.DURATION]秒} / 成功率:50%】を付与"
+  },
+  {
+    "id": 1300009001,
+    "m_character_id": 1300009,
+    "trigger_type": 30,
+    "name": "フロストスパイク",
+    "description": "紋章：情熱が5以上のとき、凍結の付与秒数が【{[PRJCTL.LAND.ZEAL.ABNORMAL.DURATION]秒}】に変化"
+  },
+  {
+    "id": 1300010000,
+    "m_character_id": 1300010,
+    "trigger_type": 20,
+    "name": "ライトニングアロー",
+    "description": "HPが最も高い敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 麻痺【[PRJCTL.LAND.ABNORMAL.DURATION]秒/成功率:{[PRJCTL.LAND.ABNORMAL.APPLY_PROBABILITY]}】を付与"
+  },
+  {
+    "id": 1300010001,
+    "m_character_id": 1300010,
+    "trigger_type": 30,
+    "name": "ライトニングアロー",
+    "description": "自身に会心率UP【{[CRITICALUP.FIXED_PERCENT]} / 15秒】を付与 / 紋章：衝撃を10消費し、ダメージ倍率が【{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】に変化 / 麻痺の効果時間が【7秒】に変化"
+  },
+  {
+    "id": 1300011000,
+    "m_character_id": 1300011,
+    "trigger_type": 20,
+    "name": "ピコピコントロール",
+    "description": "味方バック全体にスキル与ダメージUP【{[SKILLDAMAGEUP.RATE_PERCENT]}  / 30秒】を付与 / 光・闇・無属性の味方バック全体と自身に紋章：衝撃を【3】付与"
+  },
+  {
+    "id": 1300011001,
+    "m_character_id": 1300011,
+    "trigger_type": 30,
+    "name": "ピコピコントロール",
+    "description": "さらに紋章：衝撃を5消費し、最も攻撃力の高い光・闇・無属性の味方1体に衝撃消費無効1回【永続】を付与"
+  },
+  {
+    "id": 1300012000,
+    "m_character_id": 1300012,
+    "trigger_type": 20,
+    "name": "サンダーボルト・キャリバー",
+    "description": "自身の前方範囲内にいる敵全体に【2HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【1】付与"
+  },
+  {
+    "id": 1300012001,
+    "m_character_id": 1300012,
+    "trigger_type": 30,
+    "name": "サンダーボルト・キャリバー",
+    "description": "さらに光属性の味方全体に会心率UP【{[CRITICALUP.FIXED_PERCENT]} / 15秒】を付与 / 紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化 "
+  },
+  {
+    "id": 1300013000,
+    "m_character_id": 1300013,
+    "trigger_type": 20,
+    "name": "光紡ぎのロンド",
+    "description": "光・闇・無属性の味方全体に防御力UP【{[DEFENCEUP.RATE_PERCENT]} / 25秒】と攻撃力UP【{[ATTACKUP1.RATE_PERCENT]} / 5秒】を付与"
+  },
+  {
+    "id": 1300013001,
+    "m_character_id": 1300013,
+    "trigger_type": 30,
+    "name": "光紡ぎのロンド",
+    "description": "攻撃力UPの効果時間が【10秒】に変化 / 自身に紋章：衝撃を【2】付与 / 紋章：衝撃を10消費し、光・闇・無属性の味方全体にスキル与ダメージUP【{[IMPACTSUCCESS.SKILLDAMAGEUP.RATE_PERCENT]} / 5秒】を付与"
+  },
+  {
+    "id": 1300014000,
+    "m_character_id": 1300014,
+    "trigger_type": 20,
+    "name": "カノンコール",
+    "description": "自身のパラメーターの【{[SUMMON_SERVANT.PARAM_RATIO]}】を引き継ぐ大砲を【40秒】召喚  / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300014001,
+    "m_character_id": 1300014,
+    "trigger_type": 30,
+    "name": "カノンコール",
+    "description": "紋章：情熱が5以上のとき、自身に連撃率UP【20% / {[ZEAL.ATTACKCONTINUOUSPROBABILITYUP.DURATION]}秒】を付与"
+  },
+  {
+    "id": 1300015000,
+    "m_character_id": 1300015,
+    "trigger_type": 20,
+    "name": "炎陣烈覇斬",
+    "description": "自身の前方範囲内にいる敵全体に【5HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300015001,
+    "m_character_id": 1300015,
+    "trigger_type": 30,
+    "name": "炎陣烈覇斬",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300016000,
+    "m_character_id": 1300016,
+    "trigger_type": 20,
+    "name": "水神の怒り",
+    "description": "最も近い敵1体に【11HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック【Lv5】"
+  },
+  {
+    "id": 1300016001,
+    "m_character_id": 1300016,
+    "trigger_type": 30,
+    "name": "水神の怒り",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300018000,
+    "m_character_id": 1300018,
+    "trigger_type": 20,
+    "name": "リバイブヒール",
+    "description": "味方全体に通常回復の【{[PRJCTL.THROW.RECOVER.HEAL_PERCENT]}】回復"
+  },
+  {
+    "id": 1300018001,
+    "m_character_id": 1300018,
+    "trigger_type": 30,
+    "name": "リバイブヒール",
+    "description": "自身に防御力UP【{[DEFENCEUP.RATE_PERCENT]} / 20秒】を付与 / 戦闘不能の味方がいるとき、紋章：衝撃を10消費し、ランダムな味方1体を蘇生"
+  },
+  {
+    "id": 1300019000,
+    "m_character_id": 1300019,
+    "trigger_type": 20,
+    "name": "植物召喚",
+    "description": "自身のパラメーターの【{[PRJCTL.LAND.SUMMON_SERVANT.PARAM_RATIO]}】を引き継ぐ魔法植物を【40秒】召喚"
+  },
+  {
+    "id": 1300019001,
+    "m_character_id": 1300019,
+    "trigger_type": 30,
+    "name": "植物召喚",
+    "description": "引き継ぐパラメーターが【{[PRJCTL.LAND.SUMMON_SERVANT.PARAM_RATIO]}】に変化 / 自身に紋章：情熱を【3】付与"
+  },
+  {
+    "id": 1300020000,
+    "m_character_id": 1300020,
+    "trigger_type": 20,
+    "name": "ストームワルツ",
+    "description": "前方範囲内にいる敵全体に【13HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300020001,
+    "m_character_id": 1300020,
+    "trigger_type": 30,
+    "name": "ストームワルツ",
+    "description": "さらに自身に最大HP【{[IMPACTSUCCEED.RECOVER.HEAL_PERCENT]}】分の回復 / 紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300021000,
+    "m_character_id": 1300021,
+    "trigger_type": 20,
+    "name": "スタチュー・デ・グラス",
+    "description": "自身の前方範囲内にいる敵全体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 凍結【20秒 / 成功率:60%】を付与"
+  },
+  {
+    "id": 1300021001,
+    "m_character_id": 1300021,
+    "trigger_type": 30,
+    "name": "スタチュー・デ・グラス",
+    "description": "さらに自身のパラメーターの【{[SUMMON_MIRROR.PARAM_RATIO]}】を引き継ぐ氷の彫像を【60秒】召喚"
+  },
+  {
+    "id": 1300022000,
+    "m_character_id": 1300022,
+    "trigger_type": 20,
+    "name": "ブラッド・チェイン",
+    "description": "前方範囲内にいる敵全体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に最大HPの【20%】を消費(この効果でHPは0にならない)し、自身の最大HP【{[DAMAGE_BARRIER.BARRIER_PERMILLE]}】分のバリア【30秒】を付与"
+  },
+  {
+    "id": 1300022001,
+    "m_character_id": 1300022,
+    "trigger_type": 30,
+    "name": "ブラッド・チェイン",
+    "description": "自身にスキル与ダメージUP【{[SKILLDAMAGEUP.RATE_PERCENT]}】を付与【累積 / 最大40%】 / 紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCESS.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300023000,
+    "m_character_id": 1300023,
+    "trigger_type": 20,
+    "name": "ヒールエール",
+    "description": "現在HPが最も低い味方を中心とした範囲内にいる味方全体に自身の最大HP【{[RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1300023001,
+    "m_character_id": 1300023,
+    "trigger_type": 30,
+    "name": "ヒールエール",
+    "description": "さらに光・闇・無属性の味方バック全体に紋章：衝撃を【2】付与"
+  },
+  {
+    "id": 1300024000,
+    "m_character_id": 1300024,
+    "trigger_type": 20,
+    "name": "スイートヒール",
+    "description": "味方全体に通常回復の【{[RECOVER.HEAL_PERCENT]}】分の回復 / 自身に紋章：情熱を【2】付与"
+  },
+  {
+    "id": 1300024001,
+    "m_character_id": 1300024,
+    "trigger_type": 30,
+    "name": "スイートヒール",
+    "description": "さらに味方全体の状態異常を解除 / 火・水・土属性の味方バック全体に紋章：情熱を【2】付与"
+  },
+  {
+    "id": 1300025000,
+    "m_character_id": 1300025,
+    "trigger_type": 20,
+    "name": "ロイヤル・グランドスラム",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計 {[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 攻撃力DOWN【{[ATTACKDOWN.RATE_PERCENT]} / 15秒】を付与 / ノックバック【Lv3】 / 自身に挑発【25秒】を付与"
+  },
+  {
+    "id": 1300025001,
+    "m_character_id": 1300025,
+    "trigger_type": 30,
+    "name": "ロイヤル・グランドスラム",
+    "description": "味方フロント全体に自身の最大HP【{[BARRIER.RATE]}】分のバリア【15秒】を付与 / 紋章：情熱が10以上のとき、さらに味方フロント全体に防御力UP【30% / {[ZEAL.DEFENCEUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1300026000,
+    "m_character_id": 1300026,
+    "trigger_type": 20,
+    "name": "魂魄一閃",
+    "description": "最も近い敵1体に【10HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【1】付与"
+  },
+  {
+    "id": 1300026001,
+    "m_character_id": 1300026,
+    "trigger_type": 30,
+    "name": "魂魄一閃",
+    "description": "さらに自身に与えたダメージの【{[DAMAGE_DRAIN.HEAL_RATIO:1]}】分の回復 / 紋章：衝撃を2消費し、対象に喪失【{[IMPACTSUCCEED.ABNORMAL.DURATION]秒}/ 成功率:100%】を付与"
+  },
+  {
+    "id": 1300027000,
+    "m_character_id": 1300027,
+    "trigger_type": 20,
+    "name": "スピリットサークル",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【5HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300027001,
+    "m_character_id": 1300027,
+    "trigger_type": 30,
+    "name": "スピリットサークル",
+    "description": "さらに味方フロント全体に攻撃力UP【{[ATTACKUP.RATE_PERCENT]} / 15秒】を付与 / 紋章：情熱が5以上のとき、味方フロント全体に自身の最大HP【{[ZEAL.BARRIER.RATE]}】分のバリア【15秒】を付与"
+  },
+  {
+    "id": 1300028000,
+    "m_character_id": 1300028,
+    "trigger_type": 20,
+    "name": "インペリアル・チャーム",
+    "description": "最も遠い敵を中心とした範囲内にいる敵全体に魅了【5秒 / 成功率:{[PRJCTL.LAND.ABNORMAL.APPLY_PROBABILITY]}】を付与 / 【5HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【1】付与"
+  },
+  {
+    "id": 1300028001,
+    "m_character_id": 1300028,
+    "trigger_type": 30,
+    "name": "インペリアル・チャーム",
+    "description": "光・闇・無属性の味方バック全体に魅了状態の敵に対して与ダメージUP【{[ABNORMALCHARMEDTARGETDAMAGEUP.RATE_PERCENT]} / 15秒】を付与 / 紋章：衝撃を10消費し、自身を除く光・闇・無属性の味方バック全体に会心率UP【{[IMPACTSUCCESS.CRITICALUP.FIXED_PERCENT]} / 15秒】を付与 / 魅了状態の敵に対してダメージ倍率が【{[IMPACTSUCCESS.PRJCTL.LAND.DAMAGE.ENHANCE_0.DAMAGE_PERCENT]}】上昇"
+  },
+  {
+    "id": 1300029000,
+    "m_character_id": 1300029,
+    "trigger_type": 20,
+    "name": "妖鬼炎殺撃",
+    "description": "自身の前方範囲内にいる敵全体に【2HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ "
+  },
+  {
+    "id": 1300029001,
+    "m_character_id": 1300029,
+    "trigger_type": 30,
+    "name": "妖鬼炎殺撃",
+    "description": "さらに自身に挑発【25秒】を付与 / 紋章：情熱が5以上のとき、自身に防御力UP【30% / {[ZEAL.DEFENCEUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1300030000,
+    "m_character_id": 1300030,
+    "trigger_type": 20,
+    "name": "メイドアーツ",
+    "description": "自身の前方範囲内にいる敵全体に【7HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300030001,
+    "m_character_id": 1300030,
+    "trigger_type": 30,
+    "name": "メイドアーツ",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300031000,
+    "m_character_id": 1300031,
+    "trigger_type": 20,
+    "name": "清流の祈り",
+    "description": "味方全体に通常回復の【{[RECOVER.HEAL_PERCENT]}】回復"
+  },
+  {
+    "id": 1300031001,
+    "m_character_id": 1300031,
+    "trigger_type": 30,
+    "name": "清流の祈り",
+    "description": "回復倍率が【{[RECOVER.HEAL_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、自身に攻撃力UP【{[ZEAL.ATTACKUP.RATE_PERCENT]}】を付与【累積 / 最大60%】"
+  },
+  {
+    "id": 1300032000,
+    "m_character_id": 1300032,
+    "trigger_type": 20,
+    "name": "煌打砕散",
+    "description": "味方フロント全体に会心率UP【{[CRITICALUP.FIXED_PERCENT]} / 30秒】を付与"
+  },
+  {
+    "id": 1300032001,
+    "m_character_id": 1300032,
+    "trigger_type": 30,
+    "name": "煌打砕散",
+    "description": "さらに最も攻撃力の高い火・水・土属性の味方1体に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、さらに紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300033000,
+    "m_character_id": 1300033,
+    "trigger_type": 20,
+    "name": "大自然の鎮魂歌",
+    "description": "敵全体に石化【{[ABNORMAL.DURATION]秒} / 成功率:20%】を付与"
+  },
+  {
+    "id": 1300033001,
+    "m_character_id": 1300033,
+    "trigger_type": 30,
+    "name": "大自然の鎮魂歌",
+    "description": "石化の成功率が【{[ABNORMAL.APPLY_PROBABILITY]}】に変化 / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300034000,
+    "m_character_id": 1300034,
+    "trigger_type": 20,
+    "name": "胡蝶の時雨",
+    "description": "最も近い敵を中心とした範囲内にいる敵全体に【5HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象に喪失【{[PRJCTL.LAND.ABNORMAL.DURATION]秒} / 成功率:50%】を付与"
+  },
+  {
+    "id": 1300034001,
+    "m_character_id": 1300034,
+    "trigger_type": 30,
+    "name": "胡蝶の時雨",
+    "description": "自身に会心ダメージ倍率UP【{[PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 15秒】を付与 / 紋章：衝撃を5消費し、ダメージ倍率が【{[PRJCTL.LAND.IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300035000,
+    "m_character_id": 1300035,
+    "trigger_type": 20,
+    "name": "ガチ恋♡デビルハート",
+    "description": "ランダムな敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_FIRST_PERCENT]}】ダメージ / 魅了【{[PRJCTL.LAND.ABNORMAL.DURATION:1]秒} / 成功率:50%】を付与する攻撃を4回行う"
+  },
+  {
+    "id": 1300035001,
+    "m_character_id": 1300035,
+    "trigger_type": 30,
+    "name": "ガチ恋♡デビルハート",
+    "description": "魅了の付与秒数が【{[IMPACTFAILED.PRJCTL.LAND.ABNORMAL.DURATION:1]秒}】に変化 / 紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_FIRST_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300036000,
+    "m_character_id": 1300036,
+    "trigger_type": 20,
+    "name": "レバレッジ・スパイラル",
+    "description": "自身に会心率UP【{[CRITICALUP.FIXED_PERCENT]}】を付与【累積 / 最大30%】 / 最も近い敵1体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300036001,
+    "m_character_id": 1300036,
+    "trigger_type": 30,
+    "name": "レバレッジ・スパイラル",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が5以上のとき、自身に会心ダメージ倍率UP【25% / {[ZEAL.CRITICALDAMAGERATEUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1300037000,
+    "m_character_id": 1300037,
+    "trigger_type": 20,
+    "name": "スターリーレイン",
+    "description": "自身にステラレコード【20秒】を付与 / 敵全体に【8HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300037001,
+    "m_character_id": 1300037,
+    "trigger_type": 30,
+    "name": "スターリーレイン",
+    "description": "自身のスキルを【{[SKILL_CHARGE.CHARGE_VALUE]}】チャージ  / 紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCEED.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300040000,
+    "m_character_id": 1300040,
+    "trigger_type": 20,
+    "name": "フェニックスリヴァイヴ",
+    "description": "味方全体に通常回復の【{[RECOVER.HEAL_PERCENT]}】回復 / 会心率UP【10% / 10秒】を付与"
+  },
+  {
+    "id": 1300040001,
+    "m_character_id": 1300040,
+    "trigger_type": 30,
+    "name": "フェニックスリヴァイヴ",
+    "description": "自身のスキルを【{[SKILL_CHARGE.CHARGE_VALUE]}】チャージ / 紋章：情熱が5以上のとき、 自身以外の味方全体に攻撃力UP【15% / 10秒】を付与"
+  },
+  {
+    "id": 1300041000,
+    "m_character_id": 1300041,
+    "trigger_type": 20,
+    "name": "えぇい！持ってけドロボー！",
+    "description": "味方バックからランダム2体のスキルを【{[PRJCTL.AOE.SKILL_CHARGE.CHARGE_VALUE]}】チャージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300041001,
+    "m_character_id": 1300041,
+    "trigger_type": 30,
+    "name": "えぇい！持ってけドロボー！",
+    "description": "対象が3体に変化 / 紋章：情熱が5以上のとき、対象にスキルチャージ効率UP【{[PRJCTL.AOE.ZEAL.SKILLCHARGEQUANTITYUP.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300042000,
+    "m_character_id": 1300042,
+    "trigger_type": 20,
+    "name": "狂咲のクリムゾンローズ",
+    "description": "自身の前方範囲内にいる敵全体に【7HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 魅了【5秒 / 成功率:{[ABNORMAL.APPLY_PROBABILITY]}】と防御力DOWN【{[DEFENCEDOWN.RATE_PERCENT]} / 15秒】付与"
+  },
+  {
+    "id": 1300042001,
+    "m_character_id": 1300042,
+    "trigger_type": 30,
+    "name": "狂咲のクリムゾンローズ",
+    "description": "魅了の効果時間が【{[ABNORMAL.DURATION]秒}】に変化 / 紋章：衝撃を10消費し、ダメージ倍率が【{[IMPACTSUCCESS.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300043000,
+    "m_character_id": 1300043,
+    "trigger_type": 20,
+    "name": "ビックチェーン",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 光・闇・無属性の味方全体に会心ダメージ倍率UP【{[CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 20秒】と会心率UP【{[CRITICALUP.FIXED_PERCENT]} / 20秒】を付与"
+  },
+  {
+    "id": 1300043001,
+    "m_character_id": 1300043,
+    "trigger_type": 30,
+    "name": "ビックチェーン",
+    "description": "紋章：衝撃を5消費し、ダメージ倍率が【{[IMPACTSUCCESS.DAMAGE.DAMAGE_FIRST_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300049000,
+    "m_character_id": 1300049,
+    "trigger_type": 20,
+    "name": "サマースピリット・ホエール",
+    "description": "自身の前方範囲内にいる敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック【Lv3】"
+  },
+  {
+    "id": 1300049001,
+    "m_character_id": 1300049,
+    "trigger_type": 30,
+    "name": "サマースピリット・ホエール",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化  / 自身に紋章：情熱を【2】付与 / 紋章：情熱が5以上のとき、自身にスキル与ダメージUP【20% / {[ZEALOVER.SKILLDAMAGEUP.DURATION]秒}】を付与"
+  },
+  {
+    "id": 1300050000,
+    "m_character_id": 1300050,
+    "trigger_type": 20,
+    "name": "ハイドロ・プレシジョン",
+    "description": "HPが最も高い敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 喪失耐性DOWN【15% / {[PRJCTL.LAND.ABNORMALLOSSAPPLYPROBABILITYDOWN.DURATION]秒}】を付与 / 自身に紋章：衝撃を【1】付与"
+  },
+  {
+    "id": 1300050001,
+    "m_character_id": 1300050,
+    "trigger_type": 30,
+    "name": "ハイドロ・プレシジョン",
+    "description": "対象に喪失【{[PRJCTL.LAND.ABNORMAL.DURATION]秒} / 成功率:50%】を付与 / 紋章：衝撃を5消費し、味方バック全体に喪失状態の敵に対して与ダメージUP【{[IMPACT.ABNORMALLOSSTARGETDAMAGEUP.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300051000,
+    "m_character_id": 1300051,
+    "trigger_type": 20,
+    "name": "巻貝百華",
+    "description": "HPが最も低い敵を中心とした範囲内にいる敵全体に対象に炎上【{[PRJCTL.THROW.ABNORMAL.DURATION]秒} / 成功率:50%】を付与 / 【5HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300051001,
+    "m_character_id": 1300051,
+    "trigger_type": 30,
+    "name": "巻貝百華",
+    "description": "炎上状態の敵に対してダメージ倍率が【{[PRJCTL.THROW.DAMAGE.ENHANCE_0.DAMAGE_PERCENT]}】上昇"
+  },
+  {
+    "id": 1300052000,
+    "m_character_id": 1300052,
+    "trigger_type": 20,
+    "name": "魔眼の解放",
+    "description": "HPが最も高い敵1体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 継続ダメージ【50% / 15秒】を付与 / 自身に紋章：衝撃を【1】付与"
+  },
+  {
+    "id": 1300052001,
+    "m_character_id": 1300052,
+    "trigger_type": 30,
+    "name": "魔眼の解放",
+    "description": "紋章：衝撃を5消費し、対象に攻撃力DOWN【{[IMPACT.ATTACKDOWN.RATE_PERCENT]} / 15秒】と防御力DOWN【{[IMPACT.DEFENCEDOWN.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300053000,
+    "m_character_id": 1300053,
+    "trigger_type": 20,
+    "name": "ウルトラ無敵元気スープ",
+    "description": "光・闇・無属性の味方全体に被ダメージDOWN【{[TAKENDAMAGEDOWN.FIXED_PERCENT]} / 30秒】と会心ダメージ倍率UP【{[CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 30秒】を付与"
+  },
+  {
+    "id": 1300053001,
+    "m_character_id": 1300053,
+    "trigger_type": 30,
+    "name": "ウルトラ無敵元気スープ",
+    "description": "さらに自身に最大HP【{[RECOVER.HEAL_PERCENT]}】分の回復 / 紋章：衝撃を5消費し、味方フロント全体に会心率UP【{[IMPACT.CRITICALUP.FIXED_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300054000,
+    "m_character_id": 1300054,
+    "trigger_type": 20,
+    "name": "銀嶺嵐",
+    "description": "敵全体に凍結【10秒 / 成功率:{[ABNORMAL.APPLY_PROBABILITY]}】を付与 / 水属性の味方全体に凍結状態の敵に対して与ダメージUP【{[ABNORMALFREEZETARGETDAMAGEUP.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300054001,
+    "m_character_id": 1300054,
+    "trigger_type": 30,
+    "name": "銀嶺嵐",
+    "description": "自身に氷精蝶が付与されているとき、氷精蝶を解除し、凍結状態の敵に対して与ダメージUPの効果倍率が【{[ABNORMALFREEZETARGETDAMAGEUP.RATE_PERCENT]}】に変化 / さらに水属性の味方全体に紋章：情熱を【1】付与 "
+  },
+  {
+    "id": 1300055000,
+    "m_character_id": 1300055,
+    "trigger_type": 20,
+    "name": "じゃくにくきょーしょく砲",
+    "description": "なし"
+  },
+  {
+    "id": 1300055001,
+    "m_character_id": 1300055,
+    "trigger_type": 30,
+    "name": "じゃくにくきょーしょく砲",
+    "description": "満腹度が5以上のときのみ使用可能 / 満腹度を5消費し、前方範囲内にいる敵全体に【9HIT / 合計{[TRACK.IMPACTFAILURE.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 紋章：衝撃を20消費し、ダメージ倍率が【{[TRACK.IMPACTSUCCESS.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300056000,
+    "m_character_id": 1300056,
+    "trigger_type": 20,
+    "name": "フレイムメテオ",
+    "description": "敵1体を中心とした範囲内にいる敵全体に炎上【{[PRJCTL.LAND.ABNORMAL.DURATION]秒} / 成功率:{[PRJCTL.LAND.ABNORMAL.APPLY_PROBABILITY]}】を付与 / 【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】分散ダメージ / 自身にトランスを【{[UNIT109201000TRANSCEND.GRANT_STACK_COUNT]}】付与（トランスは最大3まで）"
+  },
+  {
+    "id": 1300056001,
+    "m_character_id": 1300056,
+    "trigger_type": 30,
+    "name": "フレイムメテオ",
+    "description": "紋章：情熱が5以上のとき、炎上の付与秒数が【{[ZEALBELOW10.ZEALOVER.PRJCTL.LAND.ABNORMAL.DURATION]}秒】に変化 / 紋章：情熱が10以上のとき、ダメージ倍率が【{[ZEALOVER2.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300057000,
+    "m_character_id": 1300057,
+    "trigger_type": 20,
+    "name": "宵月輪舞",
+    "description": "味方バック全体のスキルを【{[SKILL_CHARGE.CHARGE_VALUE]}】チャージ / 自身に最大HP【{[RECOVER.HEAL_PERCENT]}】分の回復 / マナを【0.25】チャージ"
+  },
+  {
+    "id": 1300057001,
+    "m_character_id": 1300057,
+    "trigger_type": 30,
+    "name": "宵月輪舞",
+    "description": "自身と味方バック全体に防御力UP【{[DEFENCEUP.RATE_PERCENT:1]} / 15秒】を付与 / 紋章：衝撃を10消費し、自身と味方バック全体に攻撃力UP【{[IMPACT.ATTACKUP1.RATE_PERCENT:1]} / 15秒】を付与"
+  },
+  {
+    "id": 1300058000,
+    "m_character_id": 1300058,
+    "trigger_type": 20,
+    "name": "神樹の目覚め",
+    "description": "攻撃力が最も高い味方フロント・バック1体に通常回復の【50%】回復 / 対象のスキルを【{[ZEALFAILED.PRJCTL.AOE.SKILL_CHARGE.CHARGE_VALUE]}】チャージ / 攻撃力UP【{[ZEALSUCCEED.PRJCTL.AOE.ATTACKUP1.RATE_PERCENT]} / 20秒】を付与"
+  },
+  {
+    "id": 1300058001,
+    "m_character_id": 1300058,
+    "trigger_type": 30,
+    "name": "神樹の目覚め",
+    "description": "対象にスキルチャージ効率UP【{[ZEALFAILED.PRJCTL.AOE.SKILLCHARGEQUANTITYUP.RATE_PERCENT]} / 20秒】を付与 / 紋章：情熱が5以上のとき、 スキル与ダメージUP【{[ZEALSUCCEED.PRJCTL.AOE.SKILLDAMAGEUP.RATE_PERCENT]} / 20秒】を付与"
+  },
+  {
+    "id": 1300059000,
+    "m_character_id": 1300059,
+    "trigger_type": 20,
+    "name": "フランソワで迅速解決☆",
+    "description": "敵1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300059001,
+    "m_character_id": 1300059,
+    "trigger_type": 30,
+    "name": "フランソワで迅速解決☆",
+    "description": "ダメージ倍率が【{[PRJCTL.THROW.DAMAGE.DAMAGE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300060000,
+    "m_character_id": 1300060,
+    "trigger_type": 20,
+    "name": "神恩光華衝",
+    "description": "自身に与ダメージUP【{[SKILLUNIQUEACTION01_03.DAMAGEUP.FIXED_PERCENT]}】を付与【累積 / 最大20%】 /  敵1体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ                                                                        "
+  },
+  {
+    "id": 1300060001,
+    "m_character_id": 1300060,
+    "trigger_type": 30,
+    "name": "神恩光華衝",
+    "description": "味方全体に攻撃力UP【{[SKILLUNIQUEACTION01_03.ATTACKUP1.RATE_PERCENT]} / 15秒】を付与 / マナを【1】チャージ /  紋章：衝撃を10消費し、さらにマナを【1】チャージ"
+  },
+  {
+    "id": 1300061000,
+    "m_character_id": 1300061,
+    "trigger_type": 20,
+    "name": "アクア・テンペスト",
+    "description": "敵1体を中心とした範囲内の敵全体に【4HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 攻撃力DOWN【{[ATTACKDOWN.RATE_PERCENT]} / 12.5秒】を付与 "
+  },
+  {
+    "id": 1300061001,
+    "m_character_id": 1300061,
+    "trigger_type": 30,
+    "name": "アクア・テンペスト",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 味方全体の炎上状態を解除 / 紋章：情熱が5以上のとき、攻撃力DOWNの効果時間が【{[ZEALSUCCESS1.ATTACKDOWN.DURATION]}秒】に変化"
+  },
+  {
+    "id": 1300062000,
+    "m_character_id": 1300062,
+    "trigger_type": 20,
+    "name": "ブラック・カルテ",
+    "description": "状態異常が付与されている味方フロント・バックの最もHP割合が低い味方1体に通常回復の【{[PRJCTL.THROW.RECOVER.HEAL_PERCENT]}】の回復 / 対象の状態異常を解除 / 対象がいないとき、最もHP割合が低い味方1体に通常回復の【{[PRJCTL.THROW.RECOVER.HEAL_PERCENT]}】の回復"
+  },
+  {
+    "id": 1300062001,
+    "m_character_id": 1300062,
+    "trigger_type": 30,
+    "name": "ブラック・カルテ",
+    "description": "対象にスキル与ダメージUP【{[PRJCTL.THROW.SKILLDAMAGEUP.RATE_PERCENT]} / 20秒】を付与 / 自身に紋章：衝撃を【1】付与 / 紋章：衝撃を5消費し、対象に麻痺耐性【{[PRJCTL.THROW.ABNORMALPARALYSISRESISTPROBABILITYUP.ABNORMAL_PROBABILITY]} / 20秒】と魅了耐性【{[PRJCTL.THROW.ABNORMALCHARMEDRESISTPROBABILITYUP.ABNORMAL_PROBABILITY]} / 20秒】と喪失耐性【{[PRJCTL.THROW.ABNORMALLOSSRESISTPROBABILITYUP.ABNORMAL_PROBABILITY]} / 20秒】を付与"
+  },
+  {
+    "id": 1300063000,
+    "m_character_id": 1300063,
+    "trigger_type": 20,
+    "name": "導きの灯火の矢",
+    "description": "最も近い敵1体に【1HIT / 合計{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に会心ダメージ倍率UP【{[IMPACTFAILED.PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 会心が1回発動するまで継続】を付与"
+  },
+  {
+    "id": 1300063001,
+    "m_character_id": 1300063,
+    "trigger_type": 30,
+    "name": "導きの灯火の矢",
+    "description": "ダメージ倍率が【{[IMPACTFAILED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が10以上のとき、HPが最も低い敵を中心とした範囲内にいる敵全体にダメージを与える攻撃に変化"
+  },
+  {
+    "id": 1300064000,
+    "m_character_id": 1300064,
+    "trigger_type": 20,
+    "name": "呑めば呑むほど強くなる",
+    "description": "自身に紋章：衝撃を【1】付与 / 攻撃力UP【{[ATTACKUP1.RATE_PERCENT]}】を付与【累積 / 最大30%】 / 最も近い敵1体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300064001,
+    "m_character_id": 1300064,
+    "trigger_type": 30,
+    "name": "呑めば呑むほど強くなる",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 光・闇・無属性の味方全体に会心ダメージ倍率UP【{[CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300065000,
+    "m_character_id": 1300065,
+    "trigger_type": 20,
+    "name": "ハートビート・フェス",
+    "description": "光・闇・無属性の味方フロント・バック全体に攻撃力UP【{[ATTACKUP1.RATE_PERCENT]} / 20秒】と防御力UP【{[DEFENCEUP.RATE_PERCENT]} / 20秒】を付与 / HPが最も高い敵1体を中心とした範囲内の敵全体に【9HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300065001,
+    "m_character_id": 1300065,
+    "trigger_type": 30,
+    "name": "ハートビート・フェス",
+    "description": "参加したフォースチェインの種類に応じて効果を発動 / 紋章：衝撃を10消費し、攻撃力UPと防御力UPの効果倍率が【{[IMPACTSUCCESS.ATTACKUP1.RATE_PERCENT]}】に変化\nフロント：光・闇・無属性の味方全体に被ダメージDOWN【{[FCFRONT.TAKENDAMAGEDOWN.FIXED_PERCENT]} / 20秒】\nバック：光・闇・無属性の味方全体に会心率UP【{[FCBACK.CRITICALUP.FIXED_PERCENT]} / 20秒】\nアシスト：光・闇・無属性の味方全体に自身の最大HP【{[FCASSIST.RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1300066000,
+    "m_character_id": 1300066,
+    "trigger_type": 20,
+    "name": "ソロ・ストリーミング",
+    "description": "最も近い敵1体に【10HIT / 合計{[SUM.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300066001,
+    "m_character_id": 1300066,
+    "trigger_type": 30,
+    "name": "ソロ・ストリーミング",
+    "description": "ダメージ倍率が【{[SUM.DAMAGE.DAMAGE_PERCENT]}】に変化 /紋章：情熱が20以上で自身にブルースターが付与されているとき、ブルースターを解除し、フロントマナクリスタルに発動マナ-3【1回発動するまで継続】を付与"
+  }
+]

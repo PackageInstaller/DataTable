@@ -1,0 +1,716 @@
+[
+  {
+    "id": 100,
+    "m_recollection_quest_id": 20001001,
+    "m_enemy_id": 110200101,
+    "is_boss": 1,
+    "asset_id": "2022201"
+  },
+  {
+    "id": 101,
+    "m_recollection_quest_id": 20001001,
+    "m_enemy_id": 110200102,
+    "is_boss": 0,
+    "asset_id": "2001201"
+  },
+  {
+    "id": 102,
+    "m_recollection_quest_id": 20001001,
+    "m_enemy_id": 110200103,
+    "is_boss": 0,
+    "asset_id": "2005201"
+  },
+  {
+    "id": 103,
+    "m_recollection_quest_id": 20001001,
+    "m_enemy_id": 110200104,
+    "is_boss": 0,
+    "asset_id": "2002201"
+  },
+  {
+    "id": 104,
+    "m_recollection_quest_id": 20001001,
+    "m_enemy_id": 110200106,
+    "is_boss": 0,
+    "asset_id": "2004201"
+  },
+  {
+    "id": 105,
+    "m_recollection_quest_id": 20001001,
+    "m_enemy_id": 110200107,
+    "is_boss": 0,
+    "asset_id": "2008201"
+  },
+  {
+    "id": 200,
+    "m_recollection_quest_id": 20001002,
+    "m_enemy_id": 110400101,
+    "is_boss": 1,
+    "asset_id": "2026501"
+  },
+  {
+    "id": 201,
+    "m_recollection_quest_id": 20001002,
+    "m_enemy_id": 110400103,
+    "is_boss": 0,
+    "asset_id": "2005501"
+  },
+  {
+    "id": 202,
+    "m_recollection_quest_id": 20001002,
+    "m_enemy_id": 110400104,
+    "is_boss": 0,
+    "asset_id": "2002501"
+  },
+  {
+    "id": 203,
+    "m_recollection_quest_id": 20001002,
+    "m_enemy_id": 110400106,
+    "is_boss": 0,
+    "asset_id": "2004501"
+  },
+  {
+    "id": 204,
+    "m_recollection_quest_id": 20001002,
+    "m_enemy_id": 110400108,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 300,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600101,
+    "is_boss": 1,
+    "asset_id": "2024401"
+  },
+  {
+    "id": 301,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600103,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 302,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600104,
+    "is_boss": 0,
+    "asset_id": "2006401"
+  },
+  {
+    "id": 303,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600107,
+    "is_boss": 0,
+    "asset_id": "2001401"
+  },
+  {
+    "id": 304,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600108,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 305,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600110,
+    "is_boss": 0,
+    "asset_id": "2009401"
+  },
+  {
+    "id": 306,
+    "m_recollection_quest_id": 20001003,
+    "m_enemy_id": 110600111,
+    "is_boss": 0,
+    "asset_id": "2010401"
+  },
+  {
+    "id": 400,
+    "m_recollection_quest_id": 20001004,
+    "m_enemy_id": 110700101,
+    "is_boss": 1,
+    "asset_id": "2021102"
+  },
+  {
+    "id": 500,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800101,
+    "is_boss": 1,
+    "asset_id": "2023301"
+  },
+  {
+    "id": 501,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800102,
+    "is_boss": 0,
+    "asset_id": "2001302"
+  },
+  {
+    "id": 502,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800103,
+    "is_boss": 0,
+    "asset_id": "2001402"
+  },
+  {
+    "id": 503,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800104,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 504,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800105,
+    "is_boss": 0,
+    "asset_id": "2005401"
+  },
+  {
+    "id": 505,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800106,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 506,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800107,
+    "is_boss": 0,
+    "asset_id": "2008401"
+  },
+  {
+    "id": 507,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800108,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 508,
+    "m_recollection_quest_id": 20001005,
+    "m_enemy_id": 110800109,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 600,
+    "m_recollection_quest_id": 20001006,
+    "m_enemy_id": 110900101,
+    "is_boss": 1,
+    "asset_id": "2053001"
+  },
+  {
+    "id": 601,
+    "m_recollection_quest_id": 20001006,
+    "m_enemy_id": 110900102,
+    "is_boss": 0,
+    "asset_id": "2005001"
+  },
+  {
+    "id": 602,
+    "m_recollection_quest_id": 20001006,
+    "m_enemy_id": 110900104,
+    "is_boss": 0,
+    "asset_id": "2001202"
+  },
+  {
+    "id": 603,
+    "m_recollection_quest_id": 20001006,
+    "m_enemy_id": 110900106,
+    "is_boss": 0,
+    "asset_id": "2006001"
+  },
+  {
+    "id": 604,
+    "m_recollection_quest_id": 20001006,
+    "m_enemy_id": 110900107,
+    "is_boss": 0,
+    "asset_id": "2001201"
+  },
+  {
+    "id": 605,
+    "m_recollection_quest_id": 20001006,
+    "m_enemy_id": 110900108,
+    "is_boss": 0,
+    "asset_id": "2003001"
+  },
+  {
+    "id": 700,
+    "m_recollection_quest_id": 20002001,
+    "m_enemy_id": 120200101,
+    "is_boss": 1,
+    "asset_id": "2022201"
+  },
+  {
+    "id": 701,
+    "m_recollection_quest_id": 20002001,
+    "m_enemy_id": 120200102,
+    "is_boss": 0,
+    "asset_id": "2002201"
+  },
+  {
+    "id": 702,
+    "m_recollection_quest_id": 20002001,
+    "m_enemy_id": 120200103,
+    "is_boss": 0,
+    "asset_id": "2005201"
+  },
+  {
+    "id": 703,
+    "m_recollection_quest_id": 20002001,
+    "m_enemy_id": 120200107,
+    "is_boss": 0,
+    "asset_id": "2008201"
+  },
+  {
+    "id": 704,
+    "m_recollection_quest_id": 20002001,
+    "m_enemy_id": 120200108,
+    "is_boss": 0,
+    "asset_id": "2007201"
+  },
+  {
+    "id": 705,
+    "m_recollection_quest_id": 20002001,
+    "m_enemy_id": 120200109,
+    "is_boss": 0,
+    "asset_id": "2003201"
+  },
+  {
+    "id": 800,
+    "m_recollection_quest_id": 20002002,
+    "m_enemy_id": 120400101,
+    "is_boss": 1,
+    "asset_id": "2026501"
+  },
+  {
+    "id": 801,
+    "m_recollection_quest_id": 20002002,
+    "m_enemy_id": 120400102,
+    "is_boss": 0,
+    "asset_id": "2002501"
+  },
+  {
+    "id": 802,
+    "m_recollection_quest_id": 20002002,
+    "m_enemy_id": 120400103,
+    "is_boss": 0,
+    "asset_id": "2005501"
+  },
+  {
+    "id": 803,
+    "m_recollection_quest_id": 20002002,
+    "m_enemy_id": 120400106,
+    "is_boss": 0,
+    "asset_id": "2004501"
+  },
+  {
+    "id": 804,
+    "m_recollection_quest_id": 20002002,
+    "m_enemy_id": 120400109,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 900,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600101,
+    "is_boss": 1,
+    "asset_id": "2024401"
+  },
+  {
+    "id": 901,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600103,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 902,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600104,
+    "is_boss": 0,
+    "asset_id": "2006401"
+  },
+  {
+    "id": 903,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600107,
+    "is_boss": 0,
+    "asset_id": "2001401"
+  },
+  {
+    "id": 904,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600108,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 905,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600109,
+    "is_boss": 0,
+    "asset_id": "2009401"
+  },
+  {
+    "id": 906,
+    "m_recollection_quest_id": 20002003,
+    "m_enemy_id": 120600110,
+    "is_boss": 0,
+    "asset_id": "2010401"
+  },
+  {
+    "id": 1000,
+    "m_recollection_quest_id": 20002004,
+    "m_enemy_id": 120700101,
+    "is_boss": 1,
+    "asset_id": "2021102"
+  },
+  {
+    "id": 1100,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800101,
+    "is_boss": 1,
+    "asset_id": "2023301"
+  },
+  {
+    "id": 1101,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800102,
+    "is_boss": 0,
+    "asset_id": "2001302"
+  },
+  {
+    "id": 1102,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800103,
+    "is_boss": 0,
+    "asset_id": "2001402"
+  },
+  {
+    "id": 1103,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800104,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 1104,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800105,
+    "is_boss": 0,
+    "asset_id": "2005401"
+  },
+  {
+    "id": 1105,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800106,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 1106,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800107,
+    "is_boss": 0,
+    "asset_id": "2008401"
+  },
+  {
+    "id": 1107,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800108,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 1108,
+    "m_recollection_quest_id": 20002005,
+    "m_enemy_id": 120800109,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 1200,
+    "m_recollection_quest_id": 20002006,
+    "m_enemy_id": 120900101,
+    "is_boss": 1,
+    "asset_id": "2053001"
+  },
+  {
+    "id": 1201,
+    "m_recollection_quest_id": 20002006,
+    "m_enemy_id": 120900102,
+    "is_boss": 0,
+    "asset_id": "2005001"
+  },
+  {
+    "id": 1202,
+    "m_recollection_quest_id": 20002006,
+    "m_enemy_id": 120900104,
+    "is_boss": 0,
+    "asset_id": "2001202"
+  },
+  {
+    "id": 1203,
+    "m_recollection_quest_id": 20002006,
+    "m_enemy_id": 120900106,
+    "is_boss": 0,
+    "asset_id": "2006001"
+  },
+  {
+    "id": 1204,
+    "m_recollection_quest_id": 20002006,
+    "m_enemy_id": 120900107,
+    "is_boss": 0,
+    "asset_id": "2001201"
+  },
+  {
+    "id": 1205,
+    "m_recollection_quest_id": 20002006,
+    "m_enemy_id": 120900108,
+    "is_boss": 0,
+    "asset_id": "2003001"
+  },
+  {
+    "id": 1300,
+    "m_recollection_quest_id": 20003001,
+    "m_enemy_id": 130200101,
+    "is_boss": 1,
+    "asset_id": "2022201"
+  },
+  {
+    "id": 1301,
+    "m_recollection_quest_id": 20003001,
+    "m_enemy_id": 130200102,
+    "is_boss": 0,
+    "asset_id": "2002201"
+  },
+  {
+    "id": 1302,
+    "m_recollection_quest_id": 20003001,
+    "m_enemy_id": 130200103,
+    "is_boss": 0,
+    "asset_id": "2005201"
+  },
+  {
+    "id": 1303,
+    "m_recollection_quest_id": 20003001,
+    "m_enemy_id": 130200107,
+    "is_boss": 0,
+    "asset_id": "2008201"
+  },
+  {
+    "id": 1304,
+    "m_recollection_quest_id": 20003001,
+    "m_enemy_id": 130200108,
+    "is_boss": 0,
+    "asset_id": "2007201"
+  },
+  {
+    "id": 1305,
+    "m_recollection_quest_id": 20003001,
+    "m_enemy_id": 130200109,
+    "is_boss": 0,
+    "asset_id": "2003201"
+  },
+  {
+    "id": 1400,
+    "m_recollection_quest_id": 20003002,
+    "m_enemy_id": 130400101,
+    "is_boss": 1,
+    "asset_id": "2026501"
+  },
+  {
+    "id": 1401,
+    "m_recollection_quest_id": 20003002,
+    "m_enemy_id": 130400102,
+    "is_boss": 0,
+    "asset_id": "2002501"
+  },
+  {
+    "id": 1402,
+    "m_recollection_quest_id": 20003002,
+    "m_enemy_id": 130400103,
+    "is_boss": 0,
+    "asset_id": "2005501"
+  },
+  {
+    "id": 1403,
+    "m_recollection_quest_id": 20003002,
+    "m_enemy_id": 130400106,
+    "is_boss": 0,
+    "asset_id": "2004501"
+  },
+  {
+    "id": 1404,
+    "m_recollection_quest_id": 20003002,
+    "m_enemy_id": 130400109,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 1500,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600101,
+    "is_boss": 1,
+    "asset_id": "2024401"
+  },
+  {
+    "id": 1501,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600104,
+    "is_boss": 0,
+    "asset_id": "2006401"
+  },
+  {
+    "id": 1502,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600105,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 1503,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600107,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 1504,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600110,
+    "is_boss": 0,
+    "asset_id": "2001401"
+  },
+  {
+    "id": 1505,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600111,
+    "is_boss": 0,
+    "asset_id": "2009401"
+  },
+  {
+    "id": 1506,
+    "m_recollection_quest_id": 20003003,
+    "m_enemy_id": 130600112,
+    "is_boss": 0,
+    "asset_id": "2010401"
+  },
+  {
+    "id": 1600,
+    "m_recollection_quest_id": 20003004,
+    "m_enemy_id": 130700101,
+    "is_boss": 1,
+    "asset_id": "2021102"
+  },
+  {
+    "id": 1700,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800101,
+    "is_boss": 1,
+    "asset_id": "2023301"
+  },
+  {
+    "id": 1701,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800102,
+    "is_boss": 0,
+    "asset_id": "2001302"
+  },
+  {
+    "id": 1702,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800103,
+    "is_boss": 0,
+    "asset_id": "2001402"
+  },
+  {
+    "id": 1703,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800104,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 1704,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800105,
+    "is_boss": 0,
+    "asset_id": "2005401"
+  },
+  {
+    "id": 1705,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800106,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 1706,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800107,
+    "is_boss": 0,
+    "asset_id": "2008401"
+  },
+  {
+    "id": 1707,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800108,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 1708,
+    "m_recollection_quest_id": 20003005,
+    "m_enemy_id": 130800109,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 1800,
+    "m_recollection_quest_id": 20003006,
+    "m_enemy_id": 130900101,
+    "is_boss": 1,
+    "asset_id": "2053001"
+  },
+  {
+    "id": 1801,
+    "m_recollection_quest_id": 20003006,
+    "m_enemy_id": 130900102,
+    "is_boss": 0,
+    "asset_id": "2005001"
+  },
+  {
+    "id": 1802,
+    "m_recollection_quest_id": 20003006,
+    "m_enemy_id": 130900104,
+    "is_boss": 0,
+    "asset_id": "2001202"
+  },
+  {
+    "id": 1803,
+    "m_recollection_quest_id": 20003006,
+    "m_enemy_id": 130900106,
+    "is_boss": 0,
+    "asset_id": "2006001"
+  },
+  {
+    "id": 1804,
+    "m_recollection_quest_id": 20003006,
+    "m_enemy_id": 130900107,
+    "is_boss": 0,
+    "asset_id": "2001201"
+  },
+  {
+    "id": 1805,
+    "m_recollection_quest_id": 20003006,
+    "m_enemy_id": 130900108,
+    "is_boss": 0,
+    "asset_id": "2003001"
+  }
+]

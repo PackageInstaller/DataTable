@@ -6,8 +6,9 @@ import hmac
 import hashlib
 import urllib.parse
 import threading
+from pathlib import Path
 from queue import Queue
-from typing import Dict, Any, Optional
+from typing import Dict, Any, Optional, Union
 import requests
 import msgpack
 from Crypto.Cipher import AES
@@ -107,6 +108,43 @@ def create_secure_url(
     s = s.replace("+", "-").replace("/", "_").replace("=", "")
 
     return f"https://{host}{full_path}?s={s}&t={t}"
+
+
+def save_master_data_tables(
+    master_data: Dict[str, Any], output_dir: Union[str, Path] = "MasterData"
+) -> int:
+    """将 MasterData 按顶层表名拆分写入目标目录，并清理已不存在的旧表文件。"""
+    if not isinstance(master_data, dict):
+        raise ValueError(
+            f"MasterData 顶层结构必须为字典，实际为: {type(master_data).__name__}"
+        )
+
+    out_dir = Path(output_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    written_names = set()
+    for table_name, table_rows in master_data.items():
+        if (
+            not isinstance(table_name, str)
+            or not table_name
+            or "/" in table_name
+            or "\\" in table_name
+            or table_name in (".", "..")
+        ):
+            raise ValueError(f"非法的数据表名: {table_name!r}")
+
+        file_name = f"{table_name}.json"
+        target_path = out_dir / file_name
+        with open(target_path, "w", encoding="utf-8") as f:
+            json.dump(table_rows, f, ensure_ascii=False, indent=2)
+        written_names.add(file_name)
+
+    # 清理服务端已下线的旧表文件
+    for existing in out_dir.glob("*.json"):
+        if existing.name not in written_names:
+            existing.unlink()
+
+    return len(written_names)
 
 
 class AbyssDownloader:
@@ -268,7 +306,7 @@ class AbyssDownloader:
         return restored_db
 
     def handle_master_data(self):
-        """处理数据表下载与反序列化字段填充"""
+        """处理数据表下载、反序列化字段填充并按表拆分保存"""
         secure_url = create_secure_url(MASTER_BASE_URL, f"/{self.master_ver}", SECURE_LINK_KEY)
 
         console.print(f"[*] 正在获取 Master Data: {secure_url}")
@@ -280,14 +318,22 @@ class AbyssDownloader:
             console.print(f"[blue][*] 成功下载数据表，大小: {len(raw_data)} 字节，正在解析并补全字段名...[/blue]")
 
             master_raw_obj = msgpack.unpackb(raw_data)
-            
-            master_json_obj = self._apply_database_schema(master_raw_obj)
-            
-            output_file = "MasterData.json"
-            with open(output_file, "w", encoding="utf-8") as f:
-                json.dump(master_json_obj, f, ensure_ascii=False, indent=2)
 
-            console.print(f"[green][+] 字段补全成功！Master Data 已保存至 {output_file}[/green]")
+            master_json_obj = self._apply_database_schema(master_raw_obj)
+
+            output_dir = "MasterData"
+            table_count = save_master_data_tables(master_json_obj, output_dir)
+
+            etag = resp.headers.get("ETag", "").strip()
+            if etag.startswith("W/"):
+                etag = etag[2:]
+            etag = etag.strip().strip('"').strip()
+            if etag:
+                Path("MasterData.etag").write_text(etag, encoding="utf-8")
+
+            console.print(
+                f"[green][+] 字段补全成功！已将 {table_count} 张数据表保存至 {output_dir}/[/green]"
+            )
             return True
         except Exception as e:
             console.print(f"[red][-] 处理 Master Data 时发生错误: {e}[/red]")

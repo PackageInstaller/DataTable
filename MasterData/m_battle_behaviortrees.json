@@ -1,0 +1,407 @@
+[
+  {
+    "id": 1,
+    "bt_id": 1,
+    "bt_asset": "battle_mirror_attack_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 20
+  },
+  {
+    "id": 2,
+    "bt_id": 2,
+    "bt_asset": "battle_mirror_attack_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 47
+  },
+  {
+    "id": 3,
+    "bt_id": 3,
+    "bt_asset": "battle_mirror_attack_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 106
+  },
+  {
+    "id": 4,
+    "bt_id": 4,
+    "bt_asset": "battle_mirror_attack_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 5,
+    "bt_id": 4,
+    "bt_asset": "battle_mirror_attack_heal_1",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 6,
+    "bt_id": 5,
+    "bt_asset": "battle_mirror_attack_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 7,
+    "bt_id": 5,
+    "bt_asset": "battle_mirror_attack_heal_1",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 8,
+    "bt_id": 6,
+    "bt_asset": "battle_mirror_attack_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 9,
+    "bt_id": 6,
+    "bt_asset": "battle_mirror_attack_heal_1",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 10,
+    "bt_id": 7,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 20
+  },
+  {
+    "id": 11,
+    "bt_id": 8,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 47
+  },
+  {
+    "id": 12,
+    "bt_id": 9,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 106
+  },
+  {
+    "id": 13,
+    "bt_id": 10,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 14,
+    "bt_id": 10,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 25
+  },
+  {
+    "id": 15,
+    "bt_id": 10,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 25
+  },
+  {
+    "id": 16,
+    "bt_id": 11,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 17,
+    "bt_id": 11,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 64
+  },
+  {
+    "id": 18,
+    "bt_id": 11,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 64
+  },
+  {
+    "id": 19,
+    "bt_id": 12,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 20,
+    "bt_id": 12,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 95
+  },
+  {
+    "id": 21,
+    "bt_id": 12,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 95
+  },
+  {
+    "id": 22,
+    "bt_id": 13,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 20
+  },
+  {
+    "id": 23,
+    "bt_id": 14,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 47
+  },
+  {
+    "id": 24,
+    "bt_id": 15,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 106
+  },
+  {
+    "id": 25,
+    "bt_id": 16,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 26,
+    "bt_id": 16,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 27,
+    "bt_id": 16,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 28,
+    "bt_id": 17,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 29,
+    "bt_id": 17,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 30,
+    "bt_id": 17,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 31,
+    "bt_id": 18,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 32,
+    "bt_id": 18,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 33,
+    "bt_id": 18,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9202,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 34,
+    "bt_id": 19,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 20
+  },
+  {
+    "id": 35,
+    "bt_id": 20,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 47
+  },
+  {
+    "id": 36,
+    "bt_id": 21,
+    "bt_asset": "battle_mirror_heal_1",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 106
+  },
+  {
+    "id": 37,
+    "bt_id": 22,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 38,
+    "bt_id": 22,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 39,
+    "bt_id": 22,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 30
+  },
+  {
+    "id": 40,
+    "bt_id": 23,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 41,
+    "bt_id": 23,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 42,
+    "bt_id": 23,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 76
+  },
+  {
+    "id": 43,
+    "bt_id": 24,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 1,
+    "type": 1,
+    "mana_gem_id": 9203,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 44,
+    "bt_id": 24,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 2,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 111
+  },
+  {
+    "id": 45,
+    "bt_id": 24,
+    "bt_asset": "battle_mirror_attack_heal_2",
+    "trigger_id": 3,
+    "type": 1,
+    "mana_gem_id": 9103,
+    "mana_gem_rank": 111
+  }
+]

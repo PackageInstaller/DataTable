@@ -1,0 +1,432 @@
+[
+  {
+    "id": 1,
+    "category_name": "プレミアムガチャ",
+    "cost_content_type": 170,
+    "cost_content_id": 1,
+    "start_at": "2000-01-01 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 103,
+    "asset_id": "5000202"
+  },
+  {
+    "id": 11,
+    "category_name": "ピックアップガチャ",
+    "cost_content_type": 170,
+    "cost_content_id": 2,
+    "start_at": "2026-06-11 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 101,
+    "asset_id": "5000201"
+  },
+  {
+    "id": 21,
+    "category_name": "ルクスノヴァガチャ",
+    "cost_content_type": 170,
+    "cost_content_id": 3,
+    "start_at": "2026-09-21 13:00:00",
+    "end_at": "2026-10-05 04:59:59",
+    "display_order": 102,
+    "asset_id": "5000205"
+  },
+  {
+    "id": 22,
+    "category_name": "ルクスノヴァガチャ",
+    "cost_content_type": 170,
+    "cost_content_id": 4,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-29 11:59:59",
+    "display_order": 102,
+    "asset_id": "5000226"
+  },
+  {
+    "id": 101,
+    "category_name": "サブスクポイント交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 80004,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 400,
+    "asset_id": "5000212"
+  },
+  {
+    "id": 102,
+    "category_name": "厄災交換所",
+    "cost_content_type": 52,
+    "cost_content_id": 0,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 700,
+    "asset_id": "5000207"
+  },
+  {
+    "id": 103,
+    "category_name": "娼館交換所",
+    "cost_content_type": 51,
+    "cost_content_id": 0,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 600,
+    "asset_id": "5000208"
+  },
+  {
+    "id": 104,
+    "category_name": "【凸】純真結晶引換券(ルクスノヴァ除く)交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 80002,
+    "start_at": "2026-06-11 05:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 200,
+    "asset_id": "5000219"
+  },
+  {
+    "id": 105,
+    "category_name": "【凸】純真結晶引換券(ルクスノヴァ)交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 80003,
+    "start_at": "2026-06-11 05:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 201,
+    "asset_id": "5000220"
+  },
+  {
+    "id": 106,
+    "category_name": "フレンドポイント交換所",
+    "cost_content_type": 53,
+    "cost_content_id": 510000002,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 800,
+    "asset_id": "5000213"
+  },
+  {
+    "id": 107,
+    "category_name": "【旧】アビスシール交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 220001,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2026-10-01 04:59:59",
+    "display_order": 900,
+    "asset_id": "5000215"
+  },
+  {
+    "id": 108,
+    "category_name": "【旧】金のマテリアル交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 230003,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2026-10-01 04:59:59",
+    "display_order": 500,
+    "asset_id": "5000216"
+  },
+  {
+    "id": 109,
+    "category_name": "【旧】紫銀のマテリアル交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 230002,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2026-10-01 04:59:59",
+    "display_order": 501,
+    "asset_id": "5000217"
+  },
+  {
+    "id": 110,
+    "category_name": "【旧】銀のマテリアル交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 230001,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2026-10-01 04:59:59",
+    "display_order": 502,
+    "asset_id": "5000218"
+  },
+  {
+    "id": 111,
+    "category_name": "選べるSSRキャラボックス交換券",
+    "cost_content_type": 30,
+    "cost_content_id": 80007,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 300,
+    "asset_id": "5000221"
+  },
+  {
+    "id": 112,
+    "category_name": "ログインパス交換券",
+    "cost_content_type": 30,
+    "cost_content_id": 80008,
+    "start_at": "2026-08-22 10:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 401,
+    "asset_id": "5000223"
+  },
+  {
+    "id": 113,
+    "category_name": "【新】金のマテリアル交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 230003,
+    "start_at": "2026-10-01 05:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 500,
+    "asset_id": "5000216"
+  },
+  {
+    "id": 114,
+    "category_name": "【新】紫銀のマテリアル交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 230002,
+    "start_at": "2026-10-01 05:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 501,
+    "asset_id": "5000217"
+  },
+  {
+    "id": 115,
+    "category_name": "【新】銀のマテリアル交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 230001,
+    "start_at": "2026-10-01 05:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 502,
+    "asset_id": "5000218"
+  },
+  {
+    "id": 116,
+    "category_name": "【新】アビスシール交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 220001,
+    "start_at": "2026-10-01 05:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 900,
+    "asset_id": "5000215"
+  },
+  {
+    "id": 117,
+    "category_name": "選べるSSRキャラボックス交換券",
+    "cost_content_type": 30,
+    "cost_content_id": 80007,
+    "start_at": "2026-10-27 10:00:00",
+    "end_at": "2026-11-30 04:59:59",
+    "display_order": 299,
+    "asset_id": "5000224"
+  },
+  {
+    "id": 118,
+    "category_name": "武器スキン交換所",
+    "cost_content_type": 30,
+    "cost_content_id": 240001,
+    "start_at": "2026-11-20 13:00:00",
+    "end_at": "2038-01-01 00:00:00",
+    "display_order": 1000,
+    "asset_id": "5000225"
+  },
+  {
+    "id": 119,
+    "category_name": "ピックアップガチャチケ交換",
+    "cost_content_type": 30,
+    "cost_content_id": 170005,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-29 11:59:59",
+    "display_order": 99,
+    "asset_id": "5000227"
+  },
+  {
+    "id": 300001,
+    "category_name": "オートマタと魔術師姉妹のサプライズ",
+    "cost_content_type": 54,
+    "cost_content_id": 3000,
+    "start_at": "2026-06-13 10:00:00",
+    "end_at": "2026-06-27 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 300002,
+    "category_name": "大波乱・鬼ヶ島をプロデュース！！",
+    "cost_content_type": 54,
+    "cost_content_id": 3001,
+    "start_at": "2026-06-30 13:00:00",
+    "end_at": "2026-07-17 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 300003,
+    "category_name": "水着だらけのリゾート海岸物語",
+    "cost_content_type": 54,
+    "cost_content_id": 3002,
+    "start_at": "2026-07-31 13:00:00",
+    "end_at": "2026-08-17 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 300004,
+    "category_name": "幸福を呼ぶレストラン",
+    "cost_content_type": 54,
+    "cost_content_id": 3003,
+    "start_at": "2026-08-31 13:00:00",
+    "end_at": "2026-09-16 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 300005,
+    "category_name": "皇立ペルディオン遊園地～ツンデレ皇女と投資姫の夢～",
+    "cost_content_type": 54,
+    "cost_content_id": 3004,
+    "start_at": "2026-09-30 13:00:00",
+    "end_at": "2026-10-16 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 500001,
+    "category_name": "鏡影の回廊",
+    "cost_content_type": 54,
+    "cost_content_id": 5000,
+    "start_at": "2026-07-17 13:00:00",
+    "end_at": "2026-08-03 04:59:59",
+    "display_order": 3,
+    "asset_id": ""
+  },
+  {
+    "id": 500002,
+    "category_name": "鏡影の回廊　2回目",
+    "cost_content_type": 54,
+    "cost_content_id": 5002,
+    "start_at": "2026-08-10 13:00:00",
+    "end_at": "2026-08-27 04:59:59",
+    "display_order": 3,
+    "asset_id": ""
+  },
+  {
+    "id": 500003,
+    "category_name": "鏡影の回廊　3回目",
+    "cost_content_type": 54,
+    "cost_content_id": 5004,
+    "start_at": "2026-09-09 13:00:00",
+    "end_at": "2026-09-28 04:59:59",
+    "display_order": 3,
+    "asset_id": ""
+  },
+  {
+    "id": 500004,
+    "category_name": "鏡影の回廊　4回目",
+    "cost_content_type": 54,
+    "cost_content_id": 5006,
+    "start_at": "2026-10-09 13:00:00",
+    "end_at": "2026-10-26 04:59:59",
+    "display_order": 3,
+    "asset_id": ""
+  },
+  {
+    "id": 500005,
+    "category_name": "鏡影の回廊　5回目",
+    "cost_content_type": 54,
+    "cost_content_id": 5008,
+    "start_at": "2026-11-09 13:00:00",
+    "end_at": "2026-11-27 04:59:59",
+    "display_order": 3,
+    "asset_id": ""
+  },
+  {
+    "id": 500006,
+    "category_name": "鏡影の回廊　6回目",
+    "cost_content_type": 54,
+    "cost_content_id": 5010,
+    "start_at": "2026-11-30 13:00:00",
+    "end_at": "2026-12-17 04:59:59",
+    "display_order": 3,
+    "asset_id": ""
+  },
+  {
+    "id": 100001,
+    "category_name": "第1回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1000,
+    "start_at": "2026-06-26 10:00:00",
+    "end_at": "2026-07-07 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  },
+  {
+    "id": 100002,
+    "category_name": "第2回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1001,
+    "start_at": "2026-07-29 10:00:00",
+    "end_at": "2026-08-10 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  },
+  {
+    "id": 100003,
+    "category_name": "第3回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1002,
+    "start_at": "2026-08-14 10:00:00",
+    "end_at": "2026-08-26 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  },
+  {
+    "id": 100004,
+    "category_name": "第4回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1003,
+    "start_at": "2026-09-18 10:00:00",
+    "end_at": "2026-09-30 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  },
+  {
+    "id": 100005,
+    "category_name": "第5回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1004,
+    "start_at": "2026-10-18 10:00:00",
+    "end_at": "2026-11-02 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  },
+  {
+    "id": 300006,
+    "category_name": "ノブレス・ブートキャンプ",
+    "cost_content_type": 54,
+    "cost_content_id": 3005,
+    "start_at": "2026-10-30 13:00:00",
+    "end_at": "2026-11-16 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 300007,
+    "category_name": "ツインスター・アイドル本祭ハーフアニバーサリー",
+    "cost_content_type": 54,
+    "cost_content_id": 3006,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-28 04:59:59",
+    "display_order": 1,
+    "asset_id": ""
+  },
+  {
+    "id": 100006,
+    "category_name": "第6回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1005,
+    "start_at": "2026-11-18 10:00:00",
+    "end_at": "2026-11-30 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  },
+  {
+    "id": 100007,
+    "category_name": "第7回クリスタルハント",
+    "cost_content_type": 54,
+    "cost_content_id": 1006,
+    "start_at": "2026-12-07 10:00:00",
+    "end_at": "2026-12-20 04:59:59",
+    "display_order": 4,
+    "asset_id": ""
+  }
+]

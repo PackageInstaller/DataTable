@@ -1,0 +1,242 @@
+[
+  {
+    "id": 101,
+    "name": "第１階層",
+    "asset_id": "1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001001,2002001,2010001"
+  },
+  {
+    "id": 102,
+    "name": "第２階層",
+    "asset_id": "2000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001001,2002001,2010001"
+  },
+  {
+    "id": 103,
+    "name": "第３階層",
+    "asset_id": "3000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001201"
+  },
+  {
+    "id": 104,
+    "name": "第４階層",
+    "asset_id": "4000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001301"
+  },
+  {
+    "id": 105,
+    "name": "第５階層",
+    "asset_id": "6000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2002301"
+  },
+  {
+    "id": 106,
+    "name": "第６階層",
+    "asset_id": "5000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001401"
+  },
+  {
+    "id": 107,
+    "name": "第７階層",
+    "asset_id": "7000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001501,2001101"
+  },
+  {
+    "id": 108,
+    "name": "第８階層",
+    "asset_id": "8000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001202,2001402"
+  },
+  {
+    "id": 109,
+    "name": "第９階層",
+    "asset_id": "9000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 0,
+    "enemy_asset_ids": "2001102,2001502"
+  },
+  {
+    "id": 701,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 702,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 703,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  },
+  {
+    "id": 704,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 705,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 706,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  },
+  {
+    "id": 707,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 708,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 709,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  },
+  {
+    "id": 710,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 711,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 712,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  },
+  {
+    "id": 713,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 714,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 715,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  },
+  {
+    "id": 716,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 717,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 718,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  },
+  {
+    "id": 719,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2001501"
+  },
+  {
+    "id": 720,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2002501"
+  },
+  {
+    "id": 721,
+    "name": "イベント階層",
+    "asset_id": "Event_1000",
+    "m_idle_exploration_map_id": 1,
+    "is_outland": 1,
+    "enemy_asset_ids": "2010501"
+  }
+]

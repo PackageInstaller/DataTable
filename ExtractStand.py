@@ -1123,6 +1123,7 @@ class SpriteAtlasExtractor:
         self.bundle_dir = Path(bundle_dir).resolve() if bundle_dir else self.script_dir / "downloads"
         self.output_dir = self.script_dir / "Painting"
         self.assets_json_path = self.script_dir / "catalog.json"
+        self.master_data_dir = self.script_dir / "MasterData"
         self.master_data_path = self.script_dir / "MasterData.json"
         self.master_etag_path = self.script_dir / "MasterData.etag"
         self.hash_file = self.script_dir / "catalog.hash"
@@ -1239,14 +1240,33 @@ class SpriteAtlasExtractor:
                 return
             raise RuntimeError(f"无法获取 catalog: {e}") from e
 
+    def _has_local_master_tables(self) -> bool:
+        return (
+            (self.master_data_dir / "m_characters.json").exists()
+            and (self.master_data_dir / "m_character_skins.json").exists()
+        )
+
+    def _load_master_table(self, table_name: str) -> List[Any]:
+        table_path = self.master_data_dir / f"{table_name}.json"
+        if not table_path.exists():
+            return []
+        with open(table_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else []
+
     def ensure_master_data(self):
-        """检测远程数据表（MasterData）是否有更新，有变化则下载并重建。"""
+        """检测远程数据表（MasterData）是否有更新，有变化则下载并拆分重建。"""
         if self.downloader.update_master_data(
-            output_path=self.master_data_path,
+            output_path=self.master_data_dir,
             etag_path=self.master_etag_path,
         ):
             return
 
+        if self._has_local_master_tables():
+            console.print(
+                "[yellow][!] 数据表在线检查失败，使用本地 MasterData/ 数据表[/yellow]"
+            )
+            return
         if self.master_data_path.exists():
             console.print(
                 "[yellow][!] 数据表在线检查失败，使用本地 MasterData.json[/yellow]"
@@ -1265,16 +1285,27 @@ class SpriteAtlasExtractor:
         return atlas_name
 
     def _build_char_name_lookup(self):
-        with open(self.master_data_path, "r", encoding="utf-8") as f:
-            md = json.load(f)
+        if self._has_local_master_tables():
+            characters_data = self._load_master_table("m_characters")
+            skins_data = self._load_master_table("m_character_skins")
+        elif self.master_data_path.exists():
+            with open(self.master_data_path, "r", encoding="utf-8") as f:
+                md = json.load(f)
+            characters_data = md.get("m_characters", [])
+            skins_data = md.get("m_character_skins", [])
+        else:
+            raise FileNotFoundError(
+                f"未找到数据表目录 {self.master_data_dir} 或旧版 {self.master_data_path}"
+            )
+
         chars = {
             c["id"]: c.get("name", "")
-            for c in md.get("m_characters", [])
+            for c in characters_data
             if isinstance(c, dict) and "id" in c
         }
         self.bg_to_meta = {}
         self._char_g_codes = {}
-        for skin in md.get("m_character_skins", []):
+        for skin in skins_data:
             if not isinstance(skin, dict):
                 continue
             bg = str(skin.get("bg_asset_id") or "").strip()
@@ -2545,12 +2576,49 @@ class AbyssDownloader:
                 restored_db[table_name] = raw_table
         return restored_db
 
+    @staticmethod
+    def _save_master_data_tables(
+        master_data: Dict[str, Any], output_dir: Union[str, Path] = "MasterData"
+    ) -> int:
+        """将 MasterData 按顶层表名拆分写入目标目录，并清理已不存在的旧表文件。"""
+        if not isinstance(master_data, dict):
+            raise ValueError(
+                f"MasterData 顶层结构必须为字典，实际为: {type(master_data).__name__}"
+            )
+
+        out_dir = Path(output_dir)
+        out_dir.mkdir(parents=True, exist_ok=True)
+
+        written_names = set()
+        for table_name, table_rows in master_data.items():
+            if (
+                not isinstance(table_name, str)
+                or not table_name
+                or "/" in table_name
+                or "\\" in table_name
+                or table_name in (".", "..")
+            ):
+                raise ValueError(f"非法的数据表名: {table_name!r}")
+
+            file_name = f"{table_name}.json"
+            target_path = out_dir / file_name
+            with open(target_path, "w", encoding="utf-8") as f:
+                json.dump(table_rows, f, ensure_ascii=False, indent=2)
+            written_names.add(file_name)
+
+        # 清理服务端已下线的旧表文件
+        for existing in out_dir.glob("*.json"):
+            if existing.name not in written_names:
+                existing.unlink()
+
+        return len(written_names)
+
     def update_master_data(
         self,
-        output_path: Union[str, Path] = "MasterData.json",
+        output_path: Union[str, Path] = "MasterData",
         etag_path: Optional[Union[str, Path]] = None,
     ) -> bool:
-        """检查并更新数据表：通过版本信息 + 远程 ETag 判断是否需要重新下载。"""
+        """检查并更新数据表：通过版本信息 + 远程 ETag 判断是否需要重新下载并按表拆分保存。"""
         try:
             info = self.get_version_info()
             if not info:
@@ -2564,14 +2632,21 @@ class AbyssDownloader:
             )
 
             output_path = Path(output_path)
+            is_single_file = output_path.suffix.lower() == ".json"
             old_etag = ""
             if etag_path:
                 etag_path = Path(etag_path)
                 if etag_path.exists():
                     old_etag = etag_path.read_text(encoding="utf-8").strip()
 
+            has_local_cache = (
+                output_path.is_file()
+                if is_single_file
+                else (output_path.is_dir() and any(output_path.glob("*.json")))
+            )
+
             headers = {}
-            if old_etag and output_path.exists():
+            if old_etag and has_local_cache:
                 headers["If-None-Match"] = old_etag
 
             console.print(f"[*] 检查数据表更新: {secure_url}")
@@ -2596,24 +2671,32 @@ class AbyssDownloader:
             )
             master_raw_obj = msgpack.unpackb(raw_data)
             master_json_obj = self._apply_database_schema(master_raw_obj)
-            output_path.parent.mkdir(parents=True, exist_ok=True)
-            output_path.write_text(
-                json.dumps(master_json_obj, ensure_ascii=False, indent=2),
-                encoding="utf-8",
-            )
+            if is_single_file:
+                output_path.parent.mkdir(parents=True, exist_ok=True)
+                output_path.write_text(
+                    json.dumps(master_json_obj, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
+                saved_desc = str(output_path)
+            else:
+                table_count = self._save_master_data_tables(
+                    master_json_obj, output_path
+                )
+                saved_desc = f"{output_path}/ ({table_count} 张表)"
+
             if etag_path and etag:
                 etag_path.parent.mkdir(parents=True, exist_ok=True)
                 etag_path.write_text(etag, encoding="utf-8")
-            console.print(f"[green][+] MasterData 已保存至 {output_path}[/green]")
+            console.print(f"[green][+] MasterData 已保存至 {saved_desc}[/green]")
             return True
         except Exception as e:
             console.print(f"[red][-] 处理 Master Data 时发生错误: {e}[/red]")
             return False
 
     def handle_master_data(self):
-        """兼容旧调用：下载/更新当前目录的 MasterData.json。"""
+        """兼容旧调用：下载/更新当前目录的 MasterData/ 分表目录。"""
         return self.update_master_data(
-            output_path="MasterData.json",
+            output_path="MasterData",
             etag_path="MasterData.etag",
         )
 

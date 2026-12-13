@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "m_union_type_id": 1,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ミレスガルド勢力キャラを3人編成",
+    "party_num_summary_text": "ミレスガルド勢力【{1}人】編成中",
+    "m_supplied_item_id": 1,
+    "grade": 1,
+    "m_supplied_conditions_group_id": 1103
+  },
+  {
+    "id": 2,
+    "m_union_type_id": 1,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ミレスガルド勢力キャラを5人編成",
+    "party_num_summary_text": "ミレスガルド勢力【{1}人】編成中",
+    "m_supplied_item_id": 2,
+    "grade": 2,
+    "m_supplied_conditions_group_id": 1105
+  },
+  {
+    "id": 3,
+    "m_union_type_id": 1,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ミレスガルド勢力キャラを10人編成",
+    "party_num_summary_text": "ミレスガルド勢力【{1}人】編成中",
+    "m_supplied_item_id": 3,
+    "grade": 3,
+    "m_supplied_conditions_group_id": 1110
+  },
+  {
+    "id": 4,
+    "m_union_type_id": 2,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ペルディオン勢力キャラを3人編成",
+    "party_num_summary_text": "ペルディオン勢力【{1}人】編成",
+    "m_supplied_item_id": 4,
+    "grade": 1,
+    "m_supplied_conditions_group_id": 1203
+  },
+  {
+    "id": 5,
+    "m_union_type_id": 2,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ペルディオン勢力キャラを5人編成",
+    "party_num_summary_text": "ペルディオン勢力【{1}人】編成",
+    "m_supplied_item_id": 5,
+    "grade": 2,
+    "m_supplied_conditions_group_id": 1205
+  },
+  {
+    "id": 6,
+    "m_union_type_id": 2,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ペルディオン勢力キャラを10人編成",
+    "party_num_summary_text": "ペルディオン勢力【{1}人】編成",
+    "m_supplied_item_id": 6,
+    "grade": 3,
+    "m_supplied_conditions_group_id": 1210
+  },
+  {
+    "id": 7,
+    "m_union_type_id": 3,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "エルドラーナ勢力キャラを3人編成",
+    "party_num_summary_text": "エルドラーナ勢力【{1}人】編成",
+    "m_supplied_item_id": 7,
+    "grade": 1,
+    "m_supplied_conditions_group_id": 1303
+  },
+  {
+    "id": 8,
+    "m_union_type_id": 3,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "エルドラーナ勢力キャラを5人編成",
+    "party_num_summary_text": "エルドラーナ勢力【{1}人】編成",
+    "m_supplied_item_id": 8,
+    "grade": 2,
+    "m_supplied_conditions_group_id": 1305
+  },
+  {
+    "id": 9,
+    "m_union_type_id": 3,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "エルドラーナ勢力キャラを10人編成",
+    "party_num_summary_text": "エルドラーナ勢力【{1}人】編成",
+    "m_supplied_item_id": 9,
+    "grade": 3,
+    "m_supplied_conditions_group_id": 1310
+  },
+  {
+    "id": 10,
+    "m_union_type_id": 4,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "千国連合勢力キャラを3人編成",
+    "party_num_summary_text": "千国連合勢力【{1}人】編成",
+    "m_supplied_item_id": 10,
+    "grade": 1,
+    "m_supplied_conditions_group_id": 1403
+  },
+  {
+    "id": 11,
+    "m_union_type_id": 4,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "千国連合勢力キャラを5人編成",
+    "party_num_summary_text": "千国連合勢力【{1}人】編成",
+    "m_supplied_item_id": 11,
+    "grade": 2,
+    "m_supplied_conditions_group_id": 1405
+  },
+  {
+    "id": 12,
+    "m_union_type_id": 4,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "千国連合勢力キャラを10人編成",
+    "party_num_summary_text": "千国連合勢力【{1}人】編成",
+    "m_supplied_item_id": 12,
+    "grade": 3,
+    "m_supplied_conditions_group_id": 1410
+  },
+  {
+    "id": 13,
+    "m_union_type_id": 5,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ルクスノヴァ勢力キャラを3人編成",
+    "party_num_summary_text": "ルクスノヴァ勢力【{1}人】編成",
+    "m_supplied_item_id": 13,
+    "grade": 1,
+    "m_supplied_conditions_group_id": 1503
+  },
+  {
+    "id": 14,
+    "m_union_type_id": 5,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ルクスノヴァ勢力キャラを5人編成",
+    "party_num_summary_text": "ルクスノヴァ勢力【{1}人】編成",
+    "m_supplied_item_id": 14,
+    "grade": 2,
+    "m_supplied_conditions_group_id": 1505
+  },
+  {
+    "id": 15,
+    "m_union_type_id": 5,
+    "stage_min": 1,
+    "stage_max": 80,
+    "condition_text": "ルクスノヴァ勢力キャラを10人編成",
+    "party_num_summary_text": "ルクスノヴァ勢力【{1}人】編成",
+    "m_supplied_item_id": 15,
+    "grade": 3,
+    "m_supplied_conditions_group_id": 1510
+  }
+]
