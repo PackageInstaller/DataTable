@@ -31,7 +31,7 @@ SECURE_LINK_KEY = "ulTn7l2O7kctUTYkI0qsM9YuEnrj6isy"
 MASTER_BASE_URL = (
     "https://api.abyss-prod-r18.dotabyss.dmmgames.com/data/"
 )
-MAX_THREADS = 16
+MAX_THREADS = 128
 RETRY_COUNT = 5
 
 console = Console()
