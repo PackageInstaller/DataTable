@@ -1,0 +1,62 @@
+[
+  {
+    "ID": 766,
+    "CharId": 100109500,
+    "VersionTag": 74,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "SmallTitleStrKey": "ST:80409",
+    "TitleStrKey": "ST:272555",
+    "ContentStrKey": "ST:272559"
+  },
+  {
+    "ID": 767,
+    "CharId": 100109500,
+    "VersionTag": 74,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 20
+      }
+    ],
+    "SmallTitleStrKey": "ST:80410",
+    "TitleStrKey": "ST:272556",
+    "ContentStrKey": "ST:272560"
+  },
+  {
+    "ID": 768,
+    "CharId": 100109500,
+    "VersionTag": 74,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 40
+      }
+    ],
+    "SmallTitleStrKey": "ST:80411",
+    "TitleStrKey": "ST:272557",
+    "ContentStrKey": "ST:272561"
+  },
+  {
+    "ID": 769,
+    "CharId": 100109500,
+    "VersionTag": 74,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 60
+      }
+    ],
+    "SmallTitleStrKey": "ST:80412",
+    "TitleStrKey": "ST:272558",
+    "ContentStrKey": "ST:272562"
+  }
+]

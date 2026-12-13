@@ -1,0 +1,25 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum CliqueChallengeEventCompleteType
+{
+	[OriginalName("CliqueChallengeEventCompleteType_None")]
+	CliqueChallengeEventCompleteType_None,
+	[OriginalName("CliqueChallengeEventCompleteType_CharacterCountAndRarity")]
+	CliqueChallengeEventCompleteType_CharacterCountAndRarity,
+	[OriginalName("CliqueChallengeEventCompleteType_CharacterCountAndGenus")]
+	CliqueChallengeEventCompleteType_CharacterCountAndGenus,
+	[OriginalName("CliqueChallengeEventCompleteType_SSRCharacterCountAndCareerAndGenus")]
+	CliqueChallengeEventCompleteType_SSRCharacterCountAndCareerAndGenus,
+	[OriginalName("CliqueChallengeEventCompleteType_CharacterNotGenderAndCareerAndGenus")]
+	CliqueChallengeEventCompleteType_CharacterNotGenderAndCareerAndGenus,
+	[OriginalName("CliqueChallengeEventCompleteType_CharacterCountAndCareer1OrCareer2")]
+	CliqueChallengeEventCompleteType_CharacterCountAndCareer1OrCareer2,
+	[OriginalName("CliqueChallengeEventCompleteType_CharacterCountAndGender")]
+	CliqueChallengeEventCompleteType_CharacterCountAndGender,
+	[OriginalName("CliqueChallengeEventCompleteType_SSRCharacterCountAndCareer1OrCareer2")]
+	CliqueChallengeEventCompleteType_SSRCharacterCountAndCareer1OrCareer2,
+	[OriginalName("CliqueChallengeEventCompleteType_SSRCareer1OrSSRCareer2CharacterCount")]
+	CliqueChallengeEventCompleteType_SSRCareer1OrSSRCareer2CharacterCount
+}

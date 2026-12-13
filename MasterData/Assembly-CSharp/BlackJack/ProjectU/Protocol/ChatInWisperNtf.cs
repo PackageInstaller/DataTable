@@ -1,0 +1,215 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public sealed class ChatInWisperNtf : IMessage<ChatInWisperNtf>, IMessage, IEquatable<ChatInWisperNtf>, IDeepCloneable<ChatInWisperNtf>
+{
+	private static readonly MessageParser<ChatInWisperNtf> _parser = new MessageParser<ChatInWisperNtf>(() => new ChatInWisperNtf());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int ChatInfoFieldNumber = 1;
+
+	private ProChatInfo ChatInfo_;
+
+	public const int DestGameUserIdFieldNumber = 3;
+
+	private string DestGameUserId_ = "";
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ChatInWisperNtf> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => ChatReflection.Descriptor.MessageTypes.get_Item(17);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public ProChatInfo ChatInfo
+	{
+		get
+		{
+			return ChatInfo_;
+		}
+		set
+		{
+			ChatInfo_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public string DestGameUserId
+	{
+		get
+		{
+			return DestGameUserId_;
+		}
+		set
+		{
+			DestGameUserId_ = ProtoPreconditions.CheckNotNull(value, "value");
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public ChatInWisperNtf()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ChatInWisperNtf(ChatInWisperNtf _1)
+		: this()
+	{
+		ChatInfo_ = ((_1.ChatInfo_ != null) ? _1.ChatInfo_.Clone() : null);
+		DestGameUserId_ = _1.DestGameUserId_;
+		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ChatInWisperNtf Clone()
+	{
+		return new ChatInWisperNtf(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object _1)
+	{
+		return Equals(_1 as ChatInWisperNtf);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ChatInWisperNtf _1)
+	{
+		if (_1 == null)
+		{
+			return false;
+		}
+		if (_1 == this)
+		{
+			return true;
+		}
+		if (!object.Equals(ChatInfo, _1.ChatInfo))
+		{
+			return false;
+		}
+		if (DestGameUserId != _1.DestGameUserId)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (ChatInfo_ != null)
+		{
+			num ^= ChatInfo.GetHashCode();
+		}
+		if (DestGameUserId.Length != 0)
+		{
+			num ^= DestGameUserId.GetHashCode();
+		}
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream _1)
+	{
+		if (ChatInfo_ != null)
+		{
+			_1.WriteRawTag(10);
+			_1.WriteMessage(ChatInfo);
+		}
+		if (DestGameUserId.Length != 0)
+		{
+			_1.WriteRawTag(26);
+			_1.WriteString(DestGameUserId);
+		}
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(_1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (ChatInfo_ != null)
+		{
+			num += 1 + CodedOutputStream.ComputeMessageSize(ChatInfo);
+		}
+		if (DestGameUserId.Length != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeStringSize(DestGameUserId);
+		}
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ChatInWisperNtf _1)
+	{
+		if (_1 == null)
+		{
+			return;
+		}
+		if (_1.ChatInfo_ != null)
+		{
+			if (ChatInfo_ == null)
+			{
+				ChatInfo_ = new ProChatInfo();
+			}
+			ChatInfo.MergeFrom(_1.ChatInfo);
+		}
+		if (_1.DestGameUserId.Length != 0)
+		{
+			DestGameUserId = _1.DestGameUserId;
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream _1)
+	{
+		uint num;
+		while ((num = _1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				break;
+			case 10u:
+				if (ChatInfo_ == null)
+				{
+					ChatInfo_ = new ProChatInfo();
+				}
+				_1.ReadMessage(ChatInfo_);
+				break;
+			case 26u:
+				DestGameUserId = _1.ReadString();
+				break;
+			}
+		}
+	}
+}

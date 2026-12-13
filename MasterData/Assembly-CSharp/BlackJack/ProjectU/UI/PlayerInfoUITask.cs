@@ -1,0 +1,811 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.Scene;
+using BlackJack.BJFramework.Runtime.TaskNs;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Camp;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.TeamCamp;
+using BlackJack.ProjectU.Utility;
+using BlackJack.ProjectU.WorldMap;
+using UnityEngine;
+
+namespace BlackJack.ProjectU.UI;
+
+public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask).Name)
+{
+	public enum PlayerInfoMode
+	{
+		PlayerInfo,
+		HeadIconChange
+	}
+
+	private sealed class PlayerInfoHeadSuitSubmitContext
+	{
+		public int TargetHeadPortraitId;
+
+		public int TargetHeadFrameId;
+
+		public int TargetNameplateId;
+
+		public bool NeedSendHeadIconPart;
+
+		public bool NeedSendNameplatePart;
+
+		public bool IsHeadIconPartSucceeded;
+
+		public bool IsNameplatePartSucceeded;
+	}
+
+	private PlayerInfoMode m_curMode;
+
+	private bool m_isCloseDir;
+
+	private bool m_haveClickedCustomHeadPortrait;
+
+	private PlayerInfoUIController m_mainCtrl;
+
+	private ChangeNameUIController m_changenameCtrl;
+
+	private PlayerInfoChgHeadUIController m_headIconChgCtrl;
+
+	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[4]
+	{
+		new LayerDesc
+		{
+			m_layerName = "PlayerInfoUILayer",
+			m_layerResPath = ConstDefine.m_playerInfoUIResPath,
+			m_isUILayer = true
+		},
+		new LayerDesc
+		{
+			m_layerName = "ChangeNameUILayer",
+			m_layerResPath = ConstDefine.m_changeNameUIResPath,
+			m_isUILayer = true
+		},
+		new LayerDesc
+		{
+			m_layerName = "PlayerInfoChgHeadUILayer",
+			m_layerResPath = ConstDefine.m_playerChangeUIResPath,
+			m_isUILayer = true
+		},
+		new LayerDesc
+		{
+			m_layerName = "PlayerInfoHeadSuitBoxUILayer",
+			m_layerResPath = ConstDefine.m_playerHeadSuitUseBoxUIResPath,
+			m_isUILayer = true
+		}
+	};
+
+	private readonly UIControllerDesc[] m_uiCtrlDescArray = new UIControllerDesc[4]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "PlayerInfoUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.PlayerInfoUIController"),
+			m_ctrlName = "PlayerInfoUIController"
+		},
+		new UIControllerDesc
+		{
+			m_attachLayerName = "ChangeNameUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.ChangeNameUIController"),
+			m_ctrlName = "ChangeNameUIController"
+		},
+		new UIControllerDesc
+		{
+			m_attachLayerName = "PlayerInfoChgHeadUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.PlayerInfoChgHeadUIController"),
+			m_ctrlName = "PlayerInfoChgHeadUIController"
+		},
+		new UIControllerDesc
+		{
+			m_attachLayerName = "PlayerInfoHeadSuitBoxUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.PlayerInfoHeadSuitBoxUIController"),
+			m_ctrlName = "PlayerInfoHeadSuitBoxUIController"
+		}
+	};
+
+	private PlayerInfoHeadSuitBoxUIController m_headSuitBoxCtrl;
+
+	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
+
+	public static PlayerInfoUITask StartTask(UIIntent _1, PlayerInfoMode _1 = PlayerInfoMode.PlayerInfo, PlayerInfoHeadIconPanelType _1 = PlayerInfoHeadIconPanelType.HeadPortrait, int _1 = 0, bool _1 = false)
+	{
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PlayerInfoUITask).Name);
+		uIIntentReturnable.SetParam("PlayerInfoMode", _1);
+		uIIntentReturnable.SetParam("PlayerInfoHeadIconPanelType", _1);
+		uIIntentReturnable.SetParam("Id", _1);
+		uIIntentReturnable.SetParam("IsCloseDir", _1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is PlayerInfoUITask result))
+		{
+			Debug.LogError("start PlayerInfoUITask error! ");
+			return null;
+		}
+		return result;
+	}
+
+	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	{
+		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
+		InitPipeLineCtx(_1);
+		return base.OnStart(_1, _1);
+	}
+
+	protected override void OnStop()
+	{
+		base.OnStop();
+	}
+
+	protected override void OnPause()
+	{
+		base.OnPause();
+	}
+
+	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	{
+		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
+		InitPipeLineCtx(_1);
+		return base.OnResume(_1, _1);
+	}
+
+	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	{
+		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
+		return base.OnNewIntent(_1, _1);
+	}
+
+	protected override bool IsNeedUpdateDataCache()
+	{
+		return false;
+	}
+
+	protected override void UpdateDataCache()
+	{
+	}
+
+	protected override bool IsNeedLoadDynamicRes()
+	{
+		return true;
+	}
+
+	protected override List<string> CollectAllDynamicResForLoad()
+	{
+		List<string> result = new List<string>();
+		if (m_curMode == PlayerInfoMode.HeadIconChange)
+		{
+			foreach (KeyValuePair<int, ConfigDataHeadFrameInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHeadFrameInfo())
+			{
+				_ = item;
+			}
+		}
+		return result;
+	}
+
+	protected override void InitLayerStateOnLoadAllResCompleted()
+	{
+		base.InitLayerStateOnLoadAllResCompleted();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		AutomationInitUIControllers();
+	}
+
+	private void AutomationInitUIControllers()
+	{
+		m_mainCtrl = m_uiCtrlArray[0] as PlayerInfoUIController;
+		m_changenameCtrl = m_uiCtrlArray[1] as ChangeNameUIController;
+		m_headIconChgCtrl = m_uiCtrlArray[2] as PlayerInfoChgHeadUIController;
+		m_headSuitBoxCtrl = m_uiCtrlArray[3] as PlayerInfoHeadSuitBoxUIController;
+		if (m_mainCtrl != null)
+		{
+			m_mainCtrl.SetButtonClickListener("m_changeNameButton", OnChangeNameCb);
+			m_mainCtrl.SetButtonClickListener("m_setButton", OnSetButtonCb);
+			m_mainCtrl.SetButtonClickListener("m_signButton", OnSignButtonCb);
+			m_mainCtrl.SetButtonClickListener("m_accountChangeButton", OnAccountButtonCb);
+			m_mainCtrl.SetButtonClickListener("m_bgButton", OnCloseCb);
+			m_mainCtrl.SetButtonClickListener("m_centerButton", OnCenterButtonCb);
+			m_mainCtrl.SetButtonClickListener("m_headButton", OnHeadIconCb);
+			m_mainCtrl.SetButtonClickListener("m_colseButton", OnCloseCb);
+			m_mainCtrl.SetButtonClickListener("m_cardButton", OnCardCb);
+			m_mainCtrl.SetButtonClickListener("m_pushSettingBtn", OnPushSettingBtnCb);
+			m_mainCtrl.SetButtonClickListener("m_exchangeButton", OnExchangeBtnCb);
+			m_mainCtrl.SetButtonClickListener("m_bindButton", OnBindBtnCb);
+			m_mainCtrl.SetButtonClickListener("m_operationalNoticeBtn", OnOperationalNoticeCb);
+			m_mainCtrl.SetButtonClickListener("m_goButton", OnGoBtnCb);
+			m_mainCtrl.SetButtonClickListener("m_videoButton", OnVideoBtnCb);
+			m_mainCtrl.SetButtonClickListener("m_liveButton", OnLiveBtnCb);
+		}
+		if (m_changenameCtrl != null)
+		{
+			m_changenameCtrl.OnEventClose += ChangeNameUIController_OnClose;
+			m_changenameCtrl.OnEventChangeName += ChangeNameUIController_OnChangeName;
+		}
+		if (m_headIconChgCtrl != null)
+		{
+			m_headIconChgCtrl.EventOnClose += PlayerInfoChgHeadUIController_OnClose;
+			m_headIconChgCtrl.EventOnClickCustomHeadPortrait += OnClickCustomHeadPortrait;
+			m_headIconChgCtrl.EventOnChangeHeadPortraitAndHeadFrame += PlayerInfoUIController_OnChangeHeadPortraitAndHeadFrame;
+			m_headIconChgCtrl.EventOnChangeBattleShow += PlayerInfoUIController_OnHeadBattleShowSChg;
+			m_headIconChgCtrl.EventOnChangePet += PlayerInfoUIController_OnChangeHeadPet;
+			m_headIconChgCtrl.EventOnChangeNameplate += PlayerInfoUIController_OnChangeNameplate;
+			m_headIconChgCtrl.EventOnChangeFrameFlag += PlayerInfoUIController_OnHideFlag;
+		}
+		InitHeadSuitUIControllers();
+	}
+
+	protected override void ClearAllContextAndRes()
+	{
+		base.ClearAllContextAndRes();
+		if (m_changenameCtrl != null)
+		{
+			m_changenameCtrl.OnEventClose -= ChangeNameUIController_OnClose;
+			m_changenameCtrl.OnEventChangeName -= ChangeNameUIController_OnChangeName;
+		}
+		if (m_headIconChgCtrl != null)
+		{
+			m_headIconChgCtrl.EventOnClose -= PlayerInfoChgHeadUIController_OnClose;
+			m_headIconChgCtrl.EventOnClickCustomHeadPortrait -= OnClickCustomHeadPortrait;
+			m_headIconChgCtrl.EventOnChangeHeadPortraitAndHeadFrame -= PlayerInfoUIController_OnChangeHeadPortraitAndHeadFrame;
+			m_headIconChgCtrl.EventOnChangeBattleShow -= PlayerInfoUIController_OnHeadBattleShowSChg;
+			m_headIconChgCtrl.EventOnChangePet -= PlayerInfoUIController_OnChangeHeadPet;
+			m_headIconChgCtrl.EventOnChangeNameplate -= PlayerInfoUIController_OnChangeNameplate;
+			m_headIconChgCtrl.EventOnChangeFrameFlag -= PlayerInfoUIController_OnHideFlag;
+		}
+	}
+
+	protected override void UpdateView()
+	{
+		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
+		{
+			TianDiJourneyTrophyUITask.HaveRedMark();
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+		}
+		m_mainCtrl.UpdatePlayerInfo();
+		if (m_curMode == PlayerInfoMode.HeadIconChange)
+		{
+			ShowPlayerHeadUI();
+		}
+		ResetIntent();
+	}
+
+	protected override void PostUpdateView()
+	{
+	}
+
+	private void OnChangeNameCb(UIControllerBase _1)
+	{
+		SceneLayerBase sceneLayerBase = m_layerArray[1];
+		if (sceneLayerBase.State != SceneLayerBase.LayerState.InStack)
+		{
+			SceneManager.Instance.PushLayer(sceneLayerBase);
+		}
+		m_changenameCtrl.ShowInfo();
+	}
+
+	private void OnSetButtonCb(UIControllerBase _1)
+	{
+		PlayerSettingUITask.StartTask();
+	}
+
+	private void OnSignButtonCb(UIControllerBase _1)
+	{
+		if (UIUtility.CheckFunctionOpen(m_mainCtrl.m_signButton.gameObject))
+		{
+			SignUITask.StartTask(m_currIntent);
+		}
+	}
+
+	private void OnCardCb(UIControllerBase _1)
+	{
+		Pause();
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, string.Empty);
+	}
+
+	private void OnAccountButtonCb(UIControllerBase _1)
+	{
+		WorldMapTask.StopTask();
+		CampMapTask.StopTask();
+		TeamCampSceneTask.StopTask();
+		CaveRaidSceneTask.StopTask();
+		XuanYuanSwordMainSceneTask.StopTask();
+		CommonUITask.CleanCacheSwitchUser();
+		LoginUITask.ReturnToLoginAndSwitchUser();
+	}
+
+	private void OnCenterButtonCb(UIControllerBase _1)
+	{
+		Singleton<SDKProxy>.Instance.UserCenter();
+	}
+
+	private void OnCloseCb(UIControllerBase _1)
+	{
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		{
+			m_curMode = PlayerInfoMode.PlayerInfo;
+			Pause();
+			ReturnPrevUITask();
+		});
+	}
+
+	private void OnHeadIconCb(UIControllerBase _1)
+	{
+		m_curMode = PlayerInfoMode.HeadIconChange;
+		StartUpdatePipeLine();
+	}
+
+	private void ChangeNameUIController_OnClose()
+	{
+		SceneLayerBase sceneLayerBase = m_layerArray[1];
+		if (sceneLayerBase != null && sceneLayerBase.State == SceneLayerBase.LayerState.InStack)
+		{
+			SceneManager.Instance.PopLayer(sceneLayerBase);
+		}
+	}
+
+	private void PlayerInfoChgHeadUIController_OnClose()
+	{
+		CloseHeadSuitBoxLayer();
+		if (m_isCloseDir)
+		{
+			Stop();
+		}
+		else
+		{
+			SceneLayerBase sceneLayerBase = m_layerArray[2];
+			if (sceneLayerBase != null && sceneLayerBase.State == SceneLayerBase.LayerState.InStack)
+			{
+				SceneManager.Instance.PopLayer(sceneLayerBase);
+			}
+			m_curMode = PlayerInfoMode.PlayerInfo;
+		}
+		PlayerInfoUtility.SaveHeadPortraitRedMark(PlayerInfoHeadIconPanelType.HeadPortrait);
+		if (m_haveClickedCustomHeadPortrait)
+		{
+			PlayerInfoUtility.SaveHeadPortraitRedMark(PlayerInfoHeadIconPanelType.HeadPortraitCustom);
+		}
+	}
+
+	private void OnClickCustomHeadPortrait()
+	{
+		m_haveClickedCustomHeadPortrait = true;
+	}
+
+	private void ResetIntent()
+	{
+		UIIntentCustom obj = m_currIntent as UIIntentCustom;
+		obj.SetParam("PlayerInfoMode", PlayerInfoMode.PlayerInfo);
+		obj.SetParam("PlayerInfoHeadIconPanelType", PlayerInfoHeadIconPanelType.HeadPortrait);
+		obj.SetParam("Id", 0);
+	}
+
+	private void OnExchangeBtnCb(UIControllerBase _1)
+	{
+		ExchangeCodeUITask.StartUITask();
+	}
+
+	private void OnPushSettingBtnCb(UIControllerBase _1)
+	{
+		PlayerSettingUITask.StartTask(PlayerSettingUIController.SettingPanelType.Push);
+	}
+
+	private void OnBindBtnCb(UIControllerBase _1)
+	{
+	}
+
+	private void OnLogBtnCb(UIControllerBase _1)
+	{
+		if (Time.realtimeSinceStartup - LoginUIController.m_fDebugReportTime > LoginUIController.MAX_DEBUG_REPORT_TIME)
+		{
+			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SurePushLog), () =>
+			{
+				LockUITask.ShowLockUI(LockUIType.NetLock, 0f, 86400f);
+				GameManager.Instance.StartCorutine(GameManager.Instance.UploadClientLogFile((bool flag) =>
+				{
+					LockUITask.HideLockUI();
+					CommonUtility.ShowErrorCodeStringInfo(flag ? (-30) : (-31));
+					if (flag)
+					{
+						LoginUIController.m_fDebugReportTime = Time.realtimeSinceStartup;
+					}
+				}));
+			}, null);
+		}
+		else
+		{
+			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PushLogSuccess), null);
+		}
+	}
+
+	private void OnOperationalNoticeCb(UIControllerBase _1)
+	{
+		OperationalNoticeUtil.OpenNotice();
+	}
+
+	private void OnGoBtnCb(UIControllerBase _1)
+	{
+		Debug.LogWarning("SDKProxy  CallCustomServiceWeb  start ");
+		Singleton<SDKProxy>.Instance.CallCustomServiceWeb();
+	}
+
+	private void OnVideoBtnCb(UIControllerBase _1)
+	{
+		LocalConfig.Instance.Data.ScreenRecordOn = !LocalConfig.Instance.Data.ScreenRecordOn;
+		LocalConfig.Instance.Apply();
+		LocalConfig.Instance.Save();
+		CommonUITask.Instance.EnableScreenRecordFunction(LocalConfig.Instance.Data.ScreenRecordOn);
+		m_mainCtrl.UpdatePlayerInfo();
+	}
+
+	private void OnLiveBtnCb(UIControllerBase _1)
+	{
+		Debug.LogWarning("SDKProxy  ScreenLive  start ");
+		Singleton<SDKProxy>.Instance.ScreenLive();
+	}
+
+	private void InitPipeLineCtx(UIIntent _1)
+	{
+		if (_1 is UIIntentCustom uIIntentCustom)
+		{
+			m_curMode = uIIntentCustom.GetStructParam<PlayerInfoMode>("PlayerInfoMode");
+			m_isCloseDir = uIIntentCustom.GetStructParam<bool>("IsCloseDir");
+		}
+	}
+
+	private void ShowPlayerHeadUI()
+	{
+		SceneLayerBase sceneLayerBase = m_layerArray[2];
+		if (sceneLayerBase.State != SceneLayerBase.LayerState.InStack)
+		{
+			SceneManager.Instance.PushLayer(sceneLayerBase);
+		}
+		UIIntentCustom obj = m_currIntent as UIIntentCustom;
+		PlayerInfoHeadIconPanelType structParam = obj.GetStructParam<PlayerInfoHeadIconPanelType>("PlayerInfoHeadIconPanelType");
+		int structParam2 = obj.GetStructParam<int>("Id");
+		m_headIconChgCtrl.ShowChangeHeadIconPanel(structParam, structParam2);
+		if (m_isCloseDir)
+		{
+			SceneManager.Instance.PopLayer(MainLayer);
+		}
+	}
+
+	private void ChangeNameUIController_OnChangeName(string _1)
+	{
+		ChangePlayerNameNetTask changePlayerNameNetTask = new ChangePlayerNameNetTask(_1);
+		changePlayerNameNetTask.EventOnStop += (Task task) =>
+		{
+			ChangePlayerNameNetTask changePlayerNameNetTask2 = task as ChangePlayerNameNetTask;
+			if (changePlayerNameNetTask2.Result == 0)
+			{
+				m_changenameCtrl.OnQuitCb();
+				UpdateView();
+				Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnHeroChg);
+			}
+			else
+			{
+				CommonUtility.ShowErrorCodeStringInfo(changePlayerNameNetTask2.Result);
+			}
+		};
+		changePlayerNameNetTask.Start();
+	}
+
+	private void PlayerInfoUIController_OnChangeHeadPortraitAndHeadFrame(int _1, int _1, PlayerInfoHeadIconPanelType _1)
+	{
+		ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask = new ChangeHeadPortraitAndHeadFrameNetTask(_1, _1);
+		changeHeadPortraitAndHeadFrameNetTask.EventOnStop += (Task task) =>
+		{
+			ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask2 = task as ChangeHeadPortraitAndHeadFrameNetTask;
+			if (changeHeadPortraitAndHeadFrameNetTask2.Result == 0)
+			{
+				m_mainCtrl.UpdatePlayerInfo();
+				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+				Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnHeroChg);
+				TipWindowUITask.ShowTipWindow((_1 != PlayerInfoHeadIconPanelType.HeadFrame) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChangeHeadIconSucceed) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChangeHeadFrameSucceed));
+			}
+			else
+			{
+				CommonUtility.ShowErrorCodeStringInfo(changeHeadPortraitAndHeadFrameNetTask2.Result);
+			}
+		};
+		changeHeadPortraitAndHeadFrameNetTask.Start();
+	}
+
+	private void PlayerInfoUIController_OnHeadBattleShowSChg(int _1)
+	{
+		new HeadBattleShowSetReqNetWork(_1).Send((HeadBattleShowSetReqNetWork headBattleShowSetReqNetWork) =>
+		{
+			if (headBattleShowSetReqNetWork.Result == 0)
+			{
+				m_mainCtrl.UpdatePlayerInfo();
+				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+				Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnHeroChg);
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChangeHeadIconSucceed));
+			}
+			else
+			{
+				CommonUtility.ShowErrorCodeStringInfo(headBattleShowSetReqNetWork.Result);
+			}
+		});
+	}
+
+	private void PlayerInfoUIController_OnChangeHeadPet(int _1)
+	{
+		ChangeHeadPetNetTask changeHeadPetNetTask = new ChangeHeadPetNetTask(_1);
+		changeHeadPetNetTask.EventOnStop += (Task task) =>
+		{
+			ChangeHeadPetNetTask changeHeadPetNetTask2 = task as ChangeHeadPetNetTask;
+			if (changeHeadPetNetTask2.Result == 0)
+			{
+				m_mainCtrl.UpdatePlayerInfo();
+				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+				Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnPetChg);
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PetTip1));
+			}
+			else
+			{
+				CommonUtility.ShowErrorCodeStringInfo(changeHeadPetNetTask2.Result);
+			}
+		};
+		changeHeadPetNetTask.Start();
+	}
+
+	private void PlayerInfoUIController_OnChangeNameplate(int _1)
+	{
+		ChangeNameplateNetTask changeNameplateNetTask = new ChangeNameplateNetTask(_1);
+		changeNameplateNetTask.EventOnStop += (Task task) =>
+		{
+			ChangeNameplateNetTask changeNameplateNetTask2 = task as ChangeNameplateNetTask;
+			if (changeNameplateNetTask2.Result == 0)
+			{
+				m_mainCtrl.UpdatePlayerInfo();
+				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+				Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnPetChg);
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StringTableId_PetTip1));
+			}
+			else
+			{
+				CommonUtility.ShowErrorCodeStringInfo(changeNameplateNetTask2.Result);
+			}
+		};
+		changeNameplateNetTask.Start();
+	}
+
+	private void PlayerInfoUIController_OnHideFlag()
+	{
+		if (m_playerContext.GamePlayer._0024meD(PeakArenaFlag.HeadIcon))
+		{
+			PlayerInfoUIController_OnChgClearFrameFlag();
+		}
+		else
+		{
+			PlayerInfoUIController_OnChgSetFrameFlag();
+		}
+	}
+
+	private void PlayerInfoUIController_OnChgSetFrameFlag()
+	{
+		PlayerInfoUtility.OnChgSetFrameFlag(PeakArenaFlag.HeadIcon, () =>
+		{
+			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayHeadTip1);
+			m_mainCtrl.UpdatePlayerInfo();
+			m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+			Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnHeroChg);
+		});
+	}
+
+	private void PlayerInfoUIController_OnChgClearFrameFlag()
+	{
+		PlayerInfoUtility.OnChgClearFrameFlag(PeakArenaFlag.HeadIcon, () =>
+		{
+			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayHeadTip2);
+			m_mainCtrl.UpdatePlayerInfo();
+			m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+			Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnHeroChg);
+		});
+	}
+
+	private void InitHeadSuitUIControllers()
+	{
+		if (m_headIconChgCtrl != null)
+		{
+			m_headIconChgCtrl.SetButtonClickListener("m_setButton", OnHeadSuitSetButtonCb);
+		}
+		if (m_headSuitBoxCtrl != null)
+		{
+			m_headSuitBoxCtrl.SetButtonClickListener("m_bgBlackButton", OnHeadSuitBoxCloseButtonCb);
+			m_headSuitBoxCtrl.SetButtonClickListener("m_confirmButton", OnHeadSuitConfirmButtonCb);
+		}
+	}
+
+	private void OnHeadSuitSetButtonCb(UIControllerBase _1)
+	{
+		if (m_headIconChgCtrl == null || m_headSuitBoxCtrl == null || !m_headIconChgCtrl.TryGetCurHeadSuitConfigId(out var _2))
+		{
+			return;
+		}
+		ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameNameplateSuitInfo(_2);
+		if (configDataHeadFrameNameplateSuitInfo == null)
+		{
+			TipWindowUITask.ShowTipWindow("套装配置不存在");
+			return;
+		}
+		SceneLayerBase sceneLayerBase = m_layerArray[3];
+		if (sceneLayerBase.State != SceneLayerBase.LayerState.InStack)
+		{
+			SceneManager.Instance.PushLayer(sceneLayerBase);
+		}
+		m_headSuitBoxCtrl.ShowInfo(configDataHeadFrameNameplateSuitInfo);
+		PlayUIProcess(m_headSuitBoxCtrl.CreateShowUIProcess(_1: true));
+	}
+
+	private void OnHeadSuitBoxCloseButtonCb(UIControllerBase _1)
+	{
+		CloseHeadSuitBoxLayer();
+	}
+
+	private void OnHeadSuitConfirmButtonCb(UIControllerBase _1)
+	{
+		if (m_headSuitBoxCtrl == null || !m_headSuitBoxCtrl.GetConfirmResult(out var _2))
+		{
+			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayerInfoHeadSuitSelectPartTip);
+		}
+		else
+		{
+			ConfirmHeadSuit(_2);
+		}
+	}
+
+	private void ConfirmHeadSuit(PlayerInfoHeadSuitConfirmResult _1)
+	{
+		if (CheckHeadSuitConfirmResult(_1))
+		{
+			PlayerInfoHeadSuitSubmitContext playerInfoHeadSuitSubmitContext = CreateHeadSuitSubmitContext(_1);
+			if (!playerInfoHeadSuitSubmitContext.NeedSendHeadIconPart && !playerInfoHeadSuitSubmitContext.NeedSendNameplatePart)
+			{
+				CloseHeadSuitBoxLayer();
+				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SuccessfulReplacement);
+			}
+			else if (playerInfoHeadSuitSubmitContext.NeedSendHeadIconPart)
+			{
+				SendHeadSuitHeadIconPart(playerInfoHeadSuitSubmitContext);
+			}
+			else
+			{
+				SendHeadSuitNameplatePart(playerInfoHeadSuitSubmitContext);
+			}
+		}
+	}
+
+	private bool CheckHeadSuitConfirmResult(PlayerInfoHeadSuitConfirmResult _1)
+	{
+		if (_1.UseHeadPortrait && !PlayerInfoHeadSuitUIUtility.IsHeadPortraitAvailable(_1.HeadPortraitId, _1.IsCustomHeadPortrait, m_playerContext, out var _2))
+		{
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(_2, StringTableId.StringTableId_ULRBadgeName);
+			return false;
+		}
+		if (_1.UseHeadFrame && !PlayerInfoHeadSuitUIUtility.IsHeadFrameAvailable(_1.HeadFrameId, m_playerContext, out _2))
+		{
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(_2, StringTableId.StringTableId_SpecialCollectionHeadFrame);
+			return false;
+		}
+		if (_1.UseNameplate && !PlayerInfoHeadSuitUIUtility.IsNameplateAvailable(_1.NameplateId, m_playerContext, out _2))
+		{
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(_2, StringTableId.StringTableId_SpecialCollectionNameplate);
+			return false;
+		}
+		return true;
+	}
+
+	private PlayerInfoHeadSuitSubmitContext CreateHeadSuitSubmitContext(PlayerInfoHeadSuitConfirmResult _1)
+	{
+		int num = m_playerContext.GamePlayer._0024ydD();
+		int num2 = m_playerContext.GamePlayer._0024YdD();
+		PlayerInfoHeadSuitSubmitContext playerInfoHeadSuitSubmitContext = new PlayerInfoHeadSuitSubmitContext
+		{
+			TargetHeadPortraitId = (_1.UseHeadPortrait ? _1.HeadPortraitId : num),
+			TargetHeadFrameId = (_1.UseHeadFrame ? _1.HeadFrameId : num2),
+			TargetNameplateId = _1.NameplateId
+		};
+		playerInfoHeadSuitSubmitContext.NeedSendHeadIconPart = (_1.UseHeadPortrait && playerInfoHeadSuitSubmitContext.TargetHeadPortraitId != num) || (_1.UseHeadFrame && playerInfoHeadSuitSubmitContext.TargetHeadFrameId != num2);
+		playerInfoHeadSuitSubmitContext.NeedSendNameplatePart = _1.UseNameplate && playerInfoHeadSuitSubmitContext.TargetNameplateId != m_playerContext.GamePlayer._0024OSD().EquipTitleId;
+		return playerInfoHeadSuitSubmitContext;
+	}
+
+	private void SendHeadSuitHeadIconPart(PlayerInfoHeadSuitSubmitContext _1)
+	{
+		ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask = new ChangeHeadPortraitAndHeadFrameNetTask(_1.TargetHeadPortraitId, _1.TargetHeadFrameId);
+		changeHeadPortraitAndHeadFrameNetTask.EventOnStop += (Task task) =>
+		{
+			ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask2 = task as ChangeHeadPortraitAndHeadFrameNetTask;
+			if (changeHeadPortraitAndHeadFrameNetTask2.Result == 0)
+			{
+				_1.IsHeadIconPartSucceeded = true;
+				if (_1.NeedSendNameplatePart)
+				{
+					SendHeadSuitNameplatePart(_1);
+				}
+				else
+				{
+					FinishHeadSuitSubmit(_1);
+				}
+			}
+			else
+			{
+				TipWindowUITask.ShowTipWindow(changeHeadPortraitAndHeadFrameNetTask2.Result, TipWindowUITask.TipType.Normal);
+			}
+		};
+		changeHeadPortraitAndHeadFrameNetTask.Start();
+	}
+
+	private void SendHeadSuitNameplatePart(PlayerInfoHeadSuitSubmitContext _1)
+	{
+		ChangeNameplateNetTask changeNameplateNetTask = new ChangeNameplateNetTask(_1.TargetNameplateId);
+		changeNameplateNetTask.EventOnStop += (Task task) =>
+		{
+			ChangeNameplateNetTask changeNameplateNetTask2 = task as ChangeNameplateNetTask;
+			if (changeNameplateNetTask2.Result == 0)
+			{
+				_1.IsNameplatePartSucceeded = true;
+				FinishHeadSuitSubmit(_1);
+			}
+			else
+			{
+				if (_1.IsHeadIconPartSucceeded)
+				{
+					RefreshHeadSuitSubmitView(_1);
+				}
+				TipWindowUITask.ShowTipWindow(changeNameplateNetTask2.Result, TipWindowUITask.TipType.Normal);
+			}
+		};
+		changeNameplateNetTask.Start();
+	}
+
+	private void FinishHeadSuitSubmit(PlayerInfoHeadSuitSubmitContext _1)
+	{
+		RefreshHeadSuitSubmitView(_1);
+		CloseHeadSuitBoxLayer();
+		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SuccessfulReplacement);
+	}
+
+	private void RefreshHeadSuitSubmitView(PlayerInfoHeadSuitSubmitContext _1)
+	{
+		m_mainCtrl.UpdatePlayerInfo();
+		m_headIconChgCtrl.UpdateChangeHeadIconPanel();
+		if (_1.IsHeadIconPartSucceeded)
+		{
+			Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnHeroChg);
+		}
+		if (_1.IsNameplatePartSucceeded)
+		{
+			Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnPetChg);
+		}
+	}
+
+	private void CloseHeadSuitBoxLayer()
+	{
+		SceneLayerBase layer = m_layerArray[3];
+		if (layer == null || layer.State != SceneLayerBase.LayerState.InStack)
+		{
+			return;
+		}
+		if (m_headSuitBoxCtrl == null)
+		{
+			SceneManager.Instance.PopLayer(layer);
+			return;
+		}
+		PlayUIProcess(m_headSuitBoxCtrl.CloseInfo(), _1: true, delegate
+		{
+			m_headSuitBoxCtrl.OnCloseInfoEnd();
+			SceneManager.Instance.PopLayer(layer);
+		});
+	}
+}

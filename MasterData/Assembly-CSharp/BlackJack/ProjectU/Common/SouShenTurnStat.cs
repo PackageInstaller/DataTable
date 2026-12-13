@@ -1,0 +1,26 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+
+namespace BlackJack.ProjectU.Common;
+
+public class SouShenTurnStat
+{
+	[CompilerGenerated]
+	private int _0024xQ;
+
+	public List<FightCmd> FightCmdList = new List<FightCmd>();
+
+	public int Turn
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024xQ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024xQ = value;
+		}
+	}
+}

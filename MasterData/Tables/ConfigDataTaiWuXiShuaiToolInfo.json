@@ -1,0 +1,29 @@
+[
+  {
+    "ID": 1,
+    "ToolEffects": [
+      {
+        "ToolType": "TaiWuXiShuaiToolType_ShowBest",
+        "P1": 3
+      }
+    ],
+    "CostItemCount": 2000,
+    "LimitPerSession": 1,
+    "ToolIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/DialogImage_ABS/Icon_taiwuitem1.png@Icon_taiwuitem1",
+    "ToolNameStrKey": "ST:270831",
+    "ToolDescStrKey": "ST:270832"
+  },
+  {
+    "ID": 2,
+    "ToolEffects": [
+      {
+        "ToolType": "TaiWuXiShuaiToolType_ShowColor"
+      }
+    ],
+    "CostItemCount": 2000,
+    "LimitPerSession": 1,
+    "ToolIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/DialogImage_ABS/Icon_taiwuitem2.png@Icon_taiwuitem2",
+    "ToolNameStrKey": "ST:268456",
+    "ToolDescStrKey": "ST:269040"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "ID": 7202,
+    "EffectNodePath": "Mist/yangzhou2",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7201
+      }
+    ]
+  },
+  {
+    "ID": 7203,
+    "EffectNodePath": "Mist/yangzhou3",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7202
+      }
+    ]
+  },
+  {
+    "ID": 7205,
+    "EffectNodePath": "Mist/gumu2",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7204
+      }
+    ]
+  },
+  {
+    "ID": 7206,
+    "EffectNodePath": "Mist/gumu3",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7205
+      }
+    ]
+  },
+  {
+    "ID": 7207,
+    "EffectNodePath": "Mist/yangzhou4",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7203
+      },
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7206
+      }
+    ]
+  },
+  {
+    "ID": 7208,
+    "EffectNodePath": "Mist/gumu4",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7207
+      }
+    ]
+  },
+  {
+    "ID": 7209,
+    "EffectNodePath": "Mist/gumu5",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7208
+      }
+    ]
+  },
+  {
+    "ID": 7210,
+    "EffectNodePath": "Mist/yangzhou5",
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7209
+      }
+    ]
+  },
+  {
+    "ID": 7211,
+    "EffectNodePath": "GeneratedTiles/Large_R06_C07_2X2_map_block_BOSS_1_1A2X2",
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7209
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7210
+      }
+    ]
+  }
+]

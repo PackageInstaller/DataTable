@@ -1,0 +1,24 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public static class ConfigDataHomeTravelFirstCustomInfoReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static ConfigDataHomeTravelFirstCustomInfoReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhSG9tZVRyYXZlbEZpcnN0Q3VzdG9tSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8i3gEKI0NvbmZpZ0RhdGFIb21lVHJhdmVs\n            Rmlyc3RDdXN0b21JbmZvEgoKAklEGAIgASgFEgwKBFRpbWUYAyABKAUSEAoI\n            RXZlbnRTZXEYBCADKAUSMwoLQ29uc3VtZUZvb2QYBSADKAsyHi5CbGFja0ph\n            Y2suQ29uZmlnRGF0YS5JdGVtSW5mbxIvCgdQcm9kdWN0GAYgAygLMh4uQmxh\n            Y2tKYWNrLkNvbmZpZ0RhdGEuSXRlbUluZm8SDwoHQ2l0eUV4cBgHIAEoBRIU\n            CgxDaGFyYWN0ZXJFeHAYCCABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		{
+			ConfigTypeDefineReflection.Descriptor,
+			SubDataDefineReflection.Descriptor
+		}, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[1]
+		{
+			new GeneratedClrTypeInfo(typeof(ConfigDataHomeTravelFirstCustomInfo), ConfigDataHomeTravelFirstCustomInfo.Parser, new string[7] { "ID", "Time", "EventSeq", "ConsumeFood", "Product", "CityExp", "CharacterExp" }, null, null, null)
+		}));
+	}
+}

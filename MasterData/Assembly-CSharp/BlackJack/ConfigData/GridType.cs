@@ -1,0 +1,59 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum GridType
+{
+	[OriginalName("GridType_Invalid")]
+	GridType_Invalid,
+	[OriginalName("GridType_Road")]
+	GridType_Road,
+	[OriginalName("GridType_Grass")]
+	GridType_Grass,
+	[OriginalName("GridType_Ice")]
+	GridType_Ice,
+	[OriginalName("GridType_Sand")]
+	GridType_Sand,
+	[OriginalName("GridType_Lava")]
+	GridType_Lava,
+	[OriginalName("GridType_River")]
+	GridType_River,
+	[OriginalName("GridType_Swamp")]
+	GridType_Swamp,
+	[OriginalName("GridType_Steps_Stone")]
+	GridType_Steps_Stone,
+	[OriginalName("GridType_GroundCantStand_Transition")]
+	GridType_GroundCantStand_Transition,
+	[OriginalName("GridType_GroundCantStand_Sky")]
+	GridType_GroundCantStand_Sky,
+	[OriginalName("GridType_Road_Loess")]
+	GridType_Road_Loess,
+	[OriginalName("GridType_River_Pond")]
+	GridType_River_Pond,
+	[OriginalName("GridType_Snow")]
+	GridType_Snow,
+	[OriginalName("GridType_Bridge_Wooden")]
+	GridType_Bridge_Wooden,
+	[OriginalName("GridType_Bridge_Stone")]
+	GridType_Bridge_Stone,
+	[OriginalName("GridType_Transition_Stone")]
+	GridType_Transition_Stone,
+	[OriginalName("GridType_Crevice")]
+	GridType_Crevice,
+	[OriginalName("GridType_Facilitie1")]
+	GridType_Facilitie1,
+	[OriginalName("GridType_Facilitie2")]
+	GridType_Facilitie2,
+	[OriginalName("GridType_Facilitie3")]
+	GridType_Facilitie3,
+	[OriginalName("GridType_Facilitie4")]
+	GridType_Facilitie4,
+	[OriginalName("GridType_Facilitie5")]
+	GridType_Facilitie5,
+	[OriginalName("GridType_Facilitie6")]
+	GridType_Facilitie6,
+	[OriginalName("GridType_YouYin")]
+	GridType_YouYin,
+	[OriginalName("GridType_KongQiQiang")]
+	GridType_KongQiQiang
+}

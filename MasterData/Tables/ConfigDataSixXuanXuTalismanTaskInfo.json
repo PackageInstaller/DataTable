@@ -1,0 +1,96 @@
+[
+  {
+    "ID": 1,
+    "TaskType": "TalismanTaskType_KillCount",
+    "Params": [
+      1
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn",
+    "RestoreTiming": "TalismanTaskRestoreTiming_NextBattleTurnStart"
+  },
+  {
+    "ID": 13,
+    "TaskType": "TalismanTaskType_ActorMoveDistanceCount",
+    "Params": [
+      0,
+      15
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_Battle"
+  },
+  {
+    "ID": 15,
+    "TaskType": "TalismanTaskType_CastSkillGroupCount",
+    "Params": [
+      720,
+      0,
+      2
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn",
+    "RestoreTiming": "TalismanTaskRestoreTiming_NextBattleTurnStart"
+  },
+  {
+    "ID": 16,
+    "TaskType": "TalismanTaskType_CastSkillGroupCount",
+    "Params": [
+      721,
+      0,
+      2
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn",
+    "RestoreTiming": "TalismanTaskRestoreTiming_NextBattleTurnStart"
+  },
+  {
+    "ID": 17,
+    "TaskType": "TalismanTaskType_LingMaiIncreaseCount",
+    "Params": [
+      3
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn",
+    "RestoreTiming": "TalismanTaskRestoreTiming_NextBattleTurnStart"
+  },
+  {
+    "ID": 141,
+    "TaskType": "TalismanTaskType_LingMaiGuanZhuCompare",
+    "Params": [
+      0,
+      20000
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn"
+  },
+  {
+    "ID": 142,
+    "TaskType": "TalismanTaskType_LingMaiGuanZhuCompare",
+    "Params": [
+      0,
+      22000
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn"
+  },
+  {
+    "ID": 143,
+    "TaskType": "TalismanTaskType_LingMaiGuanZhuCompare",
+    "Params": [
+      0,
+      25000
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn"
+  },
+  {
+    "ID": 144,
+    "TaskType": "TalismanTaskType_LingMaiGuanZhuCompare",
+    "Params": [
+      0,
+      27000
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn"
+  },
+  {
+    "ID": 145,
+    "TaskType": "TalismanTaskType_LingMaiGuanZhuCompare",
+    "Params": [
+      0,
+      30000
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_BattleTurn"
+  }
+]

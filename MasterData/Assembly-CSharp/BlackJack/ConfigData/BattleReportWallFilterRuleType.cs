@@ -1,0 +1,17 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum BattleReportWallFilterRuleType
+{
+	[OriginalName("BattleReportWallFilterRuleType_Unknow")]
+	BattleReportWallFilterRuleType_Unknow,
+	[OriginalName("BattleReportWallFilterRuleType_BattleTrunGreaterEqual")]
+	BattleReportWallFilterRuleType_BattleTrunGreaterEqual,
+	[OriginalName("BattleReportWallFilterRuleType_BattlePowerGreaterEqual")]
+	BattleReportWallFilterRuleType_BattlePowerGreaterEqual,
+	[OriginalName("BattleReportWallFilterRuleType_MinCharacterPowerGreaterEqual")]
+	BattleReportWallFilterRuleType_MinCharacterPowerGreaterEqual,
+	[OriginalName("BattleReportWallFilterRuleType_PVPRankLessEqual")]
+	BattleReportWallFilterRuleType_PVPRankLessEqual
+}

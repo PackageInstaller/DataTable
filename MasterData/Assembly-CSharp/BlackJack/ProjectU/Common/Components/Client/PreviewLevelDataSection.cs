@@ -1,0 +1,24 @@
+using BlackJack.ProjectU.Common.Components.Base;
+using BlackJack.ProjectU.Protocol;
+
+namespace BlackJack.ProjectU.Common.Components.Client;
+
+public sealed class PreviewLevelDataSection : PreviewLevelDataSectionBase, IClientDataSection, IDataSection
+{
+	public void InitFromPB(object _1)
+	{
+		ClearInitedData();
+		PreviewLevelDataSectionNtf previewLevelDataSectionNtf = _1 as PreviewLevelDataSectionNtf;
+		_0024jcb((ushort)previewLevelDataSectionNtf.Version, (ushort)previewLevelDataSectionNtf.Version);
+		foreach (int passLevelId in previewLevelDataSectionNtf.PassLevelIds)
+		{
+			PassLevelIdSet.Add(passLevelId);
+		}
+	}
+
+	public override void ClearInitedData()
+	{
+		base.ClearInitedData();
+		PassLevelIdSet.Clear();
+	}
+}

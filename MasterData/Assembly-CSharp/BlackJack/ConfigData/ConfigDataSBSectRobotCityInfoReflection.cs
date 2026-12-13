@@ -1,0 +1,24 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public static class ConfigDataSBSectRobotCityInfoReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static ConfigDataSBSectRobotCityInfoReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhU0JTZWN0Um9ib3RDaXR5SW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8ipwIKHUNvbmZpZ0RhdGFTQlNlY3RSb2JvdENpdHlJ\n            bmZvEgoKAklEGAIgASgFEg4KBkNpdHlJRBgDIAEoBRINCgVMZXZlbBgEIAEo\n            BRIQCghTdHJhdGVneRgFIAEoBRIWCg5CYXR0bGVBc3Npc3RJZBgGIAEoBRI6\n            ChBSb2JvdEJhdHRsZVBvd2VyGAcgAygLMiAuQmxhY2tKYWNrLkNvbmZpZ0Rh\n            dGEuTGV2ZWxQb3dlchI5CglDaGFySW5mb3MYCCADKAsyJi5CbGFja0phY2su\n            Q29uZmlnRGF0YS5EZWZlbmNlQWN0b3JJbmZvEjoKCk9yZ2FuSW5mb3MYCSAD\n            KAsyJi5CbGFja0phY2suQ29uZmlnRGF0YS5EZWZlbmNlT3JnYW5JbmZvYgZw\n            cm90bzM="), new FileDescriptor[2]
+		{
+			ConfigTypeDefineReflection.Descriptor,
+			SubDataDefineReflection.Descriptor
+		}, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[1]
+		{
+			new GeneratedClrTypeInfo(typeof(ConfigDataSBSectRobotCityInfo), ConfigDataSBSectRobotCityInfo.Parser, new string[8] { "ID", "CityID", "Level", "Strategy", "BattleAssistId", "RobotBattlePower", "CharInfos", "OrganInfos" }, null, null, null)
+		}));
+	}
+}

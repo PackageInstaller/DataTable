@@ -1,0 +1,93 @@
+using System.Collections.Generic;
+
+namespace behaviac;
+
+public class DecoratorFrames : DecoratorNode
+{
+	private class DecoratorFramesTask : DecoratorTask
+	{
+		private int _0024kE;
+
+		private int _0024KE;
+
+		public override void _0024Xuc(BehaviorTask _1)
+		{
+			base._0024Xuc(_1);
+			DecoratorFramesTask decoratorFramesTask = (DecoratorFramesTask)_1;
+			decoratorFramesTask._0024kE = _0024kE;
+			decoratorFramesTask._0024KE = _0024KE;
+		}
+
+		public override void _0024yuc(ISerializableNode _1)
+		{
+			base._0024yuc(_1);
+			CSerializationID cSerializationID = new CSerializationID("start");
+			_1._0024kuc(cSerializationID, _0024kE);
+			CSerializationID cSerializationID2 = new CSerializationID("frames");
+			_1._0024kuc(cSerializationID2, _0024KE);
+		}
+
+		public override void _0024Yuc(ISerializableNode _1)
+		{
+			base._0024Yuc(_1);
+		}
+
+		protected override bool _0024CUc(Agent _1)
+		{
+			base._0024CUc(_1);
+			_0024kE = Workspace.Instance.FrameSinceStartup;
+			_0024KE = _0024qe(_1);
+			return _0024KE >= 0;
+		}
+
+		protected override EBTStatus _0024fUc(EBTStatus _1)
+		{
+			if (Workspace.Instance.FrameSinceStartup - _0024kE + 1 >= _0024KE)
+			{
+				return EBTStatus.BT_SUCCESS;
+			}
+			return EBTStatus.BT_RUNNING;
+		}
+
+		private int _0024qe(Agent _1)
+		{
+			return ((DecoratorFrames)_0024rD())?._0024IUc(_1) ?? 0;
+		}
+	}
+
+	protected IInstanceMember m_frames;
+
+	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	{
+		base._0024puc(_1, _1, _1);
+		for (int i = 0; i < _1.Count; i++)
+		{
+			property_t property_t2 = _1.get_Item(i);
+			if (property_t2.name == "Frames")
+			{
+				if (property_t2.value.IndexOf('(') == -1)
+				{
+					m_frames = AgentMeta._0024vB(property_t2.value);
+				}
+				else
+				{
+					m_frames = AgentMeta._0024wB(property_t2.value);
+				}
+			}
+		}
+	}
+
+	protected virtual int _0024IUc(Agent _1)
+	{
+		if (m_frames != null)
+		{
+			return ((CInstanceMember<int>)m_frames)._0024XTc(_1);
+		}
+		return 0;
+	}
+
+	protected override BehaviorTask _0024Quc()
+	{
+		return new DecoratorFramesTask();
+	}
+}

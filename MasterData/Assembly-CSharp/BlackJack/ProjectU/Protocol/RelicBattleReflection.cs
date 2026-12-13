@@ -1,0 +1,38 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public static class RelicBattleReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static RelicBattleReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChFSZWxpY0JhdHRsZS5wcm90bxIbQmxhY2tKYWNrLlByb2plY3RVLlByb3Rv\r\n            Y29sGhJDb21tb25EZWZpbmUucHJvdG8i5wEKHVByb1JlbGljQmF0dGxlTGV2\r\n            ZWxSZWNvcmRJbmZvEg8KB0xldmVsSWQYASABKAUSQQoJQ2hhckluZm9zGAIg\r\n            AygLMi4uQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb0NoYXJTaW1w\r\n            bGVJbmZvEg8KB1JlbGljSWQYAyABKAUSEwoLUmVsaWNDaGFySWQYBCABKAUS\r\n            DgoGRGFtYWdlGAUgASgFEg8KB1NraWxsSWQYBiABKAUSEwoLU2tpbGxEYW1h\r\n            Z2UYByABKAUSFgoOQ29tcGxldGVBY2hJZHMYCCADKAUikwEKF1Byb1JlbGlj\r\n            QmF0dGxlTGV2ZWxJbmZvEg8KB0xldmVsSWQYASABKAUSEQoJRmlyc3RQYXNz\r\n            GAIgASgIElQKEEJhdHRsZVJlY29yZEluZm8YAyABKAsyOi5CbGFja0phY2su\r\n            UHJvamVjdFUuUHJvdG9jb2wuUHJvUmVsaWNCYXR0bGVMZXZlbFJlY29yZElu\r\n            Zm8i3AMKF1Byb1JlbGljQmF0dGxlRW50cnlJbmZvEgoKAklkGAEgASgFEkgK\r\n            CkxldmVsSW5mb3MYAiADKAsyNC5CbGFja0phY2suUHJvamVjdFUuUHJvdG9j\r\n            b2wuUHJvUmVsaWNCYXR0bGVMZXZlbEluZm8SQgoOSGlzVG90YWxEYW1hZ2UY\r\n            AyADKAsyKi5CbGFja0phY2suUHJvamVjdFUuUHJvdG9jb2wuUHJvRGljdGlv\r\n            bmFyeRIaChJIaXNUb3RhbERhbWFnZVJhbmsYBCABKAUSPQoJSGlzRGFtYWdl\r\n            GAUgAygLMiouQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb0RpY3Rp\r\n            b25hcnkSFQoNSGlzRGFtYWdlUmFuaxgGIAEoBRIbChNIaXNEYW1hZ2VSYW5r\r\n            Q2hhcklkGAcgASgFEkIKDkhpc1NraWxsRGFtYWdlGAggAygLMiouQmxhY2tK\r\n            YWNrLlByb2plY3RVLlByb3RvY29sLlByb0RpY3Rpb25hcnkSFAoMSGlzU2tp\r\n            bGxSYW5rGAkgASgFEhoKEkhpc1NraWxsUmFua0NoYXJJZBgKIAEoBRIRCglT\r\n            dGFydFRpbWUYCyABKAMSDwoHRW5kVGltZRgMIAEoAyKPAQobUHJvUmVsaWNC\r\n            YXR0bGVDb21wbGV0ZWRJbmZvEg4KBlVzZXJJZBgBIAEoCRIPCgdFbnRyeUlk\r\n            GAIgASgFEk8KC1JlY29yZEluZm9zGAMgAygLMjouQmxhY2tKYWNrLlByb2pl\r\n            Y3RVLlByb3RvY29sLlByb1JlbGljQmF0dGxlTGV2ZWxSZWNvcmRJbmZvIj0K\r\n            GVJlbGljQmF0dGxlU3RhcnRCYXR0bGVSZXESDwoHRW50cnlJZBgCIAEoBRIP\r\n            CgdMZXZlbElkGAMgASgFIpEBChlSZWxpY0JhdHRsZVN0YXJ0QmF0dGxlQWNr\r\n            Eg4KBlJlc3VsdBgBIAEoBRIPCgdFbnRyeUlkGAIgASgFEg8KB0xldmVsSWQY\r\n            AyABKAUSQgoJQmVnaW5JbmZvGAQgASgLMi8uQmxhY2tKYWNrLlByb2plY3RV\r\n            LlByb3RvY29sLlByb0JhdHRsZUJlZ2luSW5mbyLKAQoaUmVsaWNCYXR0bGVG\r\n            aW5pc2hCYXR0bGVSZXESDwoHRW50cnlJZBgCIAEoBRIPCgdMZXZlbElkGAMg\r\n            ASgFEjwKBlJlY29yZBgEIAEoCzIsLkJsYWNrSmFjay5Qcm9qZWN0VS5Qcm90\r\n            b2NvbC5Qcm9CYXR0bGVSZWNvcmQSTAoOU3RhdGlzdGljc0luZm8YBSABKAsy\r\n            NC5CbGFja0phY2suUHJvamVjdFUuUHJvdG9jb2wuUHJvQmF0dGxlU3RhdGlz\r\n            dGljc0luZm8ipAEKGlJlbGljQmF0dGxlRmluaXNoQmF0dGxlQWNrEg4KBlJl\r\n            c3VsdBgBIAEoBRIPCgdFbnRyeUlkGAIgASgFEg8KB0xldmVsSWQYAyABKAUS\r\n            FgoOQWNoaWV2ZW1lbnRJZHMYBCADKAUSPAoHUmV3YXJkcxgFIAMoCzIrLkJs\r\n            YWNrSmFjay5Qcm9qZWN0VS5Qcm90b2NvbC5Qcm9CYWdJdGVtSW5mbyI9ChlS\r\n            ZWxpY0JhdHRsZVJlc2V0QmF0dGxlUmVxEg8KB0VudHJ5SWQYAiABKAUSDwoH\r\n            TGV2ZWxJZBgDIAEoBSJNChlSZWxpY0JhdHRsZVJlc2V0QmF0dGxlQWNrEg4K\r\n            BlJlc3VsdBgBIAEoBRIPCgdFbnRyeUlkGAIgASgFEg8KB0xldmVsSWQYAyAB\r\n            KAUiYAoXUmVsaWNCYXR0bGVSZWNvcmRHZXRSZXESDwoHRW50cnlJZBgCIAEo\r\n            BRINCgVSVHlwZRgDIAEoBRIPCgdVc2VySWRzGAQgAygJEhQKDENvbXBsZXRl\r\n            VHlwZRgFIAEoBSLUAgoXUmVsaWNCYXR0bGVSZWNvcmRHZXRBY2sSDgoGUmVz\r\n            dWx0GAEgASgFEg8KB0VudHJ5SWQYAiABKAUSDQoFUlR5cGUYAyABKAUSFAoM\r\n            Q29tcGxldGVUeXBlGAQgASgFElAKDlRvdGFsVXNlckluZm9zGAUgAygLMjgu\r\n            QmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb1JlbGljQmF0dGxlQ29t\r\n            cGxldGVkSW5mbxJPCg1DaGFyVXNlckluZm9zGAYgAygLMjguQmxhY2tKYWNr\r\n            LlByb2plY3RVLlByb3RvY29sLlByb1JlbGljQmF0dGxlQ29tcGxldGVkSW5m\r\n            bxJQCg5Ta2lsbFVzZXJJbmZvcxgHIAMoCzI4LkJsYWNrSmFjay5Qcm9qZWN0\r\n            VS5Qcm90b2NvbC5Qcm9SZWxpY0JhdHRsZUNvbXBsZXRlZEluZm8idwobUHJv\r\n            UmVsaWNCYXR0bGVFbnRyeVJhbmtJbmZvEg8KB0VudHJ5SWQYASABKAUSGgoS\r\n            SGlzVG90YWxEYW1hZ2VSYW5rGAIgASgFEhUKDUhpc0RhbWFnZVJhbmsYAyAB\r\n            KAUSFAoMSGlzU2tpbGxSYW5rGAQgASgFIjEKHVJlbGljQmF0dGxlSGlzRW50\r\n            cnlHZXRSYW5rUmVxEhAKCEVudHJ5SWRzGAIgAygFInwKHVJlbGljQmF0dGxl\r\n            SGlzRW50cnlHZXRSYW5rQWNrEg4KBlJlc3VsdBgBIAEoBRJLCglSYW5rSW5m\r\n            b3MYAiADKAsyOC5CbGFja0phY2suUHJvamVjdFUuUHJvdG9jb2wuUHJvUmVs\r\n            aWNCYXR0bGVFbnRyeVJhbmtJbmZvYgZwcm90bzM="), new FileDescriptor[1] { CommonDefineReflection.Descriptor }, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[15]
+		{
+			new GeneratedClrTypeInfo(typeof(ProRelicBattleLevelRecordInfo), ProRelicBattleLevelRecordInfo.Parser, new string[8] { "LevelId", "CharInfos", "RelicId", "RelicCharId", "Damage", "SkillId", "SkillDamage", "CompleteAchIds" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(ProRelicBattleLevelInfo), ProRelicBattleLevelInfo.Parser, new string[3] { "LevelId", "FirstPass", "BattleRecordInfo" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(ProRelicBattleEntryInfo), ProRelicBattleEntryInfo.Parser, new string[12]
+			{
+				"Id", "LevelInfos", "HisTotalDamage", "HisTotalDamageRank", "HisDamage", "HisDamageRank", "HisDamageRankCharId", "HisSkillDamage", "HisSkillRank", "HisSkillRankCharId",
+				"StartTime", "EndTime"
+			}, null, null, null),
+			new GeneratedClrTypeInfo(typeof(ProRelicBattleCompletedInfo), ProRelicBattleCompletedInfo.Parser, new string[3] { "UserId", "EntryId", "RecordInfos" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleStartBattleReq), RelicBattleStartBattleReq.Parser, new string[2] { "EntryId", "LevelId" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleStartBattleAck), RelicBattleStartBattleAck.Parser, new string[4] { "Result", "EntryId", "LevelId", "BeginInfo" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleFinishBattleReq), RelicBattleFinishBattleReq.Parser, new string[4] { "EntryId", "LevelId", "Record", "StatisticsInfo" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleFinishBattleAck), RelicBattleFinishBattleAck.Parser, new string[5] { "Result", "EntryId", "LevelId", "AchievementIds", "Rewards" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleResetBattleReq), RelicBattleResetBattleReq.Parser, new string[2] { "EntryId", "LevelId" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleResetBattleAck), RelicBattleResetBattleAck.Parser, new string[3] { "Result", "EntryId", "LevelId" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleRecordGetReq), RelicBattleRecordGetReq.Parser, new string[4] { "EntryId", "RType", "UserIds", "CompleteType" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleRecordGetAck), RelicBattleRecordGetAck.Parser, new string[7] { "Result", "EntryId", "RType", "CompleteType", "TotalUserInfos", "CharUserInfos", "SkillUserInfos" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(ProRelicBattleEntryRankInfo), ProRelicBattleEntryRankInfo.Parser, new string[4] { "EntryId", "HisTotalDamageRank", "HisDamageRank", "HisSkillRank" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleHisEntryGetRankReq), RelicBattleHisEntryGetRankReq.Parser, new string[1] { "EntryIds" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RelicBattleHisEntryGetRankAck), RelicBattleHisEntryGetRankAck.Parser, new string[2] { "Result", "RankInfos" }, null, null, null)
+		}));
+	}
+}

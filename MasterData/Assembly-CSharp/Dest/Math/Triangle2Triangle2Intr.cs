@@ -1,0 +1,61 @@
+namespace Dest.Math;
+
+public struct Triangle2Triangle2Intr
+{
+	public IntersectionTypes IntersectionType;
+
+	public int Quantity;
+
+	public Vector2D Point0;
+
+	public Vector2D Point1;
+
+	public Vector2D Point2;
+
+	public Vector2D Point3;
+
+	public Vector2D Point4;
+
+	public Vector2D Point5;
+
+	public Vector2D this[int _1]
+	{
+		get
+		{
+			return _1 switch
+			{
+				0 => Point0, 
+				1 => Point1, 
+				2 => Point2, 
+				3 => Point3, 
+				4 => Point4, 
+				5 => Point5, 
+				_ => Vector2D.zero, 
+			};
+		}
+		internal set
+		{
+			switch (_1)
+			{
+			case 0:
+				Point0 = value;
+				break;
+			case 1:
+				Point1 = value;
+				break;
+			case 2:
+				Point2 = value;
+				break;
+			case 3:
+				Point3 = value;
+				break;
+			case 4:
+				Point4 = value;
+				break;
+			case 5:
+				Point5 = value;
+				break;
+			}
+		}
+	}
+}

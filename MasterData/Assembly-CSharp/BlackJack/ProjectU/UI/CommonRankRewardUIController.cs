@@ -1,0 +1,72 @@
+using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Utility;
+using UnityEngine;
+
+namespace BlackJack.ProjectU.UI;
+
+public class CommonRankRewardUIController : UIControllerBase
+{
+	private GameObjectPool<CommonRankRewardItemUIController> m_itemPool = new GameObjectPool<CommonRankRewardItemUIController>();
+
+	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
+	public CommonUIStateController m_mainStateCtrl;
+
+	[AutoBind("./Detail/BlackBGButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_backButton;
+
+	[AutoBind("./Detail/Panels/PointRace/ScrollView/Viewport/Content", AutoBindAttribute.InitState.NotInit, false)]
+	public RectTransform m_itemRoot;
+
+	[AutoBind("./Detail/Panels/PointRace/ScrollView/Viewport/Content/KnockOutItem", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_itemObj;
+
+	[AutoBind("./BG", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_backBgButton;
+
+	protected override void OnBindFiledsCompleted()
+	{
+		base.OnBindFiledsCompleted();
+		GameObjectUtility.AddControllerToGameObject<CommonRankRewardItemUIController>(m_itemObj);
+		m_itemPool.Setup(m_itemObj, m_itemRoot.gameObject);
+		m_itemObj.SetActiveSafely(_1: false);
+	}
+
+	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	{
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+	}
+
+	public void UpdatePanel(int _1)
+	{
+		m_itemPool.Deactive();
+		foreach (ConfigDataRankingListRewardInfo value in ConfigDataLoader.Instance.GetAllConfigDataRankingListRewardInfo().Values)
+		{
+			if (value.GroupID == _1)
+			{
+				bool _2 = false;
+				CommonRankRewardItemUIController commonRankRewardItemUIController = m_itemPool.Allocate(out _2);
+				if (_2)
+				{
+					commonRankRewardItemUIController.Init();
+				}
+				commonRankRewardItemUIController.UpdateItem(value.ID);
+			}
+		}
+		Vector2 anchoredPosition = m_itemRoot.anchoredPosition;
+		anchoredPosition.y = 0f;
+		m_itemRoot.anchoredPosition = anchoredPosition;
+	}
+
+	public void SetRewardScrollRect()
+	{
+		foreach (CommonRankRewardItemUIController item in m_itemPool.GetList())
+		{
+			if (item.gameObject.activeSelf)
+			{
+				item.SetScrollRect();
+			}
+		}
+	}
+}

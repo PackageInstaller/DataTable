@@ -1,0 +1,116 @@
+{
+  "ID": 1001,
+  "ActivityId": 267201,
+  "OpenCondition": [
+    {
+      "CondType": "ConditionType_UnrealSeaLevelComplete",
+      "P1": 7202
+    }
+  ],
+  "MapIdList": [
+    1,
+    2
+  ],
+  "HandbookRewards": [
+    {
+      "XiShuaiNum": 10,
+      "DropId": 351722301
+    },
+    {
+      "XiShuaiNum": 20,
+      "DropId": 351722302
+    },
+    {
+      "XiShuaiNum": 30,
+      "DropId": 351722303
+    },
+    {
+      "XiShuaiNum": 40,
+      "DropId": 351722304
+    },
+    {
+      "XiShuaiNum": 50,
+      "DropId": 351722305
+    }
+  ],
+  "InitItems": [
+    {
+      "ID": 1,
+      "Count": 5
+    },
+    {
+      "ID": 2,
+      "Count": 5
+    }
+  ],
+  "CricketLuckMax": 1000,
+  "KingGridLuckStepList": [
+    {
+      "Luck": 500,
+      "KingGridCount": 1
+    },
+    {
+      "Luck": 700,
+      "KingGridCount": 2
+    },
+    {
+      "Luck": 900,
+      "KingGridCount": 3
+    }
+  ],
+  "KingGridMax": 4,
+  "KingPromoteMaxNumerator": 200,
+  "KingPromoteLuckFactor": 5000,
+  "ProbabilityDenominator": 1000,
+  "KingWeightInc": 300,
+  "NormalWeightInc": 300,
+  "CatchDurationSec": 30,
+  "AutoSellMaxGrade": 3,
+  "CricketJarCapacity": 50,
+  "CurrencyItemId": 400021226,
+  "InitCrickets": [
+    {
+      "NormalColorId": 115,
+      "NormalPartId": 89,
+      "FromCatchNodeId": 101,
+      "FromCatchPointId": 1001
+    },
+    {
+      "NormalColorId": 121,
+      "NormalPartId": 97,
+      "FromCatchNodeId": 101,
+      "FromCatchPointId": 1001
+    },
+    {
+      "NormalColorId": 127,
+      "NormalPartId": 73,
+      "FromCatchNodeId": 101,
+      "FromCatchPointId": 1001
+    }
+  ],
+  "CaptureSingConfigId": 1,
+  "IndentifySuccDialogIds": [
+    720211963,
+    720211964,
+    720211965
+  ],
+  "IndentifyFailDialogIds": [
+    720211960,
+    720211961
+  ],
+  "HandbookButtonUnlockConditionList": [
+    {
+      "CondType": "ConditionType_TaiWuXiShuaiGetHandbook",
+      "P1": 4,
+      "P2": 1001
+    }
+  ],
+  "CricketJarButtonUnlockConditionList": [
+    {
+      "CondType": "ConditionType_TaiWuXiShuaiGetHandbook",
+      "P1": 4,
+      "P2": 1001
+    }
+  ],
+  "OpenConditionDescStrKey": "ST:268659"
+}

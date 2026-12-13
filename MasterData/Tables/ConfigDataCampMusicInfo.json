@@ -1,0 +1,424 @@
+[
+  {
+    "Type": "CampMusicType_HomeBGM",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:262822",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 1001,
+    "Type": "CampMusicType_HomeBGM",
+    "MusicAssetPath": "BGM_Home_01",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:135183",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 1002,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_HomeBGMUnlock",
+        "P1": 3
+      }
+    ],
+    "Type": "CampMusicType_HomeBGM",
+    "MusicAssetPath": "BGM_Home_03",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:122993",
+    "UnlockErrorStrKey": "ST:264051"
+  },
+  {
+    "ID": 1003,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_HomeBGMUnlock",
+        "P1": 4
+      }
+    ],
+    "Type": "CampMusicType_HomeBGM",
+    "MusicAssetPath": "BGM_Home_02",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:122991",
+    "UnlockErrorStrKey": "ST:264051"
+  },
+  {
+    "ID": 1004,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_HomeBGMUnlock",
+        "P1": 5
+      }
+    ],
+    "Type": "CampMusicType_HomeBGM",
+    "MusicAssetPath": "BGM_Home_04",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:148046",
+    "UnlockErrorStrKey": "ST:264051"
+  },
+  {
+    "ID": 1005,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_HomeBGMUnlock",
+        "P1": 6
+      }
+    ],
+    "Type": "CampMusicType_HomeBGM",
+    "MusicAssetPath": "BGM_Emotion_Silent_3",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:150571",
+    "UnlockErrorStrKey": "ST:264051"
+  },
+  {
+    "ID": 2001,
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_UNEKO",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:261186",
+    "UnlockErrorStrKey": "ST:264052"
+  },
+  {
+    "ID": 2002,
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_TianDiJie",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:261187",
+    "UnlockErrorStrKey": "ST:264052"
+  },
+  {
+    "ID": 2003,
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_HuangSha",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:261188",
+    "UnlockErrorStrKey": "ST:264052"
+  },
+  {
+    "ID": 2004,
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_ALiang",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:261189",
+    "UnlockErrorStrKey": "ST:264052"
+  },
+  {
+    "ID": 2005,
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_YuXu",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:261190",
+    "UnlockErrorStrKey": "ST:264052"
+  },
+  {
+    "ID": 2006,
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_LuShaoYi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_02b.png@Diancang_CD_02b",
+    "NameStrKey": "ST:261191",
+    "UnlockErrorStrKey": "ST:264052"
+  },
+  {
+    "ID": 2007,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 4
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_TieShouXiaHouYi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang52_CD_01b.png@Diancang52_CD_01b",
+    "NameStrKey": "ST:261192",
+    "UnlockErrorStrKey": "ST:264053"
+  },
+  {
+    "ID": 2008,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 4
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_BingLi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang52_CD_01b.png@Diancang52_CD_01b",
+    "NameStrKey": "ST:261193",
+    "UnlockErrorStrKey": "ST:264053"
+  },
+  {
+    "ID": 2009,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 4
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_PanShaBao",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang52_CD_01b.png@Diancang52_CD_01b",
+    "NameStrKey": "ST:261194",
+    "UnlockErrorStrKey": "ST:264053"
+  },
+  {
+    "ID": 2010,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 4
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_QianNianZhiYou",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang52_CD_01b.png@Diancang52_CD_01b",
+    "NameStrKey": "ST:261195",
+    "UnlockErrorStrKey": "ST:264053"
+  },
+  {
+    "ID": 2011,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 4
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_LongJuDao",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang52_CD_01b.png@Diancang52_CD_01b",
+    "NameStrKey": "ST:261196",
+    "UnlockErrorStrKey": "ST:264053"
+  },
+  {
+    "ID": 2012,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 2
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_YaoYuXi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang_CD_01b.png@Diancang_CD_01b",
+    "NameStrKey": "ST:219442",
+    "UnlockErrorStrKey": "ST:264054"
+  },
+  {
+    "ID": 2013,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 3
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_HanWuShaSP",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang50_07.png@Diancang50_07",
+    "NameStrKey": "ST:229372",
+    "UnlockErrorStrKey": "ST:264055"
+  },
+  {
+    "ID": 2014,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 5
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_YinChuanGongZhu",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang53_07.png@Diancang53_07",
+    "NameStrKey": "ST:100572",
+    "UnlockErrorStrKey": "ST:264056"
+  },
+  {
+    "ID": 2015,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 6
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_JianXinWuXie",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang59_07.png@Diancang59_07",
+    "NameStrKey": "ST:242500",
+    "UnlockErrorStrKey": "ST:264057"
+  },
+  {
+    "ID": 2016,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 7
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_NuMuXiaoQi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang63_07.png@Diancang63_07",
+    "NameStrKey": "ST:249911",
+    "UnlockErrorStrKey": "ST:264058"
+  },
+  {
+    "ID": 2017,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 8
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_Yunjieyuedi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang66_07.png@Diancang66_07",
+    "NameStrKey": "ST:256049",
+    "UnlockErrorStrKey": "ST:264059"
+  },
+  {
+    "ID": 2018,
+    "UnlockCondition": [
+      {
+        "CondType": "ConditionType_URLBoxVersionUnlock",
+        "P1": 9
+      }
+    ],
+    "Type": "CampMusicType_URLBoxMusic",
+    "MusicAssetPath": "BGM_Theme_DuWanSanQing",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/Diancang/Diancang69_07.png@Diancang69_07",
+    "NameStrKey": "ST:261182",
+    "UnlockErrorStrKey": "ST:264060"
+  },
+  {
+    "ID": 3001,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_NieXiaoQian",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Niexiaoqian_CD.png@Niexiaoqian_CD",
+    "NameStrKey": "ST:272213",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3002,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_ZhanZhao",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Zhanzhao_CD.png@Zhanzhao_CD",
+    "NameStrKey": "ST:272214",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3003,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_QingShe",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Qing_CD.png@Qing_CD",
+    "NameStrKey": "ST:272215",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3004,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_FaHai",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Fahai_CD.png@Fahai_CD",
+    "NameStrKey": "ST:272216",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3005,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Combat_MiaoXiZiZai",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Dunhuang_CD.png@Dunhuang_CD",
+    "NameStrKey": "ST:272217",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3006,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_XinYuan",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Xiyou_CD.png@Xiyou_CD",
+    "NameStrKey": "ST:272218",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3007,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_FengShen",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Fengshen_CD.png@Fengshen_CD",
+    "NameStrKey": "ST:272219",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3008,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_ZhaoYun",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Zhaoyun_CD.png@Zhaoyun_CD",
+    "NameStrKey": "ST:272220",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3009,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_LiBai_ZuiYueXing",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Libai_CD.png@Libai_CD",
+    "NameStrKey": "ST:272221",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 3010,
+    "Type": "CampMusicType_JiuZhouZhiYi",
+    "MusicAssetPath": "BGM_Theme_QianQiuYiNuo_BanZou",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Sanguo2_CD.png@Sanguo2_CD",
+    "NameStrKey": "ST:272222",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4001,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "BGM_Theme_HuanShenJie",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Huanshenjie_CD.png@Huanshenjie_CD",
+    "NameStrKey": "ST:272223",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4002,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "BGM_Theme_HuanShenPiano",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Huanshenjie_CD.png@Huanshenjie_CD",
+    "NameStrKey": "ST:272224",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4003,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "BGM_Theme_YiJianLu",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Yijianlu_CD.png@Yijianlu_CD",
+    "NameStrKey": "ST:272225",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4004,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "BGM_Theme_SouShenHome",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Soushen_CD.png@Soushen_CD",
+    "NameStrKey": "ST:272226",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4005,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "BGM_Combat_LuoYuanNuHuang",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Yinxi_CD.png@Yinxi_CD",
+    "NameStrKey": "ST:272227",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4006,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "BGM_Theme_BaWangBieJi",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Miaoyi_CD.png@Miaoyi_CD",
+    "NameStrKey": "ST:272228",
+    "UnlockErrorStrKey": "ST:262541"
+  },
+  {
+    "ID": 4007,
+    "Type": "CampMusicType_TianDiJi",
+    "MusicAssetPath": "ShenBingLi_WuYang_BanZou",
+    "MusicIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/CollectionImage_ABS/NoTag/CD/Shenhuangbingli_CD.png@Shenhuangbingli_CD",
+    "NameStrKey": "ST:272229",
+    "UnlockErrorStrKey": "ST:262541"
+  }
+]

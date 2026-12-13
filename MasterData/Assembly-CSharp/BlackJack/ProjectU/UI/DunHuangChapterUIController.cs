@@ -1,0 +1,200 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.Common.Components.Base;
+using BlackJack.ProjectU.Utility;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace BlackJack.ProjectU.UI;
+
+public class DunHuangChapterUIController : UIControllerBase
+{
+	public CommonUIStateController m_mainUIState;
+
+	public ButtonEx[] m_chapterBtnList;
+
+	public DunHuangChapterStageBtnUI[] m_stageBtnList;
+
+	public int m_currentChapterIndex;
+
+	public WaitForSeconds m_wait = new WaitForSeconds(0.1f);
+
+	[AutoBind("./Root/LeftTopGroup/BackButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_backButton;
+
+	[AutoBind("./Root/FirstChapter", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_firstChapter;
+
+	[AutoBind("./Root/SecondChapter", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_secondChapter;
+
+	[AutoBind("./Root/ThirdChapter", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_thirdChapter;
+
+	[AutoBind("./Root/ChapterButtonGroup/Chapter1-6", AutoBindAttribute.InitState.NotInit, false)]
+	public CommonUIStateController m_chapter1_6;
+
+	[AutoBind("./Root/ChapterButtonGroup/Chapter1-6/Chapter1", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_stageBtnTemplate;
+
+	[AutoBind("./Root/QiChengButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_qiChengButton;
+
+	[AutoBind("./Root/QiChengButton/ui_icon_qicheng_Graphic_Prefab", AutoBindAttribute.InitState.NotInit, false)]
+	private SpineActor m_qiChengUIState;
+
+	[AutoBind("./Root/QiChengButton/Energy", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_energy;
+
+	[AutoBind("./Root/QiChengButton/Energy/Text", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_energyValueText;
+
+	[AutoBind("./Root/PaintingRepairButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_repairBtn;
+
+	[AutoBind("./Root/RightTopChapterGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_levelNameText;
+
+	[AutoBind("./Root/RightTopChapterGroup/Text1", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_chapterNametext;
+
+	public event Action<int, int> EventOnStageBtnClick;
+
+	protected override void OnBindFiledsCompleted()
+	{
+		base.OnBindFiledsCompleted();
+		m_mainUIState = GetComponent<CommonUIStateController>();
+		m_chapterBtnList = new ButtonEx[3] { m_firstChapter, m_secondChapter, m_thirdChapter };
+		m_stageBtnTemplate.SetActiveSafely(_1: false);
+		ConfigDataUnrealSeaSetting  = null;
+		List<ConfigDataUnrealSeaInfo> confList = DunHuangHelper.GetConfList(ref );
+		if (confList != null)
+		{
+			m_stageBtnList = new DunHuangChapterStageBtnUI[confList.Count];
+			for (int i = 0; i < confList.Count; i++)
+			{
+				int iD = confList.get_Item(i).ID;
+				ConfigDataDunHuangUIComplement uiConfig = ConfigDataLoader.Instance.GetConfigDataDunHuangUIComplement(iD);
+				DunHuangChapterStageBtnUI dunHuangChapterStageBtnUI = GameObjectUtility.AddControllerToGameObject<DunHuangChapterStageBtnUI>(UnityEngine.Object.Instantiate(m_stageBtnTemplate, m_chapter1_6.transform));
+				int stageIndex = i + 1;
+				dunHuangChapterStageBtnUI.m_btn.OnClick.AddListener(() =>
+				{
+					int chpaterIndex = uiConfig.ChpaterIndex;
+					if (EventOnStageBtnClick != null)
+					{
+						EventOnStageBtnClick(chpaterIndex, stageIndex);
+					}
+				});
+				m_stageBtnList[i] = dunHuangChapterStageBtnUI;
+			}
+		}
+		else
+		{
+			Debug.LogError("OnBindFiledsCompleted dunhuangStageConfig is NULL");
+		}
+		m_qiChengUIState.Init();
+		m_qiChengUIState.Play("qicheng", 0f, true);
+	}
+
+	public UIProcess ShowMainUI(bool _1)
+	{
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
+	}
+
+	public void InitUIState()
+	{
+		ConfigDataUnrealSeaSetting  = null;
+		List<ConfigDataUnrealSeaInfo> confList = DunHuangHelper.GetConfList(ref );
+		if (confList != null)
+		{
+			for (int i = 0; i < confList.Count; i++)
+			{
+				if (m_stageBtnList.Length > i)
+				{
+					m_stageBtnList[i].RefreshUI(confList.get_Item(i).ID);
+					m_stageBtnList[i].SetActiveSafely(_1: false);
+				}
+			}
+			ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
+			for (int j = 0; j < m_chapterBtnList.Length; j++)
+			{
+				int _2 = 0;
+				int _3 = 0;
+				DunHuangHelper.GetFirstStageIndexByChapterIndex(j + 1, out _2);
+				bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024yTD(activityInfo._0024dCe(), _2, out _3);
+				m_chapterBtnList[j].GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Unselected" : "Lock", true);
+			}
+		}
+		else
+		{
+			Debug.LogError("InitUIState dunhuangStageConfig is NULL");
+		}
+		m_currentChapterIndex = -1;
+	}
+
+	public void RefreshUI(int _1, int _1)
+	{
+		Debug.Log($"chapterIndex: {_1}, stageIndex: {_1}");
+		m_stageBtnTemplate.SetActiveSafely(_1: false);
+		for (int i = 0; i < m_chapterBtnList.Length; i++)
+		{
+			if (!m_chapterBtnList[i].GetComponent<CommonUIStateController>().CheckCurrentUIState("Lock"))
+			{
+				if (_1 - 1 == i)
+				{
+					m_chapterBtnList[i].GetComponent<CommonUIStateController>().SetToUIStateExtra("Selected", false, false);
+				}
+				else
+				{
+					m_chapterBtnList[i].GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselected", false, false);
+				}
+			}
+		}
+		for (int j = 0; j < m_stageBtnList.Length; j++)
+		{
+			m_stageBtnList[j].SetSelect(_1 - 1 == j);
+		}
+		if (_1 != m_currentChapterIndex)
+		{
+			DunHuangChapterStageBtnUI[] stageBtnList = m_stageBtnList;
+			for (int k = 0; k < stageBtnList.Length; k++)
+			{
+				stageBtnList[k].SetActiveSafely(_1: false);
+			}
+			StartCoroutine(ShowChapterStageBtn(_1));
+		}
+		m_currentChapterIndex = _1;
+	}
+
+	private IEnumerator ShowChapterStageBtn(int _1)
+	{
+		Dictionary<int, ConfigDataDunHuangUIComplement> dunhuangUIConfigDic = ConfigDataLoader.Instance.GetAllConfigDataDunHuangUIComplement();
+		ConfigDataUnrealSeaSetting _2 = null;
+		List<ConfigDataUnrealSeaInfo> unrealSeaConfigList = DunHuangHelper.GetConfList(ref _2);
+		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", _1: false);
+		if (unrealSeaConfigList != null)
+		{
+			for (int i = 0; i < unrealSeaConfigList.Count; i++)
+			{
+				if (dunhuangUIConfigDic.get_Item(unrealSeaConfigList.get_Item(i).ID).ChpaterIndex == _1)
+				{
+					m_stageBtnList[i].SetActiveSafely(_1: true);
+					m_stageBtnList[i].Show();
+					yield return m_wait;
+				}
+			}
+		}
+		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", _1: true);
+	}
+
+	private void OnDisable()
+	{
+		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", _1: true);
+	}
+}

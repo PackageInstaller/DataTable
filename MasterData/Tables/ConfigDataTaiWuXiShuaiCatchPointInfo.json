@@ -1,0 +1,722 @@
+[
+  {
+    "ID": 1001,
+    "Weight": 32,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 2
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 4
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 6
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 48
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Caocong01.png@Taiwu_01_Catch_Common_Caocong01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_grass_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1002,
+    "Weight": 28,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 4
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 6
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 8
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 16
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 32
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 44
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Kumu02.png@Taiwu_01_Catch_Common_Kumu02",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_wood_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1003,
+    "Weight": 24,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 6
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 8
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 20
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 30
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 40
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Tuqiu01.png@Taiwu_01_Catch_Common_Tuqiu01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_hill_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1004,
+    "Weight": 20,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 8
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 36
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Tiandi02.png@Taiwu_01_Catch_Common_Tiandi02",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_farm_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1005,
+    "Weight": 16,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 28
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 56
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 64
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Shidui03.png@Taiwu_01_Catch_Common_Shidui03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_stone_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1006,
+    "Weight": 12,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 16
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 32
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 32
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 56
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Waguan03.png@Taiwu_01_Catch_Common_Waguan03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_crock_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1007,
+    "Weight": 7,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 16
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 18
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 18
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 36
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 48
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Chaidui01.png@Taiwu_01_Catch_Common_Chaidui01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_rick_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1008,
+    "Weight": 5,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 15
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 15
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 25
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 40
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 40
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Shandong02.png@Taiwu_01_Catch_Common_Shandong02",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_cave_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1009,
+    "Weight": 3,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 15
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 22
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 44
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 32
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Qingzhuan03.png@Taiwu_01_Catch_Common_Qingzhuan03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_stone_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 1010,
+    "Weight": 2,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 11
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 48
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 24
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Fenmu03.png@Taiwu_01_Catch_Common_Fenmu03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_cave_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2001,
+    "Weight": 32,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 2
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 4
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 6
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 48
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Caocong03.png@Taiwu_01_Catch_Common_Caocong03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_grass_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2002,
+    "Weight": 28,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 4
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 6
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 8
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 16
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 32
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 44
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Kumu03.png@Taiwu_01_Catch_Common_Kumu03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_wood_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2003,
+    "Weight": 24,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 6
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 8
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 20
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 30
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 40
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Tuqiu02.png@Taiwu_01_Catch_Common_Tuqiu02",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_hill_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2004,
+    "Weight": 20,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 8
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 36
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Tuqiu02.png@Taiwu_01_Catch_Common_Tuqiu02",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_farm_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2005,
+    "Weight": 16,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 28
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 56
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 64
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Shidui02.png@Taiwu_01_Catch_Common_Shidui02",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_stone_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2006,
+    "Weight": 12,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 16
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 32
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 32
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 56
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Waguan01.png@Taiwu_01_Catch_Common_Waguan01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_crock_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2007,
+    "Weight": 7,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 16
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 18
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 18
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 36
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 48
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Chaidui03.png@Taiwu_01_Catch_Common_Chaidui03",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_rick_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2008,
+    "Weight": 5,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 15
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 15
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 25
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 40
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 40
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Shandong01.png@Taiwu_01_Catch_Common_Shandong01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_cave_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2009,
+    "Weight": 3,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 14
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 15
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 22
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 44
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 32
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Qingzhuan01.png@Taiwu_01_Catch_Common_Qingzhuan01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_stone_Graphic_Prefab.prefab"
+  },
+  {
+    "ID": 2010,
+    "Weight": 2,
+    "ColorWeights": [
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Cyan",
+        "Weight": 10
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Yellow",
+        "Weight": 11
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Purple",
+        "Weight": 12
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Red",
+        "Weight": 24
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_Black",
+        "Weight": 48
+      },
+      {
+        "ColorType": "TaiWuXiShuaiCricketColorType_White",
+        "Weight": 24
+      }
+    ],
+    "NormalColorGroupId": 1,
+    "NormalPartGroupId": 1,
+    "TrueColorGroupId": 1,
+    "RareCricketGroupId": 1,
+    "CatchPointIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB72TaiWuImage_ABS/NoTag/PointType/Taiwu_01_Catch_Common_Fenmu01.png@Taiwu_01_Catch_Common_Fenmu01",
+    "CatchPointPrefab": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_cricket/cricket_cave_Graphic_Prefab.prefab"
+  }
+]

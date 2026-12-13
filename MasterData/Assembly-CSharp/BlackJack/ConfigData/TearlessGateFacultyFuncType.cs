@@ -1,0 +1,27 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum TearlessGateFacultyFuncType
+{
+	[OriginalName("TearlessGateFacultyFuncType_None")]
+	TearlessGateFacultyFuncType_None,
+	[OriginalName("TearlessGateFacultyFuncType_Buf")]
+	TearlessGateFacultyFuncType_Buf,
+	[OriginalName("TearlessGateFacultyFuncType_StoreSellingCountAdd")]
+	TearlessGateFacultyFuncType_StoreSellingCountAdd,
+	[OriginalName("TearlessGateFacultyFuncType_StoreItemDiscountOnSell")]
+	TearlessGateFacultyFuncType_StoreItemDiscountOnSell,
+	[OriginalName("TearlessGateFacultyFuncType_SkipNormalMonster")]
+	TearlessGateFacultyFuncType_SkipNormalMonster,
+	[OriginalName("TearlessGateFacultyFuncType_SkipBossMonster")]
+	TearlessGateFacultyFuncType_SkipBossMonster,
+	[OriginalName("TearlessGateFacultyFuncType_Drop")]
+	TearlessGateFacultyFuncType_Drop,
+	[OriginalName("TearlessGateFacultyFuncType_DropOnPerfectExploration")]
+	TearlessGateFacultyFuncType_DropOnPerfectExploration,
+	[OriginalName("TearlessGateFacultyFuncType_StoreItemDiscountOnSellByPassiveItemCount")]
+	TearlessGateFacultyFuncType_StoreItemDiscountOnSellByPassiveItemCount,
+	[OriginalName("TearlessGateFacultyFuncType_KillMonsterAfterDamageByHpPercent")]
+	TearlessGateFacultyFuncType_KillMonsterAfterDamageByHpPercent
+}

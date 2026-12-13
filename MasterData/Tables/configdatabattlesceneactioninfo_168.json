@@ -1,0 +1,931 @@
+[
+  {
+    "ID": 999991193,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      2000
+    ]
+  },
+  {
+    "ID": 999991194,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      5
+    ],
+    "Param3": [
+      {
+        "X": 7
+      }
+    ]
+  },
+  {
+    "ID": 999991195,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      2000
+    ]
+  },
+  {
+    "ID": 999991201,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      999991201
+    ]
+  },
+  {
+    "ID": 999991202,
+    "ActionType": "BattleSceneActionType_TerrainEffect",
+    "Param1": [
+      10000158
+    ],
+    "Param2": [
+      10000
+    ],
+    "Param3": [
+      {
+        "X": 11,
+        "Y": 4
+      }
+    ]
+  },
+  {
+    "ID": 999991203,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      1
+    ]
+  },
+  {
+    "ID": 999991204,
+    "ActionType": "BattleSceneActionType_ActorAnimation",
+    "Param1": [
+      101
+    ],
+    "Param2": [
+      -1
+    ],
+    "Param4": [
+      100
+    ],
+    "Param5": "Story_Smile",
+    "Param6": [
+      0
+    ]
+  },
+  {
+    "ID": 999991205,
+    "ActionType": "BattleSceneActionType_ActorAnimation",
+    "Param1": [
+      101
+    ],
+    "Param2": [
+      -1
+    ],
+    "Param4": [
+      100
+    ],
+    "Param5": "Story_Talk",
+    "Param6": [
+      0
+    ]
+  },
+  {
+    "ID": 999991206,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      860000201
+    ]
+  },
+  {
+    "ID": 999991207,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 3
+      }
+    ]
+  },
+  {
+    "ID": 999991208,
+    "ActionType": "BattleSceneActionType_SummonNear",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      15
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 3
+      }
+    ],
+    "Param4": [
+      131010531
+    ],
+    "Param6": [
+      1
+    ],
+    "Param7": [
+      {
+        "X": 1,
+        "Y": 6
+      }
+    ],
+    "Param8": [
+      10000
+    ],
+    "Param9": [
+      1
+    ],
+    "Param10": [
+      215
+    ],
+    "Param11": [
+      2
+    ]
+  },
+  {
+    "ID": 999991209,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      500
+    ]
+  },
+  {
+    "ID": 999991210,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 9
+      }
+    ]
+  },
+  {
+    "ID": 999991211,
+    "ActionType": "BattleSceneActionType_SummonNear",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      15
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 9
+      }
+    ],
+    "Param4": [
+      131010531
+    ],
+    "Param6": [
+      1
+    ],
+    "Param7": [
+      {
+        "X": 1,
+        "Y": 6
+      }
+    ],
+    "Param8": [
+      10000
+    ],
+    "Param9": [
+      1
+    ],
+    "Param10": [
+      216
+    ],
+    "Param11": [
+      2
+    ]
+  },
+  {
+    "ID": 999991212,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 1,
+        "Y": 6
+      }
+    ]
+  },
+  {
+    "ID": 999991213,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      860000202
+    ]
+  },
+  {
+    "ID": 999991214,
+    "ActionType": "BattleSceneActionType_SummonNear",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      15
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 3
+      }
+    ],
+    "Param4": [
+      131010531
+    ],
+    "Param6": [
+      -2
+    ],
+    "Param7": [
+      {
+        "X": 1,
+        "Y": 6
+      }
+    ],
+    "Param8": [
+      10000
+    ],
+    "Param9": [
+      1
+    ],
+    "Param10": [
+      215
+    ],
+    "Param11": [
+      2
+    ]
+  },
+  {
+    "ID": 999991215,
+    "ActionType": "BattleSceneActionType_SummonNear",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      15
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 9
+      }
+    ],
+    "Param4": [
+      131010531
+    ],
+    "Param6": [
+      -2
+    ],
+    "Param7": [
+      {
+        "X": 1,
+        "Y": 6
+      }
+    ],
+    "Param8": [
+      10000
+    ],
+    "Param9": [
+      1
+    ],
+    "Param10": [
+      216
+    ],
+    "Param11": [
+      2
+    ]
+  },
+  {
+    "ID": 999991216,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      300
+    ],
+    "SkipCondId": 1,
+    "ActionSoundName": "1"
+  },
+  {
+    "ID": 999991221,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      999991220
+    ]
+  },
+  {
+    "ID": 999991222,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param3": [
+      {
+        "X": 5,
+        "Y": 15
+      }
+    ]
+  },
+  {
+    "ID": 999991223,
+    "ActionType": "BattleSceneActionType_TerrainEffect",
+    "Param1": [
+      10000158
+    ],
+    "Param2": [
+      10999
+    ],
+    "Param3": [
+      {
+        "X": 5,
+        "Y": 15
+      }
+    ]
+  },
+  {
+    "ID": 999991224,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 12
+      }
+    ]
+  },
+  {
+    "ID": 999991225,
+    "ActionType": "BattleSceneActionType_TerrainEffect",
+    "Param1": [
+      10000158
+    ],
+    "Param2": [
+      11000
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 12
+      }
+    ]
+  },
+  {
+    "ID": 999991226,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      999991221
+    ]
+  },
+  {
+    "ID": 999991300,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      300
+    ]
+  },
+  {
+    "ID": 999991500,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      500
+    ]
+  },
+  {
+    "ID": 999999101,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900005
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999102,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900007
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999103,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900008
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999104,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900009
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999105,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900010
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999107,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900012
+    ],
+    "Param2": [
+      212
+    ]
+  },
+  {
+    "ID": 999999108,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900013
+    ],
+    "Param2": [
+      101
+    ]
+  },
+  {
+    "ID": 999999109,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      106
+    ],
+    "Param5": "Shock"
+  },
+  {
+    "ID": 999999110,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "Idle"
+  },
+  {
+    "ID": 999999111,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "Fear"
+  },
+  {
+    "ID": 999999112,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "fun"
+  },
+  {
+    "ID": 999999113,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900013
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999114,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900014
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999115,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900015
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999116,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900016
+    ],
+    "Param2": [
+      111
+    ]
+  },
+  {
+    "ID": 999999117,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900017
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999118,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900018
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999119,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "MouthSmile_L"
+  },
+  {
+    "ID": 999999120,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "Unhappy"
+  },
+  {
+    "ID": 999999121,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      106
+    ],
+    "Param5": "Idle"
+  },
+  {
+    "ID": 999999122,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      106
+    ],
+    "Param5": "Happy"
+  },
+  {
+    "ID": 999999123,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "Angry"
+  },
+  {
+    "ID": 999999124,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "Smile"
+  },
+  {
+    "ID": 999999125,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900019
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999126,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900020
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999127,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      100
+    ],
+    "Param5": "Idle"
+  },
+  {
+    "ID": 999999128,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      102
+    ],
+    "Param5": "Fear"
+  },
+  {
+    "ID": 999999129,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      102
+    ],
+    "Param5": "Idle"
+  },
+  {
+    "ID": 999999130,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      102
+    ],
+    "Param5": "Smile_eye"
+  },
+  {
+    "ID": 999999131,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      102
+    ],
+    "Param5": "Smile"
+  },
+  {
+    "ID": 999999132,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      200
+    ],
+    "Param2": [
+      101
+    ],
+    "Param5": "Angry"
+  },
+  {
+    "ID": 999999133,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      105
+    ],
+    "Param5": "Shock，2，Normal"
+  },
+  {
+    "ID": 999999134,
+    "ActionType": "BattleSceneActionType_MorphAnimation",
+    "Param1": [
+      230
+    ],
+    "Param2": [
+      105
+    ],
+    "Param5": "Idle"
+  },
+  {
+    "ID": 999999135,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27900024
+    ],
+    "Param2": [
+      102
+    ]
+  },
+  {
+    "ID": 999999136,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27910020
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999137,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27910021
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999138,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      27910022
+    ],
+    "Param2": [
+      103
+    ]
+  },
+  {
+    "ID": 999999222,
+    "ActionType": "BattleSceneActionType_TimeLine",
+    "Param1": [
+      0
+    ]
+  },
+  {
+    "ID": 1860000001,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110141001
+    ]
+  },
+  {
+    "ID": 1860000002,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 9,
+        "Y": 11
+      }
+    ]
+  },
+  {
+    "ID": 1860000003,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110141003
+    ]
+  },
+  {
+    "ID": 1860000004,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 5,
+        "Y": 10
+      }
+    ]
+  },
+  {
+    "ID": 1860000005,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110141005
+    ]
+  },
+  {
+    "ID": 1861000001,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110131001
+    ]
+  },
+  {
+    "ID": 1861000002,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 11,
+        "Y": 7
+      }
+    ]
+  },
+  {
+    "ID": 1861000003,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      500
+    ]
+  },
+  {
+    "ID": 1861000004,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 3
+      }
+    ]
+  },
+  {
+    "ID": 1861000005,
+    "ActionType": "BattleSceneActionType_Delay",
+    "Param1": [
+      500
+    ]
+  },
+  {
+    "ID": 1861000006,
+    "ActionType": "BattleSceneActionType_CameraFocusPosition",
+    "Param1": [
+      10
+    ],
+    "Param3": [
+      {
+        "X": 7,
+        "Y": 5
+      }
+    ]
+  },
+  {
+    "ID": 1861000007,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110131002
+    ]
+  },
+  {
+    "ID": 1862000001,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110151001
+    ]
+  },
+  {
+    "ID": 1862000006,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2110161001
+    ]
+  },
+  {
+    "ID": 1862000007,
+    "ActionType": "BattleSceneActionType_Dialog",
+    "Param1": [
+      2010310001
+    ]
+  }
+]

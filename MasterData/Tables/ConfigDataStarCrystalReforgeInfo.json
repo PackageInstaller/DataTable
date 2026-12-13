@@ -1,0 +1,35 @@
+{
+  "ID": 1,
+  "ReforgeInfos": [
+    {
+      "SlotType": "StarCrystalSlotType_AttackPhysic",
+      "PoolId": 3
+    },
+    {
+      "SlotType": "StarCrystalSlotType_AttackMagic",
+      "PoolId": 6
+    },
+    {
+      "SlotType": "StarCrystalSlotType_DefendPhysic",
+      "PoolId": 9
+    },
+    {
+      "SlotType": "StarCrystalSlotType_DefendMagic",
+      "PoolId": 12
+    },
+    {
+      "SlotType": "StarCrystalSlotType_HpPhysic",
+      "PoolId": 15
+    },
+    {
+      "SlotType": "StarCrystalSlotType_HpMagic",
+      "PoolId": 18
+    }
+  ],
+  "ConsumeItemID": 400020505,
+  "ConsumeItemNum": 1,
+  "SupportLevels": [
+    11,
+    12
+  ]
+}

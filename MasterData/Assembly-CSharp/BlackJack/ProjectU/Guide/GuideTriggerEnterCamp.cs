@@ -1,0 +1,34 @@
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.WorldMap;
+
+namespace BlackJack.ProjectU.Guide;
+
+[GuideTriggerAttibute(UserGuideTriggerType.UserGuideTriggerType_EnterCamp)]
+public class GuideTriggerEnterCamp : GuideTrigger
+{
+	protected override void RegisterListener()
+	{
+		base.RegisterListener();
+		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnEnterCompleted, TryTrigger);
+		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnEnterMapEnd, TryTrigger);
+	}
+
+	protected override void UnregisterListener()
+	{
+		base.UnregisterListener();
+		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnEnterCompleted, TryTrigger);
+		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnEnterMapEnd, TryTrigger);
+	}
+
+	protected override bool CheckTrigger()
+	{
+		return WorldMapUtil.CurrentStateIsCamp;
+	}
+
+	protected override void OnTriggerFailed()
+	{
+		base.OnTriggerFailed();
+		LogCondition();
+	}
+}

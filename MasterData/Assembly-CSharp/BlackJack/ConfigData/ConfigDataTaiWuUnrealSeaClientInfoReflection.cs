@@ -1,0 +1,24 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public static class ConfigDataTaiWuUnrealSeaClientInfoReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static ConfigDataTaiWuUnrealSeaClientInfoReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CihDb25maWdEYXRhVGFpV3VVbnJlYWxTZWFDbGllbnRJbmZvLnByb3RvEhRC\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\n            U3ViRGF0YURlZmluZS5wcm90byJnCiJDb25maWdEYXRhVGFpV3VVbnJlYWxT\n            ZWFDbGllbnRJbmZvEgoKAklEGAIgASgFEg4KBk1hcElkcxgDIAMoBRIUCgxN\n            YXBOb2RlUGF0aHMYBCADKAkSDwoHTm9kZUlkcxgFIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		{
+			ConfigTypeDefineReflection.Descriptor,
+			SubDataDefineReflection.Descriptor
+		}, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[1]
+		{
+			new GeneratedClrTypeInfo(typeof(ConfigDataTaiWuUnrealSeaClientInfo), ConfigDataTaiWuUnrealSeaClientInfo.Parser, new string[4] { "ID", "MapIds", "MapNodePaths", "NodeIds" }, null, null, null)
+		}));
+	}
+}

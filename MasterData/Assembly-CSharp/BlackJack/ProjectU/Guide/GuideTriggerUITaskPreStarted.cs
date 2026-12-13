@@ -1,0 +1,33 @@
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+
+namespace BlackJack.ProjectU.Guide;
+
+[GuideTriggerAttibute(UserGuideTriggerType.UserGuideTriggerType_UITaskPreStarted)]
+public class GuideTriggerUITaskPreStarted : GuideTrigger
+{
+	private string m_taskName;
+
+	protected override void RegisterListener()
+	{
+		base.RegisterListener();
+		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPreStart, OnUITaskPreStart);
+	}
+
+	protected override void UnregisterListener()
+	{
+		base.UnregisterListener();
+		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPreStart, OnUITaskPreStart);
+	}
+
+	private void OnUITaskPreStart(string _1)
+	{
+		m_taskName = _1;
+		TryTrigger();
+	}
+
+	protected override bool CheckTrigger()
+	{
+		return m_taskName == GetParam<string>(0);
+	}
+}

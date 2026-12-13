@@ -1,0 +1,51 @@
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.PlayerContext;
+using BlackJack.ProjectU.Utility;
+
+namespace BlackJack.ProjectU.UI;
+
+public class RecycleCharacterFootprintNetTask : NetWorkTaskBase
+{
+	public List<BagItem> m_items;
+
+	private int m_chrID;
+
+	public RecycleCharacterFootprintNetTask(int _1)
+	{
+		m_chrID = _1;
+	}
+
+	protected override void RegisterNetworkEvent()
+	{
+		base.RegisterNetworkEvent();
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnRecycleCharacterFootprintAck += OnBigStarSelectAck;
+	}
+
+	protected override void UnregisterNetworkEvent()
+	{
+		base.UnregisterNetworkEvent();
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
+		{
+			projectUPlayerContext.EventOnRecycleCharacterFootprintAck -= OnBigStarSelectAck;
+		}
+	}
+
+	private void OnBigStarSelectAck(int _1, int _1, List<BagItem> _1)
+	{
+		Result = _1;
+		m_items = _1;
+		Stop();
+		if (_1 != 0)
+		{
+			CommonUtility.ShowErrorCodeStringInfo(_1);
+		}
+	}
+
+	protected override bool StartNetWorking()
+	{
+		base.StartNetWorking();
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendRecycleCharacterFootprintReq(m_chrID);
+	}
+}

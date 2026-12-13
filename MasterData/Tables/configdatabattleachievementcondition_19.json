@@ -1,0 +1,1664 @@
+[
+  {
+    "ID": 27101803,
+    "ConditionType": "BattleAchievementConditionType_ActorAlive",
+    "ConditionParam1": [
+      211,
+      212,
+      213
+    ]
+  },
+  {
+    "ID": 27101901,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      14
+    ]
+  },
+  {
+    "ID": 27101902,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      5
+    ]
+  },
+  {
+    "ID": 27101903,
+    "ConditionType": "BattleAchievementConditionType_ActorHpPercentGreaterThanWhenBattleEnd",
+    "ConditionParam1": [
+      211
+    ],
+    "ConditionParam2": [
+      10000
+    ]
+  },
+  {
+    "ID": 27102001,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      14
+    ]
+  },
+  {
+    "ID": 27102002,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      5
+    ]
+  },
+  {
+    "ID": 27102003,
+    "ConditionType": "BattleAchievementConditionType_KillActorBeforeTurn",
+    "ConditionParam1": [
+      421
+    ],
+    "ConditionParam2": [
+      2
+    ]
+  },
+  {
+    "ID": 27102101,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      14
+    ]
+  },
+  {
+    "ID": 27102102,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27102103,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      411,
+      420
+    ]
+  },
+  {
+    "ID": 27102201,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      14
+    ]
+  },
+  {
+    "ID": 27102202,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27102203,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      451,
+      452,
+      453,
+      454
+    ]
+  },
+  {
+    "ID": 27102501,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27102502,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27102503,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27102801,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27102802,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27102803,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27103101,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27103102,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27103103,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27103401,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27103402,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27103403,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27103701,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27103702,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27103703,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27104001,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27104002,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27104003,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27104301,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27104302,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27104303,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27104501,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27104502,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27104503,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27104601,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27104602,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27104603,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27104901,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27104902,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27104903,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27105201,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27105202,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27105203,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27105501,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27105502,
+    "ConditionType": "BattleAchievementConditionType_ActorDontBeHurt",
+    "ConditionParam1": [
+      111
+    ]
+  },
+  {
+    "ID": 27200201,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      5
+    ]
+  },
+  {
+    "ID": 27200202,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimesLessBeforeTurn",
+    "ConditionParam1": [
+      27200205
+    ],
+    "ConditionParam2": [
+      1
+    ],
+    "ConditionParam4": [
+      14
+    ]
+  },
+  {
+    "ID": 27200203,
+    "ConditionType": "BattleAchievementConditionType_FormationActorsWithoutCareer",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      5
+    ]
+  },
+  {
+    "ID": 27200401,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27200402,
+    "ConditionType": "BattleAchievementConditionType_ActorReachZoneBeforeTurn",
+    "ConditionParam1": [
+      411
+    ],
+    "ConditionParam2": [
+      99
+    ],
+    "ConditionParam3": [
+      {
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "Y": 17
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      }
+    ]
+  },
+  {
+    "ID": 27200403,
+    "ConditionType": "BattleAchievementConditionType_ActorDontBeHurt",
+    "ConditionParam1": [
+      411
+    ]
+  },
+  {
+    "ID": 27200601,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27200602,
+    "ConditionType": "BattleAchievementConditionType_ActorDontBeHurt",
+    "ConditionParam1": [
+      111
+    ]
+  },
+  {
+    "ID": 27200603,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27200801,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27200802,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420
+    ],
+    "ConditionParam2": [
+      6
+    ]
+  },
+  {
+    "ID": 27200803,
+    "ConditionType": "BattleAchievementConditionType_KillActorBeforeTurn",
+    "ConditionParam1": [
+      411
+    ],
+    "ConditionParam2": [
+      0
+    ]
+  },
+  {
+    "ID": 27201001,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27201002,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27201003,
+    "ConditionType": "BattleAchievementConditionType_KillActorBeforeTurn",
+    "ConditionParam1": [
+      411
+    ],
+    "ConditionParam2": [
+      0
+    ]
+  },
+  {
+    "ID": 27201201,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27201202,
+    "ConditionType": "BattleAchievementConditionType_KillActorCountBeforeTurn",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      0
+    ],
+    "ConditionParam4": [
+      4
+    ]
+  },
+  {
+    "ID": 27201203,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27201301,
+    "ConditionType": "BattleAchievementConditionType_CharacterSingleDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      100000
+    ]
+  },
+  {
+    "ID": 27201302,
+    "ConditionType": "BattleAchievementConditionType_SingleTurnTeamDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      200000
+    ]
+  },
+  {
+    "ID": 27201303,
+    "ConditionType": "BattleAchievementConditionType_CharacterTotalDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      500000
+    ]
+  },
+  {
+    "ID": 27201304,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      2
+    ],
+    "ConditionParam4": [
+      1000000
+    ]
+  },
+  {
+    "ID": 27201305,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan",
+    "ConditionParam1": [
+      3
+    ],
+    "ConditionParam2": [
+      5
+    ],
+    "ConditionParam4": [
+      1000000
+    ]
+  },
+  {
+    "ID": 27201306,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan",
+    "ConditionParam1": [
+      6
+    ],
+    "ConditionParam2": [
+      8
+    ],
+    "ConditionParam4": [
+      1000000
+    ]
+  },
+  {
+    "ID": 27201307,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      4
+    ],
+    "ConditionParam4": [
+      2000000
+    ]
+  },
+  {
+    "ID": 27201308,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      9
+    ],
+    "ConditionParam4": [
+      5000000
+    ]
+  },
+  {
+    "ID": 27201401,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27201402,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27201403,
+    "ConditionType": "BattleAchievementConditionType_CampActorAttachBuf",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      763204592
+    ],
+    "ConditionParam4": [
+      1
+    ]
+  },
+  {
+    "ID": 27201601,
+    "ConditionType": "BattleAchievementConditionType_FormationActorsWithoutCareer",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      4
+    ]
+  },
+  {
+    "ID": 27201602,
+    "ConditionType": "BattleAchievementConditionType_KillActorBeforeTurn",
+    "ConditionParam1": [
+      411
+    ],
+    "ConditionParam2": [
+      0
+    ]
+  },
+  {
+    "ID": 27201603,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      413,
+      414,
+      415,
+      417,
+      418,
+      419,
+      420
+    ]
+  },
+  {
+    "ID": 27201801,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27201802,
+    "ConditionType": "BattleAchievementConditionType_FormationActorsWithoutSign",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      8
+    ]
+  },
+  {
+    "ID": 27201803,
+    "ConditionType": "BattleAchievementConditionType_KillActorBeforeTurn",
+    "ConditionParam1": [
+      401
+    ],
+    "ConditionParam2": [
+      1
+    ]
+  },
+  {
+    "ID": 27202001,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27202002,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27202003,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27205101,
+    "ConditionType": "BattleAchievementConditionType_ActorHpPercentGreaterThanWhenBattleEnd",
+    "ConditionParam1": [
+      111
+    ],
+    "ConditionParam2": [
+      5000
+    ]
+  },
+  {
+    "ID": 27205102,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27205201,
+    "ConditionType": "BattleAchievementConditionType_ActorHpPercentGreaterThanWhenBattleEnd",
+    "ConditionParam1": [
+      111
+    ],
+    "ConditionParam2": [
+      10000
+    ]
+  },
+  {
+    "ID": 27205202,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27300201,
+    "ConditionType": "BattleAchievementConditionType_KillActorCountBeforeTurn",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      0
+    ],
+    "ConditionParam4": [
+      3
+    ]
+  },
+  {
+    "ID": 27300202,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27300203,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27300401,
+    "ConditionType": "BattleAchievementConditionType_FormationActorsWithoutCareer",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      5
+    ]
+  },
+  {
+    "ID": 27300402,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27300403,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimesLessBeforeTurn",
+    "ConditionParam1": [
+      27300404,
+      27300405,
+      27300406,
+      27300407,
+      27300408,
+      27300409,
+      27300410,
+      27300411,
+      27300412,
+      27300413,
+      27300414,
+      27300415,
+      27300416
+    ],
+    "ConditionParam2": [
+      5
+    ],
+    "ConditionParam4": [
+      14
+    ]
+  },
+  {
+    "ID": 27300601,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimes",
+    "ConditionParam1": [
+      27300604
+    ],
+    "ConditionParam2": [
+      1
+    ],
+    "ConditionParam4": [
+      2
+    ]
+  },
+  {
+    "ID": 27300602,
+    "ConditionType": "BattleAchievementConditionType_ActorHpPercentGreaterThanWhenBattleEnd",
+    "ConditionParam1": [
+      211
+    ],
+    "ConditionParam2": [
+      7000
+    ]
+  },
+  {
+    "ID": 27300603,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimes",
+    "ConditionParam1": [
+      27300605,
+      27300606
+    ],
+    "ConditionParam2": [
+      2
+    ],
+    "ConditionParam4": [
+      14
+    ]
+  },
+  {
+    "ID": 27300801,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27300802,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27300803,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      411,
+      412,
+      413
+    ]
+  },
+  {
+    "ID": 27301001,
+    "ConditionType": "BattleAchievementConditionType_ActorKillActor",
+    "ConditionParam1": [
+      412
+    ],
+    "ConditionParam2": [
+      111
+    ]
+  },
+  {
+    "ID": 27301002,
+    "ConditionType": "BattleAchievementConditionType_ActorKillActor",
+    "ConditionParam1": [
+      411
+    ],
+    "ConditionParam2": [
+      111
+    ]
+  },
+  {
+    "ID": 27301003,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      411,
+      412
+    ]
+  },
+  {
+    "ID": 27301101,
+    "ConditionType": "BattleAchievementConditionType_CharacterSingleBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      200000
+    ]
+  },
+  {
+    "ID": 27301102,
+    "ConditionType": "BattleAchievementConditionType_SingleTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      300000
+    ]
+  },
+  {
+    "ID": 27301103,
+    "ConditionType": "BattleAchievementConditionType_CharacterTotalBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      1000000
+    ]
+  },
+  {
+    "ID": 27301104,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      1
+    ],
+    "ConditionParam4": [
+      2000000
+    ]
+  },
+  {
+    "ID": 27301105,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      2
+    ],
+    "ConditionParam2": [
+      3
+    ],
+    "ConditionParam4": [
+      2000000
+    ]
+  },
+  {
+    "ID": 27301106,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      5
+    ],
+    "ConditionParam4": [
+      2000000
+    ]
+  },
+  {
+    "ID": 27301107,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      4
+    ],
+    "ConditionParam4": [
+      5000000
+    ]
+  },
+  {
+    "ID": 27301108,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      5
+    ],
+    "ConditionParam4": [
+      8000000
+    ]
+  },
+  {
+    "ID": 27301401,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27301402,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27301403,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27301701,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27301702,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27301703,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27302001,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27302002,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27302003,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27302301,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27302302,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27302303,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27302601,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27302602,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27302603,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27302901,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27302902,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27302903,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27303201,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27303202,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27303203,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27303501,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27303502,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27303503,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27303801,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27303802,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27303803,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27304101,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27304102,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27304103,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27304201,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27304202,
+    "ConditionType": "BattleAchievementConditionType_ActorDontBeHurt",
+    "ConditionParam1": [
+      111
+    ]
+  },
+  {
+    "ID": 27400201,
+    "ConditionType": "BattleAchievementConditionType_ActorAttachBuf",
+    "ConditionParam1": [
+      411
+    ],
+    "ConditionParam2": [
+      763250307
+    ],
+    "ConditionParam4": [
+      1
+    ]
+  },
+  {
+    "ID": 27400202,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27400203,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27400401,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27400402,
+    "ConditionType": "BattleAchievementConditionType_FormationActorsWithoutCareer",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      5
+    ]
+  },
+  {
+    "ID": 27400403,
+    "ConditionType": "BattleAchievementConditionType_CampActorAliveCount",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      0
+    ]
+  },
+  {
+    "ID": 27400601,
+    "ConditionType": "BattleAchievementConditionType_KillActorCountBeforeTurn",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      0
+    ],
+    "ConditionParam4": [
+      4
+    ]
+  },
+  {
+    "ID": 27400602,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27400603,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      1
+    ]
+  },
+  {
+    "ID": 27400801,
+    "ConditionType": "BattleAchievementConditionType_ActorDontBeHurt",
+    "ConditionParam1": [
+      211
+    ]
+  },
+  {
+    "ID": 27400802,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27400803,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27401001,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27401002,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      4
+    ]
+  },
+  {
+    "ID": 27401003,
+    "ConditionType": "BattleAchievementConditionType_ActorsDeadInATurn",
+    "ConditionParam1": [
+      411,
+      511
+    ]
+  },
+  {
+    "ID": 27401201,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27401202,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27401203,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27401401,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      2
+    ]
+  },
+  {
+    "ID": 27401402,
+    "ConditionType": "BattleAchievementConditionType_FormationActorCountLessThan",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27401403,
+    "ConditionType": "BattleAchievementConditionType_KillActorCountBeforeTurn",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      0
+    ],
+    "ConditionParam4": [
+      5
+    ]
+  },
+  {
+    "ID": 27401501,
+    "ConditionType": "BattleAchievementConditionType_CharacterSingleBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      100000
+    ]
+  },
+  {
+    "ID": 27401502,
+    "ConditionType": "BattleAchievementConditionType_SingleTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      -1
+    ],
+    "ConditionParam2": [
+      300000
+    ]
+  },
+  {
+    "ID": 27401503,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      1
+    ],
+    "ConditionParam4": [
+      500000
+    ]
+  },
+  {
+    "ID": 27401504,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      2
+    ],
+    "ConditionParam2": [
+      3
+    ],
+    "ConditionParam4": [
+      500000
+    ]
+  },
+  {
+    "ID": 27401505,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      4
+    ],
+    "ConditionParam2": [
+      5
+    ],
+    "ConditionParam4": [
+      500000
+    ]
+  },
+  {
+    "ID": 27401506,
+    "ConditionType": "BattleAchievementConditionType_CharacterTotalBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      1000000
+    ]
+  },
+  {
+    "ID": 27401507,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      1
+    ],
+    "ConditionParam2": [
+      4
+    ],
+    "ConditionParam4": [
+      2000000
+    ]
+  },
+  {
+    "ID": 27401508,
+    "ConditionType": "BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan",
+    "ConditionParam1": [
+      0
+    ],
+    "ConditionParam2": [
+      99
+    ],
+    "ConditionParam4": [
+      4000000
+    ]
+  },
+  {
+    "ID": 27403501,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimes",
+    "ConditionParam1": [
+      27403507,
+      27403508,
+      27403509
+    ],
+    "ConditionParam2": [
+      3
+    ],
+    "ConditionParam4": [
+      0
+    ]
+  },
+  {
+    "ID": 27403502,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27403503,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27403601,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimes",
+    "ConditionParam1": [
+      27403607,
+      27403608,
+      27403609
+    ],
+    "ConditionParam2": [
+      3
+    ],
+    "ConditionParam4": [
+      0
+    ]
+  },
+  {
+    "ID": 27403602,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27403603,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27403701,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimes",
+    "ConditionParam1": [
+      27403707,
+      27403708,
+      27403709
+    ],
+    "ConditionParam2": [
+      3
+    ],
+    "ConditionParam4": [
+      0
+    ]
+  },
+  {
+    "ID": 27403702,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      3
+    ]
+  },
+  {
+    "ID": 27403703,
+    "ConditionType": "BattleAchievementConditionType_DeadActorCountLessThan",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27403801,
+    "ConditionType": "BattleAchievementConditionType_WinBeforeTurn",
+    "ConditionParam1": [
+      0
+    ]
+  },
+  {
+    "ID": 27403802,
+    "ConditionType": "BattleAchievementConditionType_ActorDontBeHurt",
+    "ConditionParam1": [
+      111
+    ]
+  },
+  {
+    "ID": 29027801,
+    "ConditionType": "BattleAchievementConditionType_MultiTriggerTotalTriggerTimes",
+    "ConditionParam1": [
+      9027810
+    ],
+    "ConditionParam2": [
+      2
+    ],
+    "ConditionParam4": [
+      4
+    ]
+  },
+  {
+    "ID": 29027802,
+    "ConditionType": "BattleAchievementConditionType_KillActorBeforeTurn",
+    "ConditionParam1": [
+      417
+    ],
+    "ConditionParam2": [
+      16
+    ]
+  }
+]

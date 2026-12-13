@@ -1,0 +1,23 @@
+using BlackJack.BJFramework.Runtime;
+using BlackJack.ProjectU.PlayerContext;
+using BlackJack.ProjectU.Utility;
+
+namespace BlackJack.ProjectU.UI;
+
+public class ArenaNetTask : NetWorkTaskBase
+{
+	public ArenaNetTask()
+	{
+		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
+	}
+
+	protected virtual void OnMessageAck(int _1)
+	{
+		Result = _1;
+		if (Result != 0)
+		{
+			CommonUtility.ShowErrorCodeStringInfo(Result);
+		}
+		OnTransactionComplete();
+	}
+}

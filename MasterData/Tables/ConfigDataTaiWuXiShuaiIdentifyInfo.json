@@ -1,0 +1,50 @@
+[
+  {
+    "ID": 1,
+    "SourceGrade": 1,
+    "TargetGrade": 2,
+    "TargetCricketType": "TaiWuXiShuaiCricketType_Normal",
+    "CostItemCount": 2000,
+    "SuccessRate": 10000
+  },
+  {
+    "ID": 2,
+    "SourceGrade": 2,
+    "TargetGrade": 3,
+    "TargetCricketType": "TaiWuXiShuaiCricketType_Normal",
+    "CostItemCount": 3000,
+    "SuccessRate": 9000
+  },
+  {
+    "ID": 3,
+    "SourceGrade": 3,
+    "TargetGrade": 4,
+    "TargetCricketType": "TaiWuXiShuaiCricketType_Normal",
+    "CostItemCount": 5000,
+    "SuccessRate": 7000
+  },
+  {
+    "ID": 4,
+    "SourceGrade": 4,
+    "TargetGrade": 5,
+    "TargetCricketType": "TaiWuXiShuaiCricketType_Normal",
+    "CostItemCount": 7000,
+    "SuccessRate": 6000
+  },
+  {
+    "ID": 5,
+    "SourceGrade": 5,
+    "TargetGrade": 6,
+    "TargetCricketType": "TaiWuXiShuaiCricketType_Normal",
+    "CostItemCount": 10000,
+    "SuccessRate": 5000
+  },
+  {
+    "ID": 6,
+    "SourceGrade": 6,
+    "TargetGrade": 7,
+    "TargetCricketType": "TaiWuXiShuaiCricketType_TrueColor",
+    "CostItemCount": 20000,
+    "SuccessRate": 3333
+  }
+]

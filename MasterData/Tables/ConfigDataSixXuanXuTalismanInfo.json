@@ -1,0 +1,1425 @@
+[
+  {
+    "ID": 710001,
+    "GroupId": 710001,
+    "BattleEffectIdList": [
+      1001
+    ],
+    "Weight": 1,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_011.png@FuTuChengAtk_011",
+    "ShowCount": true,
+    "NameStrKey": "ST:101999",
+    "DescStrKey": "ST:268352"
+  },
+  {
+    "ID": 710002,
+    "GroupId": 710001,
+    "BattleEffectIdList": [
+      1002
+    ],
+    "Weight": 2,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAll_001.png@FuTuChengAll_001",
+    "ShowCount": true,
+    "NameStrKey": "ST:204705",
+    "DescStrKey": "ST:267920"
+  },
+  {
+    "ID": 710003,
+    "GroupId": 710001,
+    "BattleEffectIdList": [
+      1003
+    ],
+    "Weight": 3,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_015.png@FuTuChengSup_015",
+    "ShowCount": true,
+    "NameStrKey": "ST:267917",
+    "DescStrKey": "ST:64276"
+  },
+  {
+    "ID": 710004,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100303
+      }
+    ],
+    "BattleEffectIdList": [
+      1004
+    ],
+    "Weight": 31,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_001.png@XuanJiFu_001",
+    "ShowCount": true,
+    "NameStrKey": "ST:265919",
+    "DescStrKey": "ST:267921",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 710005,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100303
+      }
+    ],
+    "BattleEffectIdList": [
+      1005
+    ],
+    "Weight": 32,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengDef_007.png@FuTuChengDef_007",
+    "ShowCount": true,
+    "NameStrKey": "ST:265920",
+    "DescStrKey": "ST:267922",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 710006,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100703
+      }
+    ],
+    "BattleEffectIdList": [
+      1006
+    ],
+    "Weight": 71,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_007.png@FuTuChengAtk_007",
+    "ShowCount": true,
+    "NameStrKey": "ST:265921",
+    "DescStrKey": "ST:267923",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 710007,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100203
+      }
+    ],
+    "BattleEffectIdList": [
+      1007
+    ],
+    "Weight": 22,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_005.png@XuanJiFu_005",
+    "ShowCount": true,
+    "NameStrKey": "ST:265922",
+    "DescStrKey": "ST:267924",
+    "UnlockDescStrKey": "ST:267442"
+  },
+  {
+    "ID": 710008,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100503
+      }
+    ],
+    "BattleEffectIdList": [
+      1008
+    ],
+    "Weight": 51,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_009.png@FuTuChengAtk_009",
+    "ShowCount": true,
+    "NameStrKey": "ST:265923",
+    "DescStrKey": "ST:267925",
+    "UnlockDescStrKey": "ST:267445"
+  },
+  {
+    "ID": 710009,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100503
+      }
+    ],
+    "BattleEffectIdList": [
+      1009
+    ],
+    "Weight": 52,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_008.png@FuTuChengSup_008",
+    "ShowCount": true,
+    "NameStrKey": "ST:265924",
+    "DescStrKey": "ST:267926",
+    "UnlockDescStrKey": "ST:267445"
+  },
+  {
+    "ID": 710010,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100203
+      }
+    ],
+    "BattleEffectIdList": [
+      1010
+    ],
+    "Weight": 21,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_010.png@FuTuChengAtk_010",
+    "ShowCount": true,
+    "NameStrKey": "ST:265925",
+    "DescStrKey": "ST:267927",
+    "UnlockDescStrKey": "ST:267442"
+  },
+  {
+    "ID": 710011,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100103
+      }
+    ],
+    "BattleEffectIdList": [
+      1011
+    ],
+    "Weight": 11,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_008.png@FuTuChengAtk_008",
+    "ShowCount": true,
+    "NameStrKey": "ST:265926",
+    "DescStrKey": "ST:267928",
+    "UnlockDescStrKey": "ST:267441"
+  },
+  {
+    "ID": 710012,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100103
+      }
+    ],
+    "BattleEffectIdList": [
+      1012,
+      1013
+    ],
+    "Weight": 12,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_004.png@XuanJiFu_004",
+    "ShowCount": true,
+    "NameStrKey": "ST:265927",
+    "DescStrKey": "ST:267929",
+    "UnlockDescStrKey": "ST:267441"
+  },
+  {
+    "ID": 710013,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100603
+      }
+    ],
+    "BattleEffectIdList": [
+      1014
+    ],
+    "Weight": 61,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_003.png@XuanJiFu_003",
+    "ShowCount": true,
+    "NameStrKey": "ST:265928",
+    "DescStrKey": "ST:267930",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 710014,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100603
+      }
+    ],
+    "BattleEffectIdList": [
+      1015
+    ],
+    "Weight": 163,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_014.png@FuTuChengSup_014",
+    "ShowCount": true,
+    "NameStrKey": "ST:265929",
+    "DescStrKey": "ST:267931",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 710015,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100403
+      }
+    ],
+    "BattleEffectIdList": [
+      1016
+    ],
+    "Weight": 41,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengHp_001.png@FuTuChengHp_001",
+    "ShowCount": true,
+    "NameStrKey": "ST:265930",
+    "DescStrKey": "ST:267932",
+    "UnlockDescStrKey": "ST:267444"
+  },
+  {
+    "ID": 710016,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100403
+      }
+    ],
+    "BattleEffectIdList": [
+      1017
+    ],
+    "Weight": 42,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_002.png@XuanJiFu_002",
+    "ShowCount": true,
+    "NameStrKey": "ST:265931",
+    "DescStrKey": "ST:267933",
+    "UnlockDescStrKey": "ST:267444"
+  },
+  {
+    "ID": 710017,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100203
+      }
+    ],
+    "BattleEffectIdList": [
+      1018
+    ],
+    "Weight": 23,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_019.png@FuTuChengSup_019",
+    "ShowCount": true,
+    "NameStrKey": "ST:265932",
+    "DescStrKey": "ST:267934",
+    "UnlockDescStrKey": "ST:267442"
+  },
+  {
+    "ID": 710018,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100603
+      }
+    ],
+    "BattleEffectIdList": [
+      1029
+    ],
+    "Weight": 162,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_020.png@FuTuChengSup_020",
+    "ShowCount": true,
+    "NameStrKey": "ST:21284",
+    "DescStrKey": "ST:268353",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 710019,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100103
+      }
+    ],
+    "BattleEffectIdList": [
+      1028
+    ],
+    "Weight": 13,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_014.png@FuTuChengAtk_014",
+    "ShowCount": true,
+    "NameStrKey": "ST:265933",
+    "DescStrKey": "ST:267936",
+    "UnlockDescStrKey": "ST:267441"
+  },
+  {
+    "ID": 710020,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100303
+      }
+    ],
+    "BattleEffectIdList": [
+      2004,
+      2005
+    ],
+    "Weight": 33,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_015.png@FuTuChengRole_015",
+    "ShowCount": true,
+    "NameStrKey": "ST:265934",
+    "DescStrKey": "ST:267937",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 710021,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100703
+      }
+    ],
+    "BattleEffectIdList": [
+      1020
+    ],
+    "Weight": 172,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAttr_001.png@FuTuChengAttr_001",
+    "ShowCount": true,
+    "NameStrKey": "ST:265935",
+    "DescStrKey": "ST:267938",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 710022,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100803
+      }
+    ],
+    "BattleEffectIdList": [
+      1021,
+      1022
+    ],
+    "Weight": 183,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_018.png@FuTuChengAtk_018",
+    "ShowCount": true,
+    "NameStrKey": "ST:62751",
+    "DescStrKey": "ST:267939",
+    "UnlockDescStrKey": "ST:267950"
+  },
+  {
+    "ID": 710023,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100903
+      }
+    ],
+    "BattleEffectIdList": [
+      1023
+    ],
+    "Weight": 193,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_016.png@FuTuChengRole_016",
+    "ShowCount": true,
+    "NameStrKey": "ST:265936",
+    "DescStrKey": "ST:267940",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 710024,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100503
+      }
+    ],
+    "BattleEffectIdList": [
+      1024
+    ],
+    "Weight": 53,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_017.png@FuTuChengSup_017",
+    "ShowCount": true,
+    "NameStrKey": "ST:265937",
+    "DescStrKey": "ST:267941",
+    "UnlockDescStrKey": "ST:267445"
+  },
+  {
+    "ID": 710025,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100703
+      }
+    ],
+    "BattleEffectIdList": [
+      1025
+    ],
+    "Weight": 173,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_006.png@XuanJiFu_006",
+    "ShowCount": true,
+    "NameStrKey": "ST:265938",
+    "DescStrKey": "ST:267942",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 710026,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100903
+      }
+    ],
+    "BattleEffectIdList": [
+      1026
+    ],
+    "Weight": 191,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_010.png@FuTuChengSup_010",
+    "ShowCount": true,
+    "NameStrKey": "ST:265939",
+    "DescStrKey": "ST:267943",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 710027,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100403
+      }
+    ],
+    "BattleEffectIdList": [
+      2007
+    ],
+    "Weight": 43,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengEvent_001.png@FuTuChengEvent_001",
+    "ShowCount": true,
+    "NameStrKey": "ST:265940",
+    "DescStrKey": "ST:267944",
+    "UnlockDescStrKey": "ST:267444"
+  },
+  {
+    "ID": 710028,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100803
+      }
+    ],
+    "BattleEffectIdList": [
+      1030,
+      1031
+    ],
+    "Weight": 181,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_005.png@FuTuChengSup_005",
+    "ShowCount": true,
+    "NameStrKey": "ST:265941",
+    "DescStrKey": "ST:267945",
+    "UnlockDescStrKey": "ST:267950"
+  },
+  {
+    "ID": 710029,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100803
+      }
+    ],
+    "BattleEffectIdList": [
+      1035,
+      1036
+    ],
+    "Weight": 182,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_004.png@FuTuChengSup_004",
+    "ShowCount": true,
+    "NameStrKey": "ST:265942",
+    "DescStrKey": "ST:267946",
+    "UnlockDescStrKey": "ST:267950"
+  },
+  {
+    "ID": 710030,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100903
+      }
+    ],
+    "BattleEffectIdList": [
+      2008,
+      2009
+    ],
+    "Weight": 192,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_022.png@FuTuChengSup_022",
+    "ShowCount": true,
+    "NameStrKey": "ST:265943",
+    "DescStrKey": "ST:267947",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 710031,
+    "GroupId": 710001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7101003
+      }
+    ],
+    "BattleEffectIdList": [
+      2006
+    ],
+    "DisableOthers": true,
+    "Weight": 201,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengEvent_003.png@FuTuChengEvent_003",
+    "ShowCount": true,
+    "NameStrKey": "ST:265944",
+    "DescStrKey": "ST:267948",
+    "UnlockDescStrKey": "ST:267447"
+  },
+  {
+    "ID": 730001,
+    "GroupId": 730001,
+    "BattleEffectIdList": [
+      730001
+    ],
+    "TaskId": 1,
+    "DeriveTalisman": 730002,
+    "Weight": 1,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_011.png@FuTuChengAtk_011",
+    "ShowCount": true,
+    "NameStrKey": "ST:270767",
+    "DescStrKey": "ST:270789"
+  },
+  {
+    "ID": 730002,
+    "GroupId": 730001,
+    "BattleEffectIdList": [
+      730002
+    ],
+    "IsDeriveTalisman": true,
+    "Weight": 1,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_011.png@FuTuChengAtk_011",
+    "ShowCount": true,
+    "NameStrKey": "ST:270768",
+    "DescStrKey": "ST:271030"
+  },
+  {
+    "ID": 730003,
+    "GroupId": 730001,
+    "BattleEffectIdList": [
+      1002
+    ],
+    "Weight": 2,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAll_001.png@FuTuChengAll_001",
+    "ShowCount": true,
+    "NameStrKey": "ST:204705",
+    "DescStrKey": "ST:267920"
+  },
+  {
+    "ID": 730004,
+    "GroupId": 730001,
+    "BattleEffectIdList": [
+      730003
+    ],
+    "Weight": 3,
+    "Rarity": "Rarity_R",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_007.png@XuanJiFu_007",
+    "ShowCount": true,
+    "NameStrKey": "ST:270769",
+    "DescStrKey": "ST:270734"
+  },
+  {
+    "ID": 730005,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300703
+      }
+    ],
+    "BattleEffectIdList": [
+      730005
+    ],
+    "Weight": 71,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_003.png@FuTuChengAtk_003",
+    "ShowCount": true,
+    "NameStrKey": "ST:270770",
+    "DescStrKey": "ST:270736",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 730006,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300503
+      }
+    ],
+    "BattleEffectIdList": [
+      730004
+    ],
+    "Weight": 51,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_012.png@XuanJiFu_012",
+    "ShowCount": true,
+    "NameStrKey": "ST:270806",
+    "DescStrKey": "ST:270735",
+    "UnlockDescStrKey": "ST:267445"
+  },
+  {
+    "ID": 730007,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300303
+      }
+    ],
+    "BattleEffectIdList": [
+      730006
+    ],
+    "Weight": 33,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_009.png@XuanJiFu_009",
+    "ShowCount": true,
+    "NameStrKey": "ST:156058",
+    "DescStrKey": "ST:272442",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 730008,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300703
+      }
+    ],
+    "BattleEffectIdList": [
+      730007
+    ],
+    "Weight": 73,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_010.png@XuanJiFu_010",
+    "ShowCount": true,
+    "NameStrKey": "ST:270807",
+    "DescStrKey": "ST:270738",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 730009,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300503
+      }
+    ],
+    "BattleEffectIdList": [
+      730008
+    ],
+    "Weight": 53,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_011.png@XuanJiFu_011",
+    "ShowCount": true,
+    "NameStrKey": "ST:270773",
+    "DescStrKey": "ST:270739",
+    "UnlockDescStrKey": "ST:267445"
+  },
+  {
+    "ID": 730010,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300803
+      }
+    ],
+    "BattleEffectIdList": [
+      730009
+    ],
+    "Weight": 81,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_014.png@XuanJiFu_014",
+    "ShowCount": true,
+    "NameStrKey": "ST:270774",
+    "DescStrKey": "ST:270749",
+    "UnlockDescStrKey": "ST:267950"
+  },
+  {
+    "ID": 730011,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300803
+      }
+    ],
+    "BattleEffectIdList": [
+      730010,
+      730011
+    ],
+    "Weight": 82,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_013.png@XuanJiFu_013",
+    "ShowCount": true,
+    "NameStrKey": "ST:270808",
+    "DescStrKey": "ST:270750",
+    "UnlockDescStrKey": "ST:267950"
+  },
+  {
+    "ID": 730012,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300403
+      }
+    ],
+    "BattleEffectIdList": [
+      730012
+    ],
+    "Weight": 41,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_019.png@XuanJiFu_019",
+    "ShowCount": true,
+    "NameStrKey": "ST:270809",
+    "DescStrKey": "ST:270740",
+    "UnlockDescStrKey": "ST:267444"
+  },
+  {
+    "ID": 730013,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300103
+      }
+    ],
+    "BattleEffectIdList": [
+      730013
+    ],
+    "Weight": 12,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_018.png@FuTuChengRole_018",
+    "ShowCount": true,
+    "NameStrKey": "ST:270777",
+    "DescStrKey": "ST:272237",
+    "UnlockDescStrKey": "ST:267441"
+  },
+  {
+    "ID": 730014,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300303
+      }
+    ],
+    "TaskId": 13,
+    "DeriveTalisman": 730015,
+    "Weight": 31,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_008.png@XuanJiFu_008",
+    "ShowCount": true,
+    "NameStrKey": "ST:248027",
+    "DescStrKey": "ST:270791",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 730015,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300303
+      }
+    ],
+    "BattleEffectIdList": [
+      730014
+    ],
+    "IsDeriveTalisman": true,
+    "Weight": 31,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_008.png@XuanJiFu_008",
+    "ShowCount": true,
+    "NameStrKey": "ST:270778",
+    "DescStrKey": "ST:270792",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 730016,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "TaskId": 141,
+    "DeriveTalisman": 730017,
+    "Weight": 91,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_020.png@XuanJiFu_020",
+    "NameStrKey": "ST:270779",
+    "DescStrKey": "ST:270793",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730017,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      730015
+    ],
+    "TaskId": 142,
+    "IsDeriveTalisman": true,
+    "DeriveTalisman": 730018,
+    "Weight": 91,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_020.png@XuanJiFu_020",
+    "NameStrKey": "ST:270780",
+    "DescStrKey": "ST:270794",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730018,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      730016
+    ],
+    "TaskId": 143,
+    "IsDeriveTalisman": true,
+    "DeriveTalisman": 730019,
+    "Weight": 91,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_020.png@XuanJiFu_020",
+    "NameStrKey": "ST:270781",
+    "DescStrKey": "ST:270795",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730019,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      730017
+    ],
+    "TaskId": 144,
+    "IsDeriveTalisman": true,
+    "DeriveTalisman": 730020,
+    "Weight": 91,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_020.png@XuanJiFu_020",
+    "NameStrKey": "ST:270782",
+    "DescStrKey": "ST:272238",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730020,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      730018
+    ],
+    "TaskId": 145,
+    "IsDeriveTalisman": true,
+    "DeriveTalisman": 730021,
+    "Weight": 91,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_020.png@XuanJiFu_020",
+    "NameStrKey": "ST:270783",
+    "DescStrKey": "ST:272239",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730021,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      730019
+    ],
+    "IsDeriveTalisman": true,
+    "Weight": 91,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_020.png@XuanJiFu_020",
+    "ShowCount": true,
+    "NameStrKey": "ST:270784",
+    "DescStrKey": "ST:270798",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730022,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300603
+      }
+    ],
+    "BattleEffectIdList": [
+      730020
+    ],
+    "TaskId": 15,
+    "DeriveTalisman": 730023,
+    "Weight": 61,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_013.png@FuTuChengRole_013",
+    "ShowCount": true,
+    "NameStrKey": "ST:270785",
+    "DescStrKey": "ST:270799",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 730023,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300603
+      }
+    ],
+    "BattleEffectIdList": [
+      730021
+    ],
+    "IsDeriveTalisman": true,
+    "Weight": 61,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_013.png@FuTuChengRole_013",
+    "ShowCount": true,
+    "NameStrKey": "ST:270786",
+    "DescStrKey": "ST:272240",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 730024,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300603
+      }
+    ],
+    "BattleEffectIdList": [
+      730022
+    ],
+    "TaskId": 16,
+    "DeriveTalisman": 730025,
+    "Weight": 62,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_016.png@XuanJiFu_016",
+    "ShowCount": true,
+    "NameStrKey": "ST:34133",
+    "DescStrKey": "ST:272241",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 730025,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300603
+      }
+    ],
+    "BattleEffectIdList": [
+      730023
+    ],
+    "IsDeriveTalisman": true,
+    "Weight": 62,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_016.png@XuanJiFu_016",
+    "ShowCount": true,
+    "NameStrKey": "ST:270810",
+    "DescStrKey": "ST:270802",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 730026,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300703
+      }
+    ],
+    "BattleEffectIdList": [
+      730024
+    ],
+    "TaskId": 17,
+    "DeriveTalisman": 730027,
+    "Weight": 72,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_015.png@XuanJiFu_015",
+    "ShowCount": true,
+    "NameStrKey": "ST:270787",
+    "DescStrKey": "ST:270803",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 730027,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300703
+      }
+    ],
+    "BattleEffectIdList": [
+      730025
+    ],
+    "IsDeriveTalisman": true,
+    "Weight": 72,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_015.png@XuanJiFu_015",
+    "ShowCount": true,
+    "NameStrKey": "ST:219925",
+    "DescStrKey": "ST:270804",
+    "UnlockDescStrKey": "ST:267949"
+  },
+  {
+    "ID": 730028,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      1023
+    ],
+    "Weight": 93,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_016.png@FuTuChengRole_016",
+    "ShowCount": true,
+    "NameStrKey": "ST:265936",
+    "DescStrKey": "ST:267940",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730029,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300103
+      }
+    ],
+    "BattleEffectIdList": [
+      1028
+    ],
+    "Weight": 13,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_014.png@FuTuChengAtk_014",
+    "ShowCount": true,
+    "NameStrKey": "ST:265933",
+    "DescStrKey": "ST:272443",
+    "UnlockDescStrKey": "ST:267441"
+  },
+  {
+    "ID": 730030,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300403
+      }
+    ],
+    "BattleEffectIdList": [
+      2004,
+      2005
+    ],
+    "Weight": 42,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengRole_015.png@FuTuChengRole_015",
+    "ShowCount": true,
+    "NameStrKey": "ST:265934",
+    "DescStrKey": "ST:267937",
+    "UnlockDescStrKey": "ST:267444"
+  },
+  {
+    "ID": 730031,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300203
+      }
+    ],
+    "BattleEffectIdList": [
+      1014
+    ],
+    "Weight": 21,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_003.png@XuanJiFu_003",
+    "ShowCount": true,
+    "NameStrKey": "ST:265928",
+    "DescStrKey": "ST:267930",
+    "UnlockDescStrKey": "ST:267442"
+  },
+  {
+    "ID": 730032,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300403
+      }
+    ],
+    "BattleEffectIdList": [
+      1009
+    ],
+    "Weight": 43,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_008.png@FuTuChengSup_008",
+    "ShowCount": true,
+    "NameStrKey": "ST:265924",
+    "DescStrKey": "ST:267926",
+    "UnlockDescStrKey": "ST:267444"
+  },
+  {
+    "ID": 730033,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300303
+      }
+    ],
+    "BattleEffectIdList": [
+      1010
+    ],
+    "Weight": 32,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_010.png@FuTuChengAtk_010",
+    "ShowCount": true,
+    "NameStrKey": "ST:265925",
+    "DescStrKey": "ST:267927",
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 730034,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300203
+      }
+    ],
+    "BattleEffectIdList": [
+      730029
+    ],
+    "Weight": 22,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_008.png@FuTuChengAtk_008",
+    "ShowCount": true,
+    "NameStrKey": "ST:155800",
+    "DescStrKey": "ST:272049",
+    "UnlockDescStrKey": "ST:267442"
+  },
+  {
+    "ID": 730035,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300103
+      }
+    ],
+    "BattleEffectIdList": [
+      1012,
+      1013
+    ],
+    "Weight": 11,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/XuanJiFu_004.png@XuanJiFu_004",
+    "ShowCount": true,
+    "NameStrKey": "ST:265927",
+    "DescStrKey": "ST:267929",
+    "UnlockDescStrKey": "ST:267441"
+  },
+  {
+    "ID": 730036,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300203
+      }
+    ],
+    "BattleEffectIdList": [
+      1008
+    ],
+    "Weight": 23,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_009.png@FuTuChengAtk_009",
+    "ShowCount": true,
+    "NameStrKey": "ST:265923",
+    "DescStrKey": "ST:267925",
+    "UnlockDescStrKey": "ST:267442"
+  },
+  {
+    "ID": 730037,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300803
+      }
+    ],
+    "BattleEffectIdList": [
+      1021,
+      1022
+    ],
+    "Weight": 83,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengAtk_018.png@FuTuChengAtk_018",
+    "ShowCount": true,
+    "NameStrKey": "ST:62751",
+    "DescStrKey": "ST:267939",
+    "UnlockDescStrKey": "ST:267950"
+  },
+  {
+    "ID": 730038,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300903
+      }
+    ],
+    "BattleEffectIdList": [
+      1029
+    ],
+    "Weight": 92,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_020.png@FuTuChengSup_020",
+    "ShowCount": true,
+    "NameStrKey": "ST:21284",
+    "DescStrKey": "ST:272444",
+    "UnlockDescStrKey": "ST:267951"
+  },
+  {
+    "ID": 730039,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300503
+      }
+    ],
+    "BattleEffectIdList": [
+      1024
+    ],
+    "Weight": 52,
+    "Rarity": "Rarity_SR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_017.png@FuTuChengSup_017",
+    "ShowCount": true,
+    "NameStrKey": "ST:265937",
+    "DescStrKey": "ST:267941",
+    "UnlockDescStrKey": "ST:267445"
+  },
+  {
+    "ID": 730040,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300603
+      }
+    ],
+    "BattleEffectIdList": [
+      2008,
+      2009
+    ],
+    "Weight": 63,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengSup_022.png@FuTuChengSup_022",
+    "ShowCount": true,
+    "NameStrKey": "ST:265943",
+    "DescStrKey": "ST:267947",
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 730041,
+    "GroupId": 730001,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7301003
+      }
+    ],
+    "BattleEffectIdList": [
+      730026
+    ],
+    "DisableOthers": true,
+    "Weight": 101,
+    "Rarity": "Rarity_SSR",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/FuTuCheng_ABS/FuTuChengEvent_003.png@FuTuChengEvent_003",
+    "ShowCount": true,
+    "NameStrKey": "ST:270788",
+    "DescStrKey": "ST:270805",
+    "UnlockDescStrKey": "ST:267447"
+  }
+]

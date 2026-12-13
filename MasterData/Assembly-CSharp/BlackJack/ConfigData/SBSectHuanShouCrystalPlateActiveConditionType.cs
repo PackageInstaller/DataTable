@@ -1,0 +1,13 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum SBSectHuanShouCrystalPlateActiveConditionType
+{
+	[OriginalName("SBSectHuanShouCrystalPlateActiveConditionType_None")]
+	SBSectHuanShouCrystalPlateActiveConditionType_None,
+	[OriginalName("SBSectHuanShouCrystalPlateActiveConditionType_CrystalTypeAmount")]
+	SBSectHuanShouCrystalPlateActiveConditionType_CrystalTypeAmount,
+	[OriginalName("SBSectHuanShouCrystalPlateActiveConditionType_TotalElementAmount")]
+	SBSectHuanShouCrystalPlateActiveConditionType_TotalElementAmount
+}

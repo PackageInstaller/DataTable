@@ -1,0 +1,362 @@
+[
+  {
+    "ID": 5301,
+    "FillGroups": [
+      53002
+    ],
+    "CoreGroupID": 53001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 5302,
+    "UnlockConditions": [
+      {
+        "PoolId": 5301,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      53002
+    ],
+    "CoreGroupID": 53001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 5601,
+    "FillGroups": [
+      56002
+    ],
+    "CoreGroupID": 56001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 5602,
+    "UnlockConditions": [
+      {
+        "PoolId": 5601,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      56002
+    ],
+    "CoreGroupID": 56001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 5801,
+    "FillGroups": [
+      53002
+    ],
+    "CoreGroupID": 53001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 5802,
+    "UnlockConditions": [
+      {
+        "PoolId": 5801,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      53002
+    ],
+    "CoreGroupID": 53001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 6001,
+    "FillGroups": [
+      60002
+    ],
+    "CoreGroupID": 60001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 6002,
+    "UnlockConditions": [
+      {
+        "PoolId": 6001,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      60002
+    ],
+    "CoreGroupID": 60001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 6201,
+    "FillGroups": [
+      62002
+    ],
+    "CoreGroupID": 62001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 6202,
+    "UnlockConditions": [
+      {
+        "PoolId": 6201,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      62002
+    ],
+    "CoreGroupID": 62001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 6601,
+    "FillGroups": [
+      66002
+    ],
+    "CoreGroupID": 66001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 6602,
+    "UnlockConditions": [
+      {
+        "PoolId": 6601,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      66002
+    ],
+    "CoreGroupID": 66001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 6901,
+    "FillGroups": [
+      69002
+    ],
+    "CoreGroupID": 69001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 6902,
+    "UnlockConditions": [
+      {
+        "PoolId": 6901,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      69002
+    ],
+    "CoreGroupID": 69001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 7101,
+    "FillGroups": [
+      71002
+    ],
+    "CoreGroupID": 71001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 7102,
+    "UnlockConditions": [
+      {
+        "PoolId": 7101,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      71002
+    ],
+    "CoreGroupID": 71001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 7301,
+    "FillGroups": [
+      73002
+    ],
+    "CoreGroupID": 73001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 7302,
+    "UnlockConditions": [
+      {
+        "PoolId": 7301,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      73002
+    ],
+    "CoreGroupID": 73001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
+  }
+]

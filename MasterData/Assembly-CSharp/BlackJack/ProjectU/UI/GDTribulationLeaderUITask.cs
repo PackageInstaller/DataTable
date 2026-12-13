@@ -1,0 +1,214 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+
+namespace BlackJack.ProjectU.UI;
+
+public class GDTribulationLeaderUITask : UITask
+{
+	private static readonly string ParamKey_EntryId = "EntryId";
+
+	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
+	{
+		new LayerDesc
+		{
+			m_layerName = "GDTribulationLeaderLayer",
+			m_layerResPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/ShenMoJieQiPrefab_ABS/S5/S5LeaderListUIPrefab.prefab",
+			m_isUILayer = true
+		}
+	};
+
+	private readonly UIControllerDesc[] m_uiCtrlDescArray = new UIControllerDesc[1]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "GDTribulationLeaderLayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.GDTribulationLeaderUIController"),
+			m_ctrlName = "GDTribulationLeaderUIController"
+		}
+	};
+
+	private readonly List<int> m_leaderIds = new List<int>();
+
+	private GDTribulationLeaderUIController m_mainCtrl;
+
+	private ConfigDataGDTribulationEntryInfo m_entryConfig;
+
+	private int m_entryId;
+
+	private int m_currentLeaderId;
+
+	private int m_selectedLeaderId;
+
+	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
+
+	public static GDTribulationLeaderUITask StartUITask(UIIntent _1, int _1, Action<bool> _1 = null)
+	{
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		if (configDataGDTribulationEntryInfo == null || !configDataGDTribulationEntryInfo.IsSupportLeader())
+		{
+			return null;
+		}
+		if (!GDTribulationMainUtil.IsFuncOpen(_1, _1: true))
+		{
+			return null;
+		}
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationLeaderUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as GDTribulationLeaderUITask;
+	}
+
+	public GDTribulationLeaderUITask(string _1)
+		: base(typeof(GDTribulationLeaderUITask).Name)
+	{
+	}
+
+	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	{
+		AnalyzeIntent(_1 as UIIntentCustom);
+		return base.OnStart(_1, _1);
+	}
+
+	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	{
+		AnalyzeIntent(_1 as UIIntentCustom);
+		return base.OnResume(_1, _1);
+	}
+
+	protected override void OnStop()
+	{
+		if (m_mainCtrl != null)
+		{
+			m_mainCtrl.EventOnLeaderClick -= OnLeaderClick;
+		}
+		base.OnStop();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		if (m_uiCtrlArray.Length != 0)
+		{
+			m_mainCtrl = m_uiCtrlArray[0] as GDTribulationLeaderUIController;
+		}
+		if (!(m_mainCtrl == null))
+		{
+			m_mainCtrl.SetButtonClickListener("m_closeButton", delegate
+			{
+				OnBackClick();
+			});
+			m_mainCtrl.SetButtonClickListener("m_changeButton", delegate
+			{
+				OnChangeClick();
+			});
+			m_mainCtrl.EventOnLeaderClick += OnLeaderClick;
+		}
+	}
+
+	protected override bool IsNeedUpdateDataCache()
+	{
+		return true;
+	}
+
+	protected override void UpdateDataCache()
+	{
+		m_entryConfig = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
+		m_leaderIds.Clear();
+		if (m_entryConfig != null && m_entryConfig.LeaderIds != null)
+		{
+			m_leaderIds.AddRange(m_entryConfig.LeaderIds);
+		}
+		m_currentLeaderId = GetCurrentLeaderId();
+		if (m_selectedLeaderId <= 0 || !m_leaderIds.Contains(m_selectedLeaderId))
+		{
+			m_selectedLeaderId = m_currentLeaderId;
+		}
+	}
+
+	protected override void UpdateView()
+	{
+		m_mainCtrl?.UpdatePanel(m_entryId, m_leaderIds, m_currentLeaderId, m_selectedLeaderId);
+		if (m_mainCtrl != null && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
+		{
+			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(_1: true);
+			if (uIProcess != null)
+			{
+				PlayUIProcess(uIProcess);
+			}
+		}
+	}
+
+	private void AnalyzeIntent(UIIntentCustom _1)
+	{
+		if (_1 != null)
+		{
+			m_entryId = _1.GetStructParam<int>(ParamKey_EntryId);
+		}
+	}
+
+	private void OnLeaderClick(int _1)
+	{
+		m_selectedLeaderId = _1;
+		GDTribulationLeaderUtil.SetNewUnlockSkillMarkRead(m_entryId, _1);
+		m_mainCtrl?.UpdatePanel(m_entryId, m_leaderIds, m_currentLeaderId, m_selectedLeaderId);
+	}
+
+	private void OnChangeClick()
+	{
+		if (!GameStaticVar.gamePlayer._0024OpD(m_entryId, m_selectedLeaderId, out var ))
+		{
+			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			return;
+		}
+		new GDTribulationLeaderChangeNetTask(m_entryId, m_selectedLeaderId).Send((GDTribulationLeaderChangeNetTask gDTribulationLeaderChangeNetTask) =>
+		{
+			if (gDTribulationLeaderChangeNetTask == null || gDTribulationLeaderChangeNetTask.Result != 0)
+			{
+				if (gDTribulationLeaderChangeNetTask != null)
+				{
+					TipWindowUITask.ShowTipWindow(gDTribulationLeaderChangeNetTask.Result, TipWindowUITask.TipType.Normal);
+				}
+			}
+			else
+			{
+				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SuccessfulReplacement);
+				m_currentLeaderId = m_selectedLeaderId;
+				StartUpdatePipeLine();
+			}
+		});
+	}
+
+	private void OnBackClick()
+	{
+		UIProcess uIProcess = m_mainCtrl?.CreateShowPanelState(_1: false);
+		PlayUIProcess(uIProcess, _1: true, delegate
+		{
+			ReturnPrevUITask();
+			Pause();
+		});
+	}
+
+	private int GetCurrentLeaderId()
+	{
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.LeaderCharId > 0)
+		{
+			return gDTribulationEntryInfo.LeaderCharId;
+		}
+		if (m_entryConfig != null && m_entryConfig.DefaultLeaderId > 0)
+		{
+			return m_entryConfig.DefaultLeaderId;
+		}
+		if (m_leaderIds.Count <= 0)
+		{
+			return 0;
+		}
+		return m_leaderIds.get_Item(0);
+	}
+}

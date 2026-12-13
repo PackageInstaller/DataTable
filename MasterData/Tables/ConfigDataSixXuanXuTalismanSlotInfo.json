@@ -1,0 +1,80 @@
+[
+  {
+    "ID": 710001,
+    "GroupId": 710001,
+    "SlotNum": 1
+  },
+  {
+    "ID": 710002,
+    "GroupId": 710001,
+    "SlotNum": 1
+  },
+  {
+    "ID": 710003,
+    "GroupId": 710001,
+    "SlotNum": 1
+  },
+  {
+    "ID": 710004,
+    "GroupId": 710001,
+    "SlotNum": 1,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100303
+      }
+    ],
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 710005,
+    "GroupId": 710001,
+    "SlotNum": 1,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7100603
+      }
+    ],
+    "UnlockDescStrKey": "ST:267446"
+  },
+  {
+    "ID": 730001,
+    "GroupId": 730001,
+    "SlotNum": 1
+  },
+  {
+    "ID": 730002,
+    "GroupId": 730001,
+    "SlotNum": 1
+  },
+  {
+    "ID": 730003,
+    "GroupId": 730001,
+    "SlotNum": 1
+  },
+  {
+    "ID": 730004,
+    "GroupId": 730001,
+    "SlotNum": 1,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300303
+      }
+    ],
+    "UnlockDescStrKey": "ST:267443"
+  },
+  {
+    "ID": 730005,
+    "GroupId": 730001,
+    "SlotNum": 1,
+    "UnlockConditions": [
+      {
+        "Type": "SixXuanXuUnlockType_LevelCompleted",
+        "P1": 7300603
+      }
+    ],
+    "UnlockDescStrKey": "ST:267446"
+  }
+]

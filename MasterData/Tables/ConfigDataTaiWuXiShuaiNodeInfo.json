@@ -1,0 +1,506 @@
+[
+  {
+    "ID": 101,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7201
+      }
+    ],
+    "GridX": 1,
+    "GridY": 7
+  },
+  {
+    "ID": 102,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7202
+      }
+    ],
+    "GridX": 2,
+    "GridY": 3
+  },
+  {
+    "ID": 103,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7203
+      }
+    ],
+    "GridX": 5,
+    "GridY": 5
+  },
+  {
+    "ID": 104,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7207
+      }
+    ],
+    "GridX": 8,
+    "GridY": 2
+  },
+  {
+    "ID": 105,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7210
+      }
+    ],
+    "GridX": 9,
+    "GridY": 6
+  },
+  {
+    "ID": 111,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7204
+      }
+    ],
+    "GridX": 3,
+    "GridY": 10
+  },
+  {
+    "ID": 112,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7205
+      }
+    ],
+    "GridX": 8,
+    "GridY": 10
+  },
+  {
+    "ID": 113,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7206
+      }
+    ],
+    "GridX": 1,
+    "GridY": 6
+  },
+  {
+    "ID": 114,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7208
+      }
+    ],
+    "GridX": 7,
+    "GridY": 3
+  },
+  {
+    "ID": 115,
+    "NodeType": "TaiWuXiShuaiNodeType_Catch",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7209
+      }
+    ],
+    "GridX": 2,
+    "GridY": 1
+  },
+  {
+    "ID": 201,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7201
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiGetHandbook",
+        "P1": 4,
+        "P2": 1001
+      }
+    ],
+    "GridX": 1,
+    "GridY": 6,
+    "isOnce": 1
+  },
+  {
+    "ID": 202,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7202
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 201
+      }
+    ],
+    "GridX": 2,
+    "GridY": 2,
+    "isOnce": 1
+  },
+  {
+    "ID": 203,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7203
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 202
+      }
+    ],
+    "GridX": 5,
+    "GridY": 4,
+    "isOnce": 1
+  },
+  {
+    "ID": 204,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7207
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 203
+      }
+    ],
+    "GridX": 8,
+    "GridY": 3,
+    "isOnce": 1
+  },
+  {
+    "ID": 205,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7210
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 204
+      }
+    ],
+    "GridX": 10,
+    "GridY": 6,
+    "isOnce": 1
+  },
+  {
+    "ID": 211,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7204
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 201
+      }
+    ],
+    "GridX": 4,
+    "GridY": 10,
+    "isOnce": 1
+  },
+  {
+    "ID": 212,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7205
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 211
+      }
+    ],
+    "GridX": 6,
+    "GridY": 8,
+    "isOnce": 1
+  },
+  {
+    "ID": 213,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7206
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 212
+      }
+    ],
+    "GridX": 2,
+    "GridY": 4,
+    "isOnce": 1
+  },
+  {
+    "ID": 214,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7208
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 213
+      }
+    ],
+    "GridX": 7,
+    "GridY": 5,
+    "isOnce": 1
+  },
+  {
+    "ID": 215,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7209
+      },
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 214
+      }
+    ],
+    "GridX": 5,
+    "GridY": 2,
+    "isOnce": 1
+  },
+  {
+    "ID": 221,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P2": 10
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 222,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 221
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 223,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 222
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 224,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 223
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 225,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 224
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 226,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 225
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 227,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 226
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 228,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 227
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 229,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 228
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 230,
+    "NodeType": "TaiWuXiShuaiNodeType_Master",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 229
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7,
+    "isOnce": 1
+  },
+  {
+    "ID": 301,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7201
+      }
+    ],
+    "GridX": 2,
+    "GridY": 5
+  },
+  {
+    "ID": 302,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7203
+      }
+    ],
+    "GridX": 2
+  },
+  {
+    "ID": 303,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7210
+      }
+    ],
+    "GridX": 6,
+    "GridY": 7
+  },
+  {
+    "ID": 311,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7205
+      }
+    ],
+    "GridX": 8,
+    "GridY": 8
+  },
+  {
+    "ID": 312,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7208
+      }
+    ],
+    "GridX": 8,
+    "GridY": 4
+  },
+  {
+    "ID": 313,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7209
+      }
+    ],
+    "GridX": 2,
+    "GridY": 2
+  },
+  {
+    "ID": 314,
+    "NodeType": "TaiWuXiShuaiNodeType_Treasure",
+    "UnlockConditionList": [
+      {
+        "CondType": "ConditionType_TaiWuXiShuaiMasterNodePass",
+        "P1": 230
+      }
+    ],
+    "GridX": 5,
+    "GridY": 7
+  }
+]

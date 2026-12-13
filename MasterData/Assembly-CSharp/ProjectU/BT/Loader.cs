@@ -1,0 +1,91 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime.Resource;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU;
+using BlackJack.ProjectU.Common;
+using UnityEngine;
+using behaviac;
+
+namespace ProjectU.BT;
+
+public class Loader : Singleton<Loader>
+{
+	private static CacheFileManager _0024Kf;
+
+	public void _0024Lg(string _1, string _1)
+	{
+		_0024Kf = new CacheFileManager();
+		Workspace.Instance.FileFormat = Workspace.EFileFormat.EFF_bson;
+		Workspace.Instance.FilePath = _1;
+		Workspace.Instance.MetaFile = "ProjectU";
+		Config.IsHotReload = false;
+		_0024ng();
+		_0024Mg(ResourceManager.Instance.GetBundleDatas(_1));
+		_0024og(_0024Ng());
+	}
+
+	public void _0024mg()
+	{
+		if (Workspace.Instance.IsInited)
+		{
+			Workspace.Instance._0024eE();
+			_0024Kf._0024lg();
+			_0024Kf = null;
+		}
+	}
+
+	private static void _0024Mg(IEnumerable<string> _1)
+	{
+		foreach (string item in _1)
+		{
+			TextAsset textAsset = ResourceManager.Instance.LoadAssetSync<TextAsset>(item);
+			_0024Kf._0024Kg(item, textAsset.bytes);
+		}
+	}
+
+	private static string _0024ng()
+	{
+		string  = "";
+		Workspace.EFileFormat _2 = Workspace.Instance.FileFormat;
+		Workspace.Instance._0024TE("", ref , ref _2);
+		if (!( == ".bson"))
+		{
+			return "*.xml";
+		}
+		return "*.bson.bytes";
+	}
+
+	private static List<string> _0024Ng()
+	{
+		List<string> list = new List<string>();
+		Dictionary<BtName, bool> dictionary = new Dictionary<BtName, bool>();
+		foreach (KeyValuePair<int, ConfigDataBtPsEnableTagInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBtPsEnableTagInfo())
+		{
+			dictionary.set_Item(item.Value.BtName, item.Value.IsEnable);
+		}
+		foreach (BtName value2 in Enum.GetValues(typeof(BtName)))
+		{
+			if (value2 != BtName.BtName_Null)
+			{
+				list.Add(value2._0024aYA());
+				if (dictionary.TryGetValue(value2, out var value) & value)
+				{
+					list.Add(value2._0024aYA() + BattleActorCompAI.PredictBTNameSuffix);
+				}
+			}
+		}
+		return list;
+	}
+
+	private static void _0024og(IEnumerable<string> _1)
+	{
+		foreach (string item in _1)
+		{
+			if (!Workspace.Instance._0024uE(item))
+			{
+				throw new ArgumentException($"Load BT Tree:{item}, Failed");
+			}
+		}
+	}
+}

@@ -1,0 +1,96 @@
+ManifestFileVersion: 0
+CRC: 4167527431
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cf9196ea2f6421be38a2126bd7b2e16c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 1e7bf1b60663e7ce9f66c7c297a94e1c
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: cfabb0440166ab443bba8876756fdfa9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fc504a6421cdffa4c90ab901aa4632d7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0dd35cbe22abac545915722eeefe1a29, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a1a86ec76a7a4014a85faf236c3b267e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b88b28360254ded4db6c6b844cae03d7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 58da109ee91ff01409447b2efc6cfe69, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ff7302b1728012f438e3a5839bb0e646, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 63234c2e482e056469303eb06dee251e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1dfdc1e20339255419c4cb4faa089ff6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88ff6257e870dcd478767529982dea36, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 405d135a268195947911106081bf05af, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: BlackJack.BJFramework.Runtime.UI.UIStateDesc
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Slider/SliderEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Toggle/ToggleEvent
+Assets:
+- Assets/GameProject/RuntimeAssets/Resources_ABS/EntryUI/EntryUIPrefab.prefab
+- Assets/GameProject/RuntimeAssets/Resources_ABS/EntryUI/EntryUIPrefab_tw.prefab
+Dependencies: []

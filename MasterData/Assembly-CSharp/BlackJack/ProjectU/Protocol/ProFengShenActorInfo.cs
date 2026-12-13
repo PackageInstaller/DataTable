@@ -1,0 +1,209 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public sealed class ProFengShenActorInfo : IMessage<ProFengShenActorInfo>, IMessage, IEquatable<ProFengShenActorInfo>, IDeepCloneable<ProFengShenActorInfo>
+{
+	private static readonly MessageParser<ProFengShenActorInfo> _parser = new MessageParser<ProFengShenActorInfo>(() => new ProFengShenActorInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int CharIdFieldNumber = 1;
+
+	private int CharId_;
+
+	public const int SkillsFieldNumber = 2;
+
+	private static readonly FieldCodec<int> _repeated_Skills_codec = FieldCodec.ForInt32(18u);
+
+	private readonly RepeatedField<int> Skills_ = new RepeatedField<int>();
+
+	public const int PassiveSkillsFieldNumber = 3;
+
+	private static readonly FieldCodec<int> _repeated_PassiveSkills_codec = FieldCodec.ForInt32(26u);
+
+	private readonly RepeatedField<int> PassiveSkills_ = new RepeatedField<int>();
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ProFengShenActorInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => FengShenReflection.Descriptor.MessageTypes.get_Item(6);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int CharId
+	{
+		get
+		{
+			return CharId_;
+		}
+		set
+		{
+			CharId_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public RepeatedField<int> Skills => Skills_;
+
+	[DebuggerNonUserCode]
+	public RepeatedField<int> PassiveSkills => PassiveSkills_;
+
+	[DebuggerNonUserCode]
+	public ProFengShenActorInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ProFengShenActorInfo(ProFengShenActorInfo _1)
+		: this()
+	{
+		CharId_ = _1.CharId_;
+		Skills_ = _1.Skills_.Clone();
+		PassiveSkills_ = _1.PassiveSkills_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ProFengShenActorInfo Clone()
+	{
+		return new ProFengShenActorInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object _1)
+	{
+		return Equals(_1 as ProFengShenActorInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ProFengShenActorInfo _1)
+	{
+		if (_1 == null)
+		{
+			return false;
+		}
+		if (_1 == this)
+		{
+			return true;
+		}
+		if (CharId != _1.CharId)
+		{
+			return false;
+		}
+		if (!Skills_.Equals(_1.Skills_))
+		{
+			return false;
+		}
+		if (!PassiveSkills_.Equals(_1.PassiveSkills_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (CharId != 0)
+		{
+			num ^= CharId.GetHashCode();
+		}
+		num ^= Skills_.GetHashCode();
+		num ^= PassiveSkills_.GetHashCode();
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream _1)
+	{
+		if (CharId != 0)
+		{
+			_1.WriteRawTag(8);
+			_1.WriteInt32(CharId);
+		}
+		Skills_.WriteTo(_1, _repeated_Skills_codec);
+		PassiveSkills_.WriteTo(_1, _repeated_PassiveSkills_codec);
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(_1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (CharId != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(CharId);
+		}
+		num += Skills_.CalculateSize(_repeated_Skills_codec);
+		num += PassiveSkills_.CalculateSize(_repeated_PassiveSkills_codec);
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ProFengShenActorInfo _1)
+	{
+		if (_1 != null)
+		{
+			if (_1.CharId != 0)
+			{
+				CharId = _1.CharId;
+			}
+			Skills_.Add(_1.Skills_);
+			PassiveSkills_.Add(_1.PassiveSkills_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream _1)
+	{
+		uint num;
+		while ((num = _1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				break;
+			case 8u:
+				CharId = _1.ReadInt32();
+				break;
+			case 16u:
+			case 18u:
+				Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+				break;
+			case 24u:
+			case 26u:
+				PassiveSkills_.AddEntriesFrom(_1, _repeated_PassiveSkills_codec);
+				break;
+			}
+		}
+	}
+}

@@ -1,0 +1,35 @@
+namespace GameProject.Script.Runtime.Static.GameEntry;
+
+public enum ProjectUGameEntryLoc_EText
+{
+	ServerConfigAcquiredFailed = 1,
+	ServerConfigAcquiredFailed_QuitGame,
+	ConnectServer,
+	BeginToProcessFiles,
+	HotFixServerAcquiredFailed,
+	HotFixServerAcquiredFailed_QuitGame,
+	BeginToLoadFiles,
+	ExpectedDownload,
+	Data,
+	BeginUpdateFiles,
+	HotFixFailed_PlzRestart,
+	BeginToLoadResFiles,
+	BeginToProcessProgramFiles,
+	BeginToLoadConfigFiles,
+	BeginToProcessAudioFiles,
+	EndProcessAudioFiles,
+	BeginToProcessHotfixFiles,
+	EndProcessHotfixFiles,
+	GameUpdateOk_PlzRestart,
+	GameUpdateOk_PlzGoTOAppleStore,
+	DownloadingUpdates,
+	DeclaringTestingVersion,
+	HealthGameNotice1,
+	HealthGameNotice2,
+	CopyRightNotice,
+	ReminderPart1,
+	ReminderPart2,
+	DontShowThisLogin,
+	Confirm,
+	Cancel
+}

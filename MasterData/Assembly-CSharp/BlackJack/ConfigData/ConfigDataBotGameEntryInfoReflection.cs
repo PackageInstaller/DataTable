@@ -1,0 +1,30 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public static class ConfigDataBotGameEntryInfoReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static ConfigDataBotGameEntryInfoReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiBDb25maWdEYXRhQm90R2FtZUVudHJ5SW5mby5wcm90bxIUQmxhY2tKYWNr\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\n            ZWZpbmUucHJvdG8ixwgKGkNvbmZpZ0RhdGFCb3RHYW1lRW50cnlJbmZvEgoK\n            AklEGAIgASgFEhcKD0Rpc3BsYXlTZWFzb25JZBgDIAEoBRI/CgxHYW1lTW9k\n            ZVR5cGUYBCABKA4yKS5CbGFja0phY2suQ29uZmlnRGF0YS5Cb3RHYW1lR2Ft\n            ZU1vZGVUeXBlEhEKCVN0YXJ0VGltZRgFIAEoCRIZChFTdGFydEV4Y2hhbmdl\n            VGltZRgGIAEoCRIPCgdFbmRUaW1lGAcgASgJEhIKCkJvdFBvaW50SWQYCCAB\n            KAUSFQoNSW5pdEJvdFBvaW50cxgJIAEoBRITCgtEZW1vTGV2ZWxJRBgKIAEo\n            BRIVCg1CYXR0bGVTY2VuZUlkGAsgASgFEhsKE1Jld2FyZEJhdHRsZVNjZW5l\n            SWQYDCABKAUSQgoJU2NvcmVDYWxjGA0gASgOMi8uQmxhY2tKYWNrLkNvbmZp\n            Z0RhdGEuQm90R2FtZUJhdHRsZVNjb3JlRnVuVHlwZRJDChBCYXR0bGVSZXdh\n            cmRJbmZvGA4gAygLMikuQmxhY2tKYWNrLkNvbmZpZ0RhdGEuQm90QmF0dGxl\n            UmV3YXJkSW5mbxIWCg5NYXRjaFN0YWdlRGF5cxgPIAEoBRI7Cg5Kb2luQ29u\n            ZGl0aW9ucxgQIAMoCzIjLkJsYWNrSmFjay5Db25maWdEYXRhLkNvbmRpdGlv\n            bkluZm8SGQoRQXR0YWNrRm9tYXRpb25OdW0YESABKAUSEQoJSm9pbk1vZGVz\n            GBIgAygFEhIKCk1pc3Npb25JZHMYEyADKAUSFwoPQmF0dGxlU3RhZ2VEYXlz\n            GBQgASgFEhgKEEJhdHRsZU1pc3Npb25JZHMYFSADKAUSHAoUQm90RGlzdHJp\n            YnV0ZUdyb3VwSWQYFiABKAUSGQoRUmFua1Jld2FyZEdyb3VwSWQYFyABKAUS\n            FgoORGlzdHJpYnV0ZVR5cGUYGCABKAUSOAoGRVNUeXBlGBkgASgOMiguQmxh\n            Y2tKYWNrLkNvbmZpZ0RhdGEuRXF1aXBTZXBhcmF0b3JUeXBlEg4KBkJvc3NJ\n            ZBgaIAEoBRIiChpUaWFuRGlKb3VybmV5WmhhbkppUmVzUGF0aBgbIAEoCRIi\n            ChpUaWFuRGlKb3VybmV5RmVuSmluUmVzUGF0aBgcIAEoCRIUCgxCb3NzSWNv\n            blBhdGgYHSABKAkSFAoMS2lsbEVmZmVjdElkGB4gASgFEhoKElJlc2lkZW50\n            UmV3YXJkSW5mbxgfIAMoBRIWCg5BbGxvd2VkQ2hhcklkcxggIAMoBRIWCg5C\n            YXR0bGVGYUJhb0lkcxghIAMoBRIZChFCYXR0bGVGYUJhb1J1bGVJZBgiIAEo\n            BRIaChJCYXR0bGVGYUJhb0NhcnJ5SWQYIyABKAUSFwoPT3V0QmF0dGxlQm9z\n            c0lkGCQgASgFEhIKCk5hbWVTdHJLZXkYJSABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		{
+			ConfigTypeDefineReflection.Descriptor,
+			SubDataDefineReflection.Descriptor
+		}, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[1]
+		{
+			new GeneratedClrTypeInfo(typeof(ConfigDataBotGameEntryInfo), ConfigDataBotGameEntryInfo.Parser, new string[36]
+			{
+				"ID", "DisplaySeasonId", "GameModeType", "StartTime", "StartExchangeTime", "EndTime", "BotPointId", "InitBotPoints", "DemoLevelID", "BattleSceneId",
+				"RewardBattleSceneId", "ScoreCalc", "BattleRewardInfo", "MatchStageDays", "JoinConditions", "AttackFomationNum", "JoinModes", "MissionIds", "BattleStageDays", "BattleMissionIds",
+				"BotDistributeGroupId", "RankRewardGroupId", "DistributeType", "ESType", "BossId", "TianDiJourneyZhanJiResPath", "TianDiJourneyFenJinResPath", "BossIconPath", "KillEffectId", "ResidentRewardInfo",
+				"AllowedCharIds", "BattleFaBaoIds", "BattleFaBaoRuleId", "BattleFaBaoCarryId", "OutBattleBossId", "NameStrKey"
+			}, null, null, null)
+		}));
+	}
+}

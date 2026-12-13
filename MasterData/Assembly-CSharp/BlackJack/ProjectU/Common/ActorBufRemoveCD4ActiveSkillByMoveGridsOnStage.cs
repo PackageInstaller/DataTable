@@ -1,0 +1,16 @@
+using BlackJack.ConfigData;
+
+namespace BlackJack.ProjectU.Common;
+
+public class ActorBufRemoveCD4ActiveSkillByMoveGridsOnStage : ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2
+{
+	public ActorBufRemoveCD4ActiveSkillByMoveGridsOnStage(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
+		: base(_1, _1, _1, _1)
+	{
+	}
+
+	public override int _0024OFC()
+	{
+		return m_owner._0024IEC();
+	}
+}

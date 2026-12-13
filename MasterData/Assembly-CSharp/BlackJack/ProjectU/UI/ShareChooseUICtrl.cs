@@ -1,0 +1,247 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Other;
+using BlackJack.ProjectU.PlayerContext;
+using BlackJack.ProjectU.SDK;
+using BlackJack.ProjectU.Utility;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace BlackJack.ProjectU.UI;
+
+public class ShareChooseUICtrl : UIControllerBase
+{
+	private int ShareType = -1;
+
+	public Texture2D ShareTex;
+
+	private List<ConfigDataCharacterInfo> m_HeroList;
+
+	private ShareUIController m_shareUICtrl;
+
+	public bool m_bAutoSaveMode;
+
+	public ShareCardTenUICtrl m_shareTenCardUICtrl;
+
+	public Action onShareEnd;
+
+	[AutoBind(".", AutoBindAttribute.InitState.NotInit, false)]
+	public CommonUIStateController m_commonUIState;
+
+	[AutoBind("./BlackImage", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_imgBack;
+
+	[AutoBind("./ButtonGroup/WeiboButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnShareWb;
+
+	[AutoBind("./ButtonGroup/WeChatButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnShareWC;
+
+	[AutoBind("./ButtonGroup/FriendButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnShareFriend;
+
+	[AutoBind("./ButtonGroup/QQButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnShareQQ;
+
+	[AutoBind("./ButtonGroup/QQSpaceButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnShareQQSpace;
+
+	[AutoBind("./ButtonGroup/SaveButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnSave;
+
+	[AutoBind("./CutScene/SceneDummy/CutSceneImage", AutoBindAttribute.InitState.NotInit, false)]
+	public RawImage m_cutsceneImg;
+
+	[AutoBind("./CutScene", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_objCutScene;
+
+	[AutoBind("./ShareUIPrefab", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_shareprefabRoot;
+
+	[AutoBind("./ShareCardTenUIPrefab", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_shareprefabCardTenRoot;
+
+	[AutoBind("./ButtonGroup", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_buttonGroup;
+
+	[AutoBind("./BackButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnBack;
+
+	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
+
+	protected override void OnBindFiledsCompleted()
+	{
+		base.OnBindFiledsCompleted();
+		m_shareUICtrl = GameObjectUtility.AddControllerToGameObject<ShareUIController>(m_shareprefabRoot);
+		m_shareTenCardUICtrl = GameObjectUtility.AddControllerToGameObject<ShareCardTenUICtrl>(m_shareprefabCardTenRoot);
+		m_btnSave.onClick.AddListener(OnSave);
+	}
+
+	public void OnSave()
+	{
+		try
+		{
+			PDSDK.Instance.doSaveImageToPhotoLibrary(SDKHelper.ShareImagePath);
+		}
+		catch
+		{
+			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveFailed);
+		}
+	}
+
+	public UIProcess CreateShowUIProcess()
+	{
+		m_shareprefabRoot.SetActiveSafely(_1: false);
+		m_buttonGroup.SetActiveSafely(_1: false);
+		m_btnBack.SetActiveSafely(_1: false);
+		m_shareTenCardUICtrl.Hide();
+		if (m_commonUIState != null)
+		{
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
+		}
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		{
+			gameObject.SetActive(value: true);
+			action(obj: true);
+		});
+	}
+
+	public UIProcess CreateHideUIProcess()
+	{
+		if (m_commonUIState != null)
+		{
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", false, true);
+			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
+		}
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		{
+			gameObject.SetActive(value: false);
+			action(obj: false);
+		});
+	}
+
+	public void Show(Action _1, Action _1, List<ConfigDataCharacterInfo> _1 = null)
+	{
+		m_HeroList = _1;
+		if (m_HeroList != null)
+		{
+			ShareType = 0;
+			m_shareTenCardUICtrl.Show(m_HeroList, () =>
+			{
+				StartCoroutine(BeginShare(_1, _1));
+			});
+		}
+		else
+		{
+			ShareType = -1;
+			m_shareTenCardUICtrl.Hide();
+			StartCoroutine(BeginShare(_1, _1));
+		}
+	}
+
+	public override void Clear()
+	{
+		base.Clear();
+		ShareTex = null;
+	}
+
+	public void Show(Action _1, Action _1, ConfigDataCharacterInfo _1)
+	{
+		m_HeroList = null;
+		ShareType = 2;
+		m_shareTenCardUICtrl.Hide();
+		m_shareUICtrl.ShowHeroCfg(_1);
+		StartCoroutine(BeginShare(_1, _1));
+	}
+
+	public void Show(Action _1, Action _1)
+	{
+		m_HeroList = null;
+		ShareType = -1;
+		m_shareTenCardUICtrl.Hide();
+		StartCoroutine(BeginShare(_1, _1));
+	}
+
+	public void OnCaptureBefore()
+	{
+		m_btnBack.SetActiveSafely(_1: false);
+		m_shareprefabRoot.SetActiveSafely(_1: true);
+		m_shareUICtrl.Show(ShareType);
+		m_buttonGroup.SetActiveSafely(_1: false);
+		m_objCutScene.SetActiveSafely(_1: false);
+		m_imgBack.SetActiveSafely(_1: false);
+		Singleton<TouchEffectSystem>.Instance.SetActive(_1: false);
+		CommonUITask.Instance.m_mainCtrl.m_noticeGameObject.SetActiveSafely(_1: false);
+	}
+
+	public void OnCaptureAfter()
+	{
+		Singleton<TouchEffectSystem>.Instance.SetActive(_1: true);
+		m_imgBack.SetActiveSafely(_1: true);
+		m_objCutScene.SetActiveSafely(_1: true);
+		if (!m_bAutoSaveMode)
+		{
+			m_buttonGroup.SetActiveSafely(_1: true);
+		}
+		m_shareprefabRoot.SetActiveSafely(_1: false);
+		m_btnBack.SetActiveSafely(_1: true);
+		if (m_HeroList != null)
+		{
+			m_shareTenCardUICtrl.Hide();
+		}
+	}
+
+	private IEnumerator BeginShare(Action _1, Action _1)
+	{
+		_1?.Invoke();
+		yield return 1;
+		if (m_HeroList != null)
+		{
+			yield return new WaitForSeconds(0.5f);
+		}
+		OnCaptureBefore();
+		yield return new WaitForEndOfFrame();
+		Texture2D texture2D = ScreenCapture.CaptureScreenshotAsTexture();
+		if (ShareTex == null)
+		{
+			ShareTex = new Texture2D(texture2D.width, texture2D.height, TextureFormat.RGBA32, mipChain: false);
+		}
+		else if (ShareTex.width != texture2D.width || ShareTex.height != texture2D.height)
+		{
+			UnityEngine.Object.Destroy(ShareTex);
+			ShareTex = new Texture2D(texture2D.width, texture2D.height, TextureFormat.RGBA32, mipChain: false);
+		}
+		Color[] pixels = texture2D.GetPixels();
+		for (int i = 0; i < pixels.Length; i++)
+		{
+			pixels[i] = new Color(pixels[i].r, pixels[i].g, pixels[i].b, 1f);
+		}
+		ShareTex.SetPixels(pixels);
+		ShareTex.Apply();
+		OnCaptureAfter();
+		_1?.Invoke();
+		m_cutsceneImg.texture = ShareTex;
+		Texture2D texture2D2 = CommonUtility.ResizeTexture(ShareTex, CommonUtility.ImageFilterMode.Average, 150f / (float)ShareTex.width);
+		string shareImagePath = SDKHelper.ShareImagePath;
+		string shareThumbImagePath = SDKHelper.ShareThumbImagePath;
+		if (ShareTex.width > 1920)
+		{
+			ShareTex = CommonUtility.ResizeTexture(ShareTex, CommonUtility.ImageFilterMode.Average, 1920f / (float)ShareTex.width);
+		}
+		File.WriteAllBytes(shareImagePath, ShareTex.EncodeToJPG(100));
+		File.WriteAllBytes(shareThumbImagePath, texture2D2.EncodeToJPG(100));
+		UnityEngine.Object.Destroy(texture2D);
+		UnityEngine.Object.Destroy(texture2D2);
+		if (onShareEnd != null)
+		{
+			onShareEnd();
+		}
+	}
+}

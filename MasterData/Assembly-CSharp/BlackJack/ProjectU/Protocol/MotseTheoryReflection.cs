@@ -1,0 +1,32 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public static class MotseTheoryReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static MotseTheoryReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChFNb3RzZVRoZW9yeS5wcm90bxIbQmxhY2tKYWNrLlByb2plY3RVLlByb3Rv\r\n            Y29sGhJDb21tb25EZWZpbmUucHJvdG8iMQoeTW90c2VUaGVvcnlTdG9yeUJh\r\n            dHRsZVN0YXJ0UmVxEg8KB0xldmVsSWQYASABKAUiwwEKHk1vdHNlVGhlb3J5\r\n            U3RvcnlCYXR0bGVTdGFydEFjaxIOCgZSZXN1bHQYASABKAUSDwoHTGV2ZWxJ\r\n            ZBgCIAEoBRJCCglCZWdpbkluZm8YAyABKAsyLy5CbGFja0phY2suUHJvamVj\r\n            dFUuUHJvdG9jb2wuUHJvQmF0dGxlQmVnaW5JbmZvEjwKB1Jld2FyZHMYBCAD\r\n            KAsyKy5CbGFja0phY2suUHJvamVjdFUuUHJvdG9jb2wuUHJvQmFnSXRlbUlu\r\n            Zm8ivgEKH01vdHNlVGhlb3J5U3RvcnlCYXR0bGVGaW5pc2hSZXESDwoHTGV2\r\n            ZWxJZBgBIAEoBRI8CgZSZWNvcmQYAiABKAsyLC5CbGFja0phY2suUHJvamVj\r\n            dFUuUHJvdG9jb2wuUHJvQmF0dGxlUmVjb3JkEkwKDlN0YXRpc3RpY3NJbmZv\r\n            GAMgASgLMjQuQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb0JhdHRs\r\n            ZVN0YXRpc3RpY3NJbmZvIo8CCh9Nb3RzZVRoZW9yeVN0b3J5QmF0dGxlRmlu\r\n            aXNoQWNrEg4KBlJlc3VsdBgBIAEoBRIPCgdMZXZlbElkGAIgASgFEjwKB1Jl\r\n            d2FyZHMYAyADKAsyKy5CbGFja0phY2suUHJvamVjdFUuUHJvdG9jb2wuUHJv\r\n            QmFnSXRlbUluZm8SRwoSQWNoaWV2ZW1lbnRSZXdhcmRzGAQgAygLMisuQmxh\r\n            Y2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb0JhZ0l0ZW1JbmZvEkQKD1Ry\r\n            ZWFzdXJlUmV3YXJkcxgFIAMoCzIrLkJsYWNrSmFjay5Qcm9qZWN0VS5Qcm90\r\n            b2NvbC5Qcm9CYWdJdGVtSW5mbyJDCh1Nb3RzZVRoZW9yeUJvc3NCYXR0bGVT\r\n            dGFydFJlcRIMCgRUeXBlGAEgASgFEhQKDEJvc3NCYXR0bGVJZBgCIAEoBSKX\r\n            AQodTW90c2VUaGVvcnlCb3NzQmF0dGxlU3RhcnRBY2sSDgoGUmVzdWx0GAEg\r\n            ASgFEgwKBFR5cGUYAiABKAUSFAoMQm9zc0JhdHRsZUlkGAMgASgFEkIKCUJl\r\n            Z2luSW5mbxgEIAEoCzIvLkJsYWNrSmFjay5Qcm9qZWN0VS5Qcm90b2NvbC5Q\r\n            cm9CYXR0bGVCZWdpbkluZm8iwgEKHk1vdHNlVGhlb3J5Qm9zc0JhdHRsZUZp\r\n            bmlzaFJlcRIUCgxCb3NzQmF0dGxlSWQYASABKAUSPAoGUmVjb3JkGAIgASgL\r\n            MiwuQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb0JhdHRsZVJlY29y\r\n            ZBJMCg5TdGF0aXN0aWNzSW5mbxgDIAEoCzI0LkJsYWNrSmFjay5Qcm9qZWN0\r\n            VS5Qcm90b2NvbC5Qcm9CYXR0bGVTdGF0aXN0aWNzSW5mbyKoAgoeTW90c2VU\r\n            aGVvcnlCb3NzQmF0dGxlRmluaXNoQWNrEg4KBlJlc3VsdBgBIAEoBRIUCgxC\r\n            b3NzQmF0dGxlSWQYAiABKAUSDQoFU2NvcmUYAyABKAUSRwoSQWNoaWV2ZW1l\r\n            bnRSZXdhcmRzGAQgAygLMisuQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29s\r\n            LlByb0JhZ0l0ZW1JbmZvEkQKD1RyZWFzdXJlUmV3YXJkcxgFIAMoCzIrLkJs\r\n            YWNrSmFjay5Qcm9qZWN0VS5Qcm90b2NvbC5Qcm9CYWdJdGVtSW5mbxJCCg1D\r\n            b21tb25SZXdhcmRzGAYgAygLMisuQmxhY2tKYWNrLlByb2plY3RVLlByb3Rv\r\n            Y29sLlByb0JhZ0l0ZW1JbmZvIi4KIE1vdHNlVGhlb3J5UmVjZWl2ZVNjb3Jl\r\n            UmV3YXJkUmVxEgoKAklkGAEgASgFInwKIE1vdHNlVGhlb3J5UmVjZWl2ZVNj\r\n            b3JlUmV3YXJkQWNrEg4KBlJlc3VsdBgBIAEoBRIKCgJJZBgCIAEoBRI8CgdS\r\n            ZXdhcmRzGAMgAygLMisuQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlBy\r\n            b0JhZ0l0ZW1JbmZvIswBChJQcm9Nb3RzZVRoZW9yeVVuaXQSCgoCSWQYASAB\r\n            KAUSGwoTQ29tcGxldGUyU2NlbmFyaW9JZBgCIAEoBRIXCg9Hb3RIaWdoZXN0\r\n            U2NvcmUYAyABKAUSGQoRUmVjZWl2ZWRSZXdhcmRJZHMYBCADKAUSGwoTRGFp\r\n            bHlDaGFsbGVuZ2VUaW1lcxgFIAEoBRIlCh1SZWNlaXZlZE1pc3Npb25TY29y\r\n            ZVJld2FyZElkcxgGIAMoBRIVCg1NaXNzaW9uU2NvcmVzGAcgASgFIjUKJ01v\r\n            dHNlVGhlb3J5UmVjZWl2ZU1pc3Npb25TY29yZVJld2FyZFJlcRIKCgJJZBgB\r\n            IAEoBSKDAQonTW90c2VUaGVvcnlSZWNlaXZlTWlzc2lvblNjb3JlUmV3YXJk\r\n            QWNrEg4KBlJlc3VsdBgBIAEoBRIKCgJJZBgCIAEoBRI8CgdSZXdhcmRzGAMg\r\n            AygLMisuQmxhY2tKYWNrLlByb2plY3RVLlByb3RvY29sLlByb0JhZ0l0ZW1J\r\n            bmZvYgZwcm90bzM="), new FileDescriptor[1] { CommonDefineReflection.Descriptor }, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[13]
+		{
+			new GeneratedClrTypeInfo(typeof(MotseTheoryStoryBattleStartReq), MotseTheoryStoryBattleStartReq.Parser, new string[1] { "LevelId" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryStoryBattleStartAck), MotseTheoryStoryBattleStartAck.Parser, new string[4] { "Result", "LevelId", "BeginInfo", "Rewards" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryStoryBattleFinishReq), MotseTheoryStoryBattleFinishReq.Parser, new string[3] { "LevelId", "Record", "StatisticsInfo" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryStoryBattleFinishAck), MotseTheoryStoryBattleFinishAck.Parser, new string[5] { "Result", "LevelId", "Rewards", "AchievementRewards", "TreasureRewards" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryBossBattleStartReq), MotseTheoryBossBattleStartReq.Parser, new string[2] { "Type", "BossBattleId" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryBossBattleStartAck), MotseTheoryBossBattleStartAck.Parser, new string[4] { "Result", "Type", "BossBattleId", "BeginInfo" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryBossBattleFinishReq), MotseTheoryBossBattleFinishReq.Parser, new string[3] { "BossBattleId", "Record", "StatisticsInfo" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryBossBattleFinishAck), MotseTheoryBossBattleFinishAck.Parser, new string[6] { "Result", "BossBattleId", "Score", "AchievementRewards", "TreasureRewards", "CommonRewards" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryReceiveScoreRewardReq), MotseTheoryReceiveScoreRewardReq.Parser, new string[1] { "Id" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryReceiveScoreRewardAck), MotseTheoryReceiveScoreRewardAck.Parser, new string[3] { "Result", "Id", "Rewards" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(ProMotseTheoryUnit), ProMotseTheoryUnit.Parser, new string[7] { "Id", "Complete2ScenarioId", "GotHighestScore", "ReceivedRewardIds", "DailyChallengeTimes", "ReceivedMissionScoreRewardIds", "MissionScores" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryReceiveMissionScoreRewardReq), MotseTheoryReceiveMissionScoreRewardReq.Parser, new string[1] { "Id" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(MotseTheoryReceiveMissionScoreRewardAck), MotseTheoryReceiveMissionScoreRewardAck.Parser, new string[3] { "Result", "Id", "Rewards" }, null, null, null)
+		}));
+	}
+}

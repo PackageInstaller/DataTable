@@ -1,0 +1,27 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum GuildMissionCompleteCondType
+{
+	[OriginalName("GuildMissionCompleteCondType_Unknow")]
+	GuildMissionCompleteCondType_Unknow,
+	[OriginalName("GuildMissionCompleteCondType_GuildConsumeEnergy")]
+	GuildMissionCompleteCondType_GuildConsumeEnergy,
+	[OriginalName("GuildMissionCompleteCondType_GuildWayPointEventFortuitous")]
+	GuildMissionCompleteCondType_GuildWayPointEventFortuitous,
+	[OriginalName("GuildMissionCompleteCondType_GuildRiftWin")]
+	GuildMissionCompleteCondType_GuildRiftWin,
+	[OriginalName("GuildMissionCompleteCondType_GuildCompleteDelegateMission")]
+	GuildMissionCompleteCondType_GuildCompleteDelegateMission,
+	[OriginalName("GuildMissionCompleteCondType_GuildSharedAssistDelegateMission")]
+	GuildMissionCompleteCondType_GuildSharedAssistDelegateMission,
+	[OriginalName("GuildMissionCompleteCondType_GuildCooperateDelegateMission")]
+	GuildMissionCompleteCondType_GuildCooperateDelegateMission,
+	[OriginalName("GuildMissionCompleteCondType_GuildArenaWin")]
+	GuildMissionCompleteCondType_GuildArenaWin,
+	[OriginalName("GuildMissionCompleteCondType_GuildJoinExpedition")]
+	GuildMissionCompleteCondType_GuildJoinExpedition,
+	[OriginalName("GuildMissionCompleteCondType_GuildTeamSecretsWin")]
+	GuildMissionCompleteCondType_GuildTeamSecretsWin
+}

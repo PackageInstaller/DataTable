@@ -1,0 +1,1062 @@
+[
+  {
+    "ID": 1095011,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Interaction",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:272450"
+  },
+  {
+    "ID": 1095012,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Interaction_2",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:272451"
+  },
+  {
+    "ID": 1095013,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Victory",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:272452"
+  },
+  {
+    "ID": 1095014,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Victory_2",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:272453"
+  },
+  {
+    "ID": 1095015,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Victory_3",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:272454"
+  },
+  {
+    "ID": 1095016,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Failure",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:272457"
+  },
+  {
+    "ID": 1095017,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Failure_2",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:272458"
+  },
+  {
+    "ID": 1095018,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Failure_3",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:272459"
+  },
+  {
+    "ID": 1095019,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Call",
+    "NameStrKey": "ST:52086",
+    "WordStrKey": "ST:272455"
+  },
+  {
+    "ID": 1095020,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Break",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:272456"
+  },
+  {
+    "ID": 1095021,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 10
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Speech",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:272460"
+  },
+  {
+    "ID": 1095022,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 15
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Speech_2",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:272461"
+  },
+  {
+    "ID": 1095023,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 20
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Speech_3",
+    "NameStrKey": "ST:52094",
+    "WordStrKey": "ST:272462"
+  },
+  {
+    "ID": 1095024,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 25
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Speech_4",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:272463"
+  },
+  {
+    "ID": 1095025,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 30
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Speech_5",
+    "NameStrKey": "ST:52092",
+    "WordStrKey": "ST:272464"
+  },
+  {
+    "ID": 1095026,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 35
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Speech_6",
+    "NameStrKey": "ST:52093",
+    "WordStrKey": "ST:272465"
+  },
+  {
+    "ID": 1095027,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 40
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Speech_7",
+    "NameStrKey": "ST:52092",
+    "WordStrKey": "ST:272466"
+  },
+  {
+    "ID": 1095028,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 45
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Speech_8",
+    "NameStrKey": "ST:52092",
+    "WordStrKey": "ST:272467"
+  },
+  {
+    "ID": 1095029,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 50
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Speech_9",
+    "NameStrKey": "ST:52094",
+    "WordStrKey": "ST:272468"
+  },
+  {
+    "ID": 1095030,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Interaction_3",
+    "WordStrKey": "ST:272469"
+  },
+  {
+    "ID": 1095031,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1095_Voice_Line_Interaction_4",
+    "WordStrKey": "ST:272470"
+  },
+  {
+    "ID": 1095032,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_1095_Voice_Line_Interaction_5",
+    "WordStrKey": "ST:272471"
+  },
+  {
+    "ID": 1095033,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100109500,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1095_Voice_Line_Victory_4",
+    "WordStrKey": "ST:272472"
+  },
+  {
+    "ID": 1100001,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Interaction_1",
+    "WordStrKey": "ST:15918"
+  },
+  {
+    "ID": 1100002,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Interaction_2",
+    "WordStrKey": "ST:20617"
+  },
+  {
+    "ID": 1100003,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Victory_1",
+    "WordStrKey": "ST:35089"
+  },
+  {
+    "ID": 1100004,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Summon",
+    "WordStrKey": "ST:15919"
+  },
+  {
+    "ID": 1100005,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Break",
+    "WordStrKey": "ST:35090"
+  },
+  {
+    "ID": 1100006,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Victory_2",
+    "WordStrKey": "ST:35091"
+  },
+  {
+    "ID": 1100007,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Victory_3",
+    "WordStrKey": "ST:35092"
+  },
+  {
+    "ID": 1100008,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Failure_1",
+    "WordStrKey": "ST:39971"
+  },
+  {
+    "ID": 1100009,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Failure_2",
+    "WordStrKey": "ST:39972"
+  },
+  {
+    "ID": 1100010,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Failure_3",
+    "WordStrKey": "ST:39973"
+  },
+  {
+    "ID": 1100011,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Interaction_1",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:15918"
+  },
+  {
+    "ID": 1100012,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Interaction_2",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:20617"
+  },
+  {
+    "ID": 1100013,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Victory_1",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:35089"
+  },
+  {
+    "ID": 1100014,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Victory_2",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:35091"
+  },
+  {
+    "ID": 1100015,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 10
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Failure_1",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:39971"
+  },
+  {
+    "ID": 1100016,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 15
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Failure_2",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:39972"
+  },
+  {
+    "ID": 1100017,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 20
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Failure_3",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:39973"
+  },
+  {
+    "ID": 1100018,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 25
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Summon",
+    "NameStrKey": "ST:52086",
+    "WordStrKey": "ST:15919"
+  },
+  {
+    "ID": 1100019,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 30
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Break",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:35090"
+  },
+  {
+    "ID": 1100020,
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Interaction_3",
+    "WordStrKey": "ST:66113"
+  },
+  {
+    "ID": 1100021,
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Interaction_4",
+    "WordStrKey": "ST:84652"
+  },
+  {
+    "ID": 1100022,
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Interaction_5",
+    "WordStrKey": "ST:66115"
+  },
+  {
+    "ID": 1100023,
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Victory_4",
+    "WordStrKey": "ST:66116"
+  },
+  {
+    "ID": 1100024,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 10
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Speech_1",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:84117"
+  },
+  {
+    "ID": 1100025,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 15
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Speech_2",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:84118"
+  },
+  {
+    "ID": 1100026,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 20
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Speech_4",
+    "NameStrKey": "ST:52093",
+    "WordStrKey": "ST:84119"
+  },
+  {
+    "ID": 1100027,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 25
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Speech_5",
+    "NameStrKey": "ST:52093",
+    "WordStrKey": "ST:84120"
+  },
+  {
+    "ID": 1100028,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 30
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Speech_6",
+    "NameStrKey": "ST:52092",
+    "WordStrKey": "ST:84121"
+  },
+  {
+    "ID": 1100029,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 35
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Speech_7",
+    "NameStrKey": "ST:52092",
+    "WordStrKey": "ST:84122"
+  },
+  {
+    "ID": 1100030,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 40
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Speech_3",
+    "NameStrKey": "ST:52092",
+    "WordStrKey": "ST:84123"
+  },
+  {
+    "ID": 1100031,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 45
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Speech_8",
+    "NameStrKey": "ST:52094",
+    "WordStrKey": "ST:84310"
+  },
+  {
+    "ID": 1100032,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 50
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1100_Voice_Line_Speech_9",
+    "NameStrKey": "ST:52093",
+    "WordStrKey": "ST:84125"
+  },
+  {
+    "ID": 1100033,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Interaction_9",
+    "WordStrKey": "ST:134838"
+  },
+  {
+    "ID": 1100034,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Interaction_10",
+    "WordStrKey": "ST:134839"
+  },
+  {
+    "ID": 1100035,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1100_Voice_Line_Interaction_11",
+    "WordStrKey": "ST:134840"
+  },
+  {
+    "ID": 1100036,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110000,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1100_Voice_Line_Victory_6",
+    "WordStrKey": "ST:134841"
+  },
+  {
+    "ID": 1101001,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Interaction_1",
+    "WordStrKey": "ST:35122"
+  },
+  {
+    "ID": 1101002,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Interaction_2",
+    "WordStrKey": "ST:55987"
+  },
+  {
+    "ID": 1101003,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1101_Voice_Line_Victory_1",
+    "WordStrKey": "ST:35124"
+  },
+  {
+    "ID": 1101004,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1101_Voice_Line_Summon",
+    "WordStrKey": "ST:15931"
+  },
+  {
+    "ID": 1101005,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Break",
+    "WordStrKey": "ST:35125"
+  },
+  {
+    "ID": 1101006,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Victory_2",
+    "WordStrKey": "ST:35126"
+  },
+  {
+    "ID": 1101007,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Victory_3",
+    "WordStrKey": "ST:35127"
+  },
+  {
+    "ID": 1101008,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Failure_1",
+    "WordStrKey": "ST:39990"
+  },
+  {
+    "ID": 1101009,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Failure_2",
+    "WordStrKey": "ST:39991"
+  },
+  {
+    "ID": 1101010,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Failure_3",
+    "WordStrKey": "ST:39992"
+  },
+  {
+    "ID": 1101011,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Interaction_1",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:35122"
+  },
+  {
+    "ID": 1101012,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Interaction_2",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:55987"
+  },
+  {
+    "ID": 1101013,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Victory_2",
+    "NameStrKey": "ST:52087",
+    "WordStrKey": "ST:35126"
+  },
+  {
+    "ID": 1101014,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Victory_3",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:35127"
+  },
+  {
+    "ID": 1101015,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Failure_1",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:39990"
+  },
+  {
+    "ID": 1101016,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Normal",
+    "Voice": "HO_1101_Voice_Line_Failure_2",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:39991"
+  },
+  {
+    "ID": 1101017,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Failure_3",
+    "NameStrKey": "ST:52090",
+    "WordStrKey": "ST:39992"
+  },
+  {
+    "ID": 1101018,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Summon",
+    "NameStrKey": "ST:52086",
+    "WordStrKey": "ST:15931"
+  },
+  {
+    "ID": 1101019,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Angry",
+    "Voice": "HO_1101_Voice_Line_Break",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:35125"
+  },
+  {
+    "ID": 1101020,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 10
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Speech_1",
+    "NameStrKey": "ST:52086",
+    "WordStrKey": "ST:84057"
+  },
+  {
+    "ID": 1101021,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100110100,
+        "P2": 15
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1101_Voice_Line_Speech_2",
+    "NameStrKey": "ST:52086",
+    "WordStrKey": "ST:84058"
+  }
+]

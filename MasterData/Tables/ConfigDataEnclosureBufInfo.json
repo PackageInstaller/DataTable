@@ -1,0 +1,26 @@
+{
+  "ID": 201,
+  "Priority": 1,
+  "ElapseTurn": 3,
+  "CharacterID": 120000,
+  "BuffList": [
+    741095210,
+    741095214
+  ],
+  "LevelInfos": [
+    {
+      "Level": 1,
+      "LevelConfigId": 201
+    }
+  ],
+  "BuffListWhenLeave": [
+    {
+      "BufId": 741095212,
+      "FilterId": 741095204
+    },
+    {
+      "BufId": 741095236,
+      "FilterId": 6
+    }
+  ]
+}

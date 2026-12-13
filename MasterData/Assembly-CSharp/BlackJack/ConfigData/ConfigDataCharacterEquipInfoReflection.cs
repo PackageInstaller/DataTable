@@ -1,0 +1,24 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public static class ConfigDataCharacterEquipInfoReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static ConfigDataCharacterEquipInfoReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiJDb25maWdEYXRhQ2hhcmFjdGVyRXF1aXBJbmZvLnByb3RvEhRCbGFja0ph\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\n            YURlZmluZS5wcm90byI9ChxDb25maWdEYXRhQ2hhcmFjdGVyRXF1aXBJbmZv\n            EgoKAklEGAIgASgFEhEKCVJhcml0eUlkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		{
+			ConfigTypeDefineReflection.Descriptor,
+			SubDataDefineReflection.Descriptor
+		}, new GeneratedClrTypeInfo(null, new GeneratedClrTypeInfo[1]
+		{
+			new GeneratedClrTypeInfo(typeof(ConfigDataCharacterEquipInfo), ConfigDataCharacterEquipInfo.Parser, new string[2] { "ID", "RarityIds" }, null, null, null)
+		}));
+	}
+}

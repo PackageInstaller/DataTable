@@ -1,0 +1,274 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissionLevelRewardInfo>, IMessage, IEquatable<ConfigDataMissionLevelRewardInfo>, IDeepCloneable<ConfigDataMissionLevelRewardInfo>
+{
+	private static readonly MessageParser<ConfigDataMissionLevelRewardInfo> _parser = new MessageParser<ConfigDataMissionLevelRewardInfo>(() => new ConfigDataMissionLevelRewardInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int IDFieldNumber = 2;
+
+	private int ID_;
+
+	public const int LevelFieldNumber = 3;
+
+	private static readonly FieldCodec<int> _repeated_Level_codec = FieldCodec.ForInt32(26u);
+
+	private RepeatedField<int> Level_ = CommonFields.DefaultInts;
+
+	public const int DropRewardFieldNumber = 4;
+
+	private static readonly FieldCodec<int> _repeated_DropReward_codec = FieldCodec.ForInt32(34u);
+
+	private RepeatedField<int> DropReward_ = CommonFields.DefaultInts;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ConfigDataMissionLevelRewardInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => ConfigDataMissionLevelRewardInfoReflection.Descriptor.MessageTypes.get_Item(0);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int ID
+	{
+		get
+		{
+			return ID_;
+		}
+		set
+		{
+			ID_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public RepeatedField<int> Level => Level_;
+
+	[DebuggerNonUserCode]
+	public RepeatedField<int> DropReward => DropReward_;
+
+	[DebuggerNonUserCode]
+	public ConfigDataMissionLevelRewardInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataMissionLevelRewardInfo(ConfigDataMissionLevelRewardInfo _1)
+		: this()
+	{
+		ID_ = _1.ID_;
+		Level_ = _1.Level_.Clone();
+		DropReward_ = _1.DropReward_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataMissionLevelRewardInfo Clone()
+	{
+		return new ConfigDataMissionLevelRewardInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object _1)
+	{
+		return Equals(_1 as ConfigDataMissionLevelRewardInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ConfigDataMissionLevelRewardInfo _1)
+	{
+		if (_1 == null)
+		{
+			return false;
+		}
+		if (_1 == this)
+		{
+			return true;
+		}
+		if (ID != _1.ID)
+		{
+			return false;
+		}
+		if (!Level_.Equals(_1.Level_))
+		{
+			return false;
+		}
+		if (!DropReward_.Equals(_1.DropReward_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (ID != 0)
+		{
+			num ^= ID.GetHashCode();
+		}
+		num ^= Level_.GetHashCode();
+		num ^= DropReward_.GetHashCode();
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream _1)
+	{
+		if (ID != 0)
+		{
+			_1.WriteRawTag(16);
+			_1.WriteInt32(ID);
+		}
+		Level_.WriteTo(_1, _repeated_Level_codec);
+		DropReward_.WriteTo(_1, _repeated_DropReward_codec);
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(_1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (ID != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(ID);
+		}
+		num += Level_.CalculateSize(_repeated_Level_codec);
+		num += DropReward_.CalculateSize(_repeated_DropReward_codec);
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ConfigDataMissionLevelRewardInfo _1)
+	{
+		if (_1 == null)
+		{
+			return;
+		}
+		if (_1.ID != 0)
+		{
+			ID = _1.ID;
+		}
+		if (Level_ == CommonFields.DefaultInts)
+		{
+			Level_ = CommonFields.TempInts;
+			Level_.Add(_1.Level_);
+			if (Level_.Count != 0)
+			{
+				CommonFields.TempInts = new RepeatedField<int>();
+			}
+			else
+			{
+				Level_ = CommonFields.DefaultInts;
+			}
+		}
+		else
+		{
+			Level_.Add(_1.Level_);
+		}
+		if (DropReward_ == CommonFields.DefaultInts)
+		{
+			DropReward_ = CommonFields.TempInts;
+			DropReward_.Add(_1.DropReward_);
+			if (DropReward_.Count != 0)
+			{
+				CommonFields.TempInts = new RepeatedField<int>();
+			}
+			else
+			{
+				DropReward_ = CommonFields.DefaultInts;
+			}
+		}
+		else
+		{
+			DropReward_.Add(_1.DropReward_);
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream _1)
+	{
+		uint num;
+		while ((num = _1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				break;
+			case 16u:
+				ID = _1.ReadInt32();
+				break;
+			case 24u:
+			case 26u:
+				if (Level_ == CommonFields.DefaultInts)
+				{
+					Level_ = CommonFields.TempInts;
+					Level_.AddEntriesFrom(_1, _repeated_Level_codec);
+					if (Level_.Count != 0)
+					{
+						CommonFields.TempInts = new RepeatedField<int>();
+					}
+					else
+					{
+						Level_ = CommonFields.DefaultInts;
+					}
+				}
+				else
+				{
+					Level_.AddEntriesFrom(_1, _repeated_Level_codec);
+				}
+				break;
+			case 32u:
+			case 34u:
+				if (DropReward_ == CommonFields.DefaultInts)
+				{
+					DropReward_ = CommonFields.TempInts;
+					DropReward_.AddEntriesFrom(_1, _repeated_DropReward_codec);
+					if (DropReward_.Count != 0)
+					{
+						CommonFields.TempInts = new RepeatedField<int>();
+					}
+					else
+					{
+						DropReward_ = CommonFields.DefaultInts;
+					}
+				}
+				else
+				{
+					DropReward_.AddEntriesFrom(_1, _repeated_DropReward_codec);
+				}
+				break;
+			}
+		}
+	}
+}

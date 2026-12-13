@@ -1,0 +1,256 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Battle;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.Common.Components.Base.WayPoint;
+using BlackJack.ProjectU.Utility;
+using BlackJack.ProjectU.WorldMap;
+using UnityEngine;
+
+namespace BlackJack.ProjectU.UI;
+
+public sealed class WorldMapEventListUITask(string _1) : UITask(typeof(WorldMapEventListUITask).Name)
+{
+	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
+	{
+		new LayerDesc
+		{
+			m_layerName = "WorldMapEventListUILayer",
+			m_layerResPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/WorldPrefab_ABS/EventListUIPrefab.prefab",
+			m_isUILayer = true
+		}
+	};
+
+	private readonly UIControllerDesc[] m_uiCtrlDescArray = new UIControllerDesc[1]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "WorldMapEventListUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.WorldMapEventListUIController"),
+			m_ctrlName = "WorldMapEventListUIController"
+		}
+	};
+
+	private WorldMapEventListUIController m_mainCtrl;
+
+	public PointNode m_curPointNode;
+
+	public PointNode m_prePointNode;
+
+	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
+
+	public static WorldMapEventListUITask StartTask(IPointNode _1, IPointNode _1)
+	{
+		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(WorldMapEventListUITask).Name);
+		uIIntentCustom.SetParam("IPointNode", _1);
+		uIIntentCustom.SetParam("PreNodeInfos", _1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is WorldMapEventListUITask result))
+		{
+			Debug.LogError("start WorldMapEventListUITask error! ");
+			return null;
+		}
+		return result;
+	}
+
+	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	{
+		InintFromIntent(_1 as UIIntentCustom);
+		return base.OnStart(_1, _1);
+	}
+
+	protected override void OnStop()
+	{
+		base.OnStop();
+	}
+
+	protected override void OnPause()
+	{
+		base.OnPause();
+	}
+
+	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	{
+		InintFromIntent(_1 as UIIntentCustom);
+		return base.OnResume(_1, _1);
+	}
+
+	protected override bool IsNeedUpdateDataCache()
+	{
+		return false;
+	}
+
+	protected override void UpdateDataCache()
+	{
+	}
+
+	protected override bool IsNeedLoadDynamicRes()
+	{
+		return false;
+	}
+
+	protected override List<string> CollectAllDynamicResForLoad()
+	{
+		return null;
+	}
+
+	protected override void InitLayerStateOnLoadAllResCompleted()
+	{
+		base.InitLayerStateOnLoadAllResCompleted();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		AutomationInitUIControllers();
+	}
+
+	private void AutomationInitUIControllers()
+	{
+		if (m_uiCtrlArray.Length != 0)
+		{
+			m_mainCtrl = m_uiCtrlArray[0] as WorldMapEventListUIController;
+		}
+		if (m_mainCtrl != null)
+		{
+			m_mainCtrl.EventOnBack += MainCtrlOnEventOnBack;
+			m_mainCtrl.EventOnEnter += MainCtrlOnEventOnEnter;
+			m_mainCtrl.EventOnBless += OnEventBless;
+			m_mainCtrl.EventOnSweepCb += OnEventSweep;
+		}
+	}
+
+	private void MainCtrlOnEventOnEnter(IPointEvent _1)
+	{
+		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024vfE();
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(worldWayPointEventInfo.Config.GetWayPointId());
+		if (worldWayPointEventInfo.EventId != 0)
+		{
+			WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(worldWayPointEventInfo.EventId, null);
+			if (wayPointEventInfo.m_battleSceneId != 0 && UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, wayPointEventInfo.m_battleSceneId))
+			{
+				return;
+			}
+		}
+		int _2 = 0;
+		int eventId = worldWayPointEventInfo.EventId;
+		if (!m_playerContext.GamePlayer._0024srD(wayPointInfo.m_id, eventId, 0, out _2))
+		{
+			WorldMapUtil.HandlePlayerMoveError(_2, eventId);
+			return;
+		}
+		Singleton<HappeningManager>.Instance.StartWaypointEvent(worldWayPointEventInfo.EventId, wayPointInfo, (m_prePointNode != null) ? m_prePointNode._0024aFE() : null, _1: true, MoveToPre);
+		Pause();
+	}
+
+	private void OnEventBless(GameObject _1, ConfigDataWayPointEventInfo _1)
+	{
+		if (_1.WinBuffId == 0)
+		{
+			Debug.LogError("in OnEventBless,buff id is zero!");
+		}
+		else
+		{
+			CharacterBuffDescUITask.StartTask(_1, _1.WinBuffId);
+		}
+	}
+
+	private void MoveToPre()
+	{
+		Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+	}
+
+	private void MainCtrlOnEventOnBack()
+	{
+		MoveToPre();
+		Pause();
+	}
+
+	private void OnEventSweep(IPointEvent _1)
+	{
+		StartWayPointEventRaidNetTask(_1._0024ufE(), _1._0024vfE().EventId, OnSweepCb);
+	}
+
+	private void OnSweepCb()
+	{
+		UpdateView();
+		Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+	}
+
+	protected override void ClearAllContextAndRes()
+	{
+		if (m_mainCtrl != null)
+		{
+			m_mainCtrl.EventOnBack -= MainCtrlOnEventOnBack;
+			m_mainCtrl.EventOnEnter -= MainCtrlOnEventOnEnter;
+			m_mainCtrl.EventOnBless -= OnEventBless;
+			m_mainCtrl.EventOnSweepCb -= OnEventSweep;
+		}
+		base.ClearAllContextAndRes();
+	}
+
+	protected override void UpdateView()
+	{
+		if (m_currIntent is UIIntentCustom)
+		{
+			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
+			{
+				PlayUIProcess(m_mainCtrl.CreateUIProcess());
+			}
+			m_mainCtrl.UpdateView(m_curPointNode);
+		}
+	}
+
+	protected override void PostUpdateView()
+	{
+	}
+
+	public void StartWayPointEventRaidNetTask(int _1, int _1, Action _1 = null, ItemGetApproachData _1 = null)
+	{
+		int _2 = 0;
+		if (!m_playerContext.GamePlayer._0024TrD(_1, _1, 0, out _2))
+		{
+			WorldMapUtil.HanleEnterLevelError(_2);
+			return;
+		}
+		BattleResultDataCollection collection = new BattleResultDataCollection();
+		collection.Init();
+		collection.CollectFromGamePlayer();
+		WayPointEventSweepNetTask wayPointEventSweepNetTask = new WayPointEventSweepNetTask(_1, _1);
+		wayPointEventSweepNetTask.EventOnStop += (Task task) =>
+		{
+			WayPointEventSweepNetTask wayPointEventSweepNetTask2 = task as WayPointEventSweepNetTask;
+			if (wayPointEventSweepNetTask2.Result == 0)
+			{
+				if (State == TaskState.Running)
+				{
+					collection.CollectFromTaskAfterReceive(task);
+					SweepResultUITask.StartTaskWayPoint(_1, _1, collection, _1, delegate
+					{
+						if (_1 != null)
+						{
+							_1();
+						}
+					});
+				}
+			}
+			else
+			{
+				WorldMapUtil.HanleEnterLevelError(wayPointEventSweepNetTask2.Result);
+			}
+		};
+		wayPointEventSweepNetTask.Start();
+	}
+
+	private void InintFromIntent(UIIntentCustom _1)
+	{
+		m_curPointNode = _1.GetClassParam<PointNode>("IPointNode");
+		m_prePointNode = _1.GetClassParam<PointNode>("PreNodeInfos");
+	}
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "ID": 1,
+    "SuitGroupIds": [
+      101,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      118,
+      125,
+      127,
+      128,
+      129,
+      132
+    ],
+    "PropertyWeightInfos": [
+      {
+        "PropertyId": "PropertiesId_AttackMult_S",
+        "Weight": 40
+      },
+      {
+        "PropertyId": "PropertiesId_PhysicDamageAdditionalAdd_S",
+        "Weight": 30
+      },
+      {
+        "PropertyId": "PropertiesId_RealCriticalRate_D",
+        "Weight": 25
+      },
+      {
+        "PropertyId": "PropertiesId_PhysicDefendBreakThroughAdditional_S",
+        "Weight": 25
+      }
+    ]
+  },
+  {
+    "ID": 2,
+    "SuitGroupIds": [
+      102,
+      103,
+      104,
+      116,
+      124,
+      126,
+      130
+    ],
+    "PropertyWeightInfos": [
+      {
+        "PropertyId": "PropertiesId_SpiritMult_S",
+        "Weight": 40
+      },
+      {
+        "PropertyId": "PropertiesId_MagicDamageAdditionalAdd_S",
+        "Weight": 30
+      },
+      {
+        "PropertyId": "PropertiesId_RealCriticalRate_D",
+        "Weight": 25
+      },
+      {
+        "PropertyId": "PropertiesId_MagicDefendBreakThroughAdditional_S",
+        "Weight": 25
+      }
+    ]
+  },
+  {
+    "ID": 3,
+    "SuitGroupIds": [
+      111,
+      112,
+      113,
+      119,
+      131
+    ],
+    "PropertyWeightInfos": [
+      {
+        "PropertyId": "PropertiesId_HpMaxMult_S",
+        "Weight": 45
+      },
+      {
+        "PropertyId": "PropertiesId_PhysicDamageAdditionalSub_S",
+        "Weight": 30
+      },
+      {
+        "PropertyId": "PropertiesId_MagicDamageAdditionalSub_S",
+        "Weight": 30
+      },
+      {
+        "PropertyId": "PropertiesId_CriticalRateSub_S",
+        "Weight": 20
+      },
+      {
+        "PropertyId": "PropertiesId_PhysicDefendMult_S",
+        "Weight": 20
+      },
+      {
+        "PropertyId": "PropertiesId_MagicDefendMult_S",
+        "Weight": 20
+      }
+    ]
+  },
+  {
+    "ID": 4,
+    "SuitGroupIds": [
+      114,
+      115,
+      117,
+      120
+    ],
+    "PropertyWeightInfos": [
+      {
+        "PropertyId": "PropertiesId_SpiritMult_S",
+        "Weight": 60
+      },
+      {
+        "PropertyId": "PropertiesId_HpMaxMult_S",
+        "Weight": 20
+      },
+      {
+        "PropertyId": "PropertiesId_PhysicDamageAdditionalSub_S",
+        "Weight": 10
+      },
+      {
+        "PropertyId": "PropertiesId_MagicDamageAdditionalSub_S",
+        "Weight": 10
+      },
+      {
+        "PropertyId": "PropertiesId_CriticalRateSub_S",
+        "Weight": 10
+      },
+      {
+        "PropertyId": "PropertiesId_PhysicDefendMult_S",
+        "Weight": 10
+      },
+      {
+        "PropertyId": "PropertiesId_MagicDefendMult_S",
+        "Weight": 10
+      }
+    ]
+  }
+]

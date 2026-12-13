@@ -1,0 +1,106 @@
+using System;
+using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.Common.Components.Base;
+using BlackJack.ProjectU.Utility;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace BlackJack.ProjectU.UI;
+
+public class HuanShouPlateItemUIController : UIControllerBase
+{
+	public SBSectHuanShouCrystalInstance m_crystalInfo;
+
+	public int m_index;
+
+	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
+	public CommonUIStateController m_stateCtrl;
+
+	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
+	public Button m_btn;
+
+	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
+	public Image m_iconImage;
+
+	[AutoBind("./NumGroup", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_numGroup;
+
+	[AutoBind("./NumGroup/NumText", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_numText;
+
+	[AutoBind("./SelectImage", AutoBindAttribute.InitState.NotInit, false)]
+	public Image m_selectImage;
+
+	[AutoBind("./AddImage", AutoBindAttribute.InitState.NotInit, false)]
+	public Image m_addImage;
+
+	public event Action<HuanShouPlateItemUIController, int> EventOnClick;
+
+	public void ShowView(SBSectHuanShouCrystalInstance _1, int _1)
+	{
+		m_crystalInfo = _1;
+		m_index = _1;
+		SetAddActive(_1: true);
+		if (_1 == null || _1._0024tFe() == 0)
+		{
+			m_stateCtrl.SetToUIStateExtra("None", true);
+			return;
+		}
+		m_stateCtrl.SetToUIStateExtra("OnlyIcon", true);
+		m_numGroup.SetActiveSafely(_1: true);
+		m_numText.text = _1._0024UFe().ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024tFe());
+		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
+	}
+
+	public void ShowView(SBSectHuanShouCrystalInfo _1)
+	{
+		if (_1 == null || _1.CrystalId == 0)
+		{
+			m_stateCtrl.SetToUIStateExtra("None", true);
+			return;
+		}
+		m_stateCtrl.SetToUIStateExtra("OnlyIcon", true);
+		m_numGroup.SetActiveSafely(_1: true);
+		m_numText.text = ConfigDataSBSectHuanShouCrystalStrengthenInfo.GetLevelByExp(_1.TotalExp).ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.CrystalId);
+		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
+	}
+
+	public void SetAddActive(bool _1)
+	{
+		m_addImage.SetActiveSafely(_1);
+	}
+
+	public void SetSelect(bool _1)
+	{
+		m_selectImage.SetActiveSafely(_1);
+	}
+
+	public void ShowChg()
+	{
+		m_stateCtrl.SetToUIStateExtra("Change");
+	}
+
+	public void ShowAni()
+	{
+		m_stateCtrl.SetToUIStateExtra("Show");
+	}
+
+	protected override void OnBindFiledsCompleted()
+	{
+		base.OnBindFiledsCompleted();
+		m_btn.onClick.AddListener(OnClick);
+	}
+
+	private void OnClick()
+	{
+		if (EventOnClick != null)
+		{
+			EventOnClick(this, m_index);
+		}
+	}
+}

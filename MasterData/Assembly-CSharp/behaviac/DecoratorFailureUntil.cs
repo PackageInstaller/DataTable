@@ -1,0 +1,80 @@
+using System.Collections.Generic;
+
+namespace behaviac;
+
+public class DecoratorFailureUntil : DecoratorCount
+{
+	private class DecoratorFailureUntilTask : DecoratorCountTask
+	{
+		public override void _0024Xuc(BehaviorTask _1)
+		{
+			base._0024Xuc(_1);
+		}
+
+		public override void _0024yuc(ISerializableNode _1)
+		{
+			base._0024yuc(_1);
+		}
+
+		public override void _0024Yuc(ISerializableNode _1)
+		{
+			base._0024Yuc(_1);
+		}
+
+		public override void _0024AUc(Agent _1)
+		{
+			m_n = 0;
+		}
+
+		protected override bool _0024CUc(Agent _1)
+		{
+			if (m_n == 0)
+			{
+				int num = _0024pe(_1);
+				if (num == 0)
+				{
+					return false;
+				}
+				m_n = num;
+			}
+			return true;
+		}
+
+		protected override EBTStatus _0024fUc(EBTStatus _1)
+		{
+			if (m_n > 0)
+			{
+				m_n--;
+				if (m_n == 0)
+				{
+					return EBTStatus.BT_SUCCESS;
+				}
+				return EBTStatus.BT_FAILURE;
+			}
+			if (m_n == -1)
+			{
+				return EBTStatus.BT_FAILURE;
+			}
+			return EBTStatus.BT_SUCCESS;
+		}
+	}
+
+	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	{
+		base._0024puc(_1, _1, _1);
+	}
+
+	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	{
+		if (!(_1._0024rD() is DecoratorFailureUntil))
+		{
+			return false;
+		}
+		return base._0024Ruc(_1, _1);
+	}
+
+	protected override BehaviorTask _0024Quc()
+	{
+		return new DecoratorFailureUntilTask();
+	}
+}

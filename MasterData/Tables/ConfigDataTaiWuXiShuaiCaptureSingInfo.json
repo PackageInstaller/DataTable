@@ -1,0 +1,14 @@
+{
+  "ID": 1,
+  "EarlySingerMin": 5,
+  "EarlySingerMax": 9,
+  "EarlyStartTimeMaxMs": 7500,
+  "LateStartTimeMinMs": 15000,
+  "LateStartTimeMaxMs": 30000,
+  "SilentCountMin": 2,
+  "SilentCountMax": 3,
+  "SegmentCountMin": 1,
+  "SegmentCountMax": 3,
+  "ForceLoudProgress": 80,
+  "LoudLevel": 80
+}

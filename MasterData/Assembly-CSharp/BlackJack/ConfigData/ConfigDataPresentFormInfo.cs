@@ -1,0 +1,219 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public sealed class ConfigDataPresentFormInfo : IMessage<ConfigDataPresentFormInfo>, IMessage, IEquatable<ConfigDataPresentFormInfo>, IDeepCloneable<ConfigDataPresentFormInfo>
+{
+	private static readonly MessageParser<ConfigDataPresentFormInfo> _parser = new MessageParser<ConfigDataPresentFormInfo>(() => new ConfigDataPresentFormInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int IDFieldNumber = 2;
+
+	private int ID_;
+
+	public const int SelectTimes2RewardDropIdFieldNumber = 3;
+
+	private static readonly FieldCodec<PresentFormRewardInfo> _repeated_SelectTimes2RewardDropId_codec = FieldCodec.ForMessage(26u, PresentFormRewardInfo.Parser);
+
+	private RepeatedField<PresentFormRewardInfo> SelectTimes2RewardDropId_ = CommonFields.DefaultPresentFormRewardInfos;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ConfigDataPresentFormInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => ConfigDataPresentFormInfoReflection.Descriptor.MessageTypes.get_Item(0);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int ID
+	{
+		get
+		{
+			return ID_;
+		}
+		set
+		{
+			ID_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public RepeatedField<PresentFormRewardInfo> SelectTimes2RewardDropId => SelectTimes2RewardDropId_;
+
+	[DebuggerNonUserCode]
+	public ConfigDataPresentFormInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataPresentFormInfo(ConfigDataPresentFormInfo _1)
+		: this()
+	{
+		ID_ = _1.ID_;
+		SelectTimes2RewardDropId_ = _1.SelectTimes2RewardDropId_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataPresentFormInfo Clone()
+	{
+		return new ConfigDataPresentFormInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object _1)
+	{
+		return Equals(_1 as ConfigDataPresentFormInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ConfigDataPresentFormInfo _1)
+	{
+		if (_1 == null)
+		{
+			return false;
+		}
+		if (_1 == this)
+		{
+			return true;
+		}
+		if (ID != _1.ID)
+		{
+			return false;
+		}
+		if (!SelectTimes2RewardDropId_.Equals(_1.SelectTimes2RewardDropId_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (ID != 0)
+		{
+			num ^= ID.GetHashCode();
+		}
+		num ^= SelectTimes2RewardDropId_.GetHashCode();
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream _1)
+	{
+		if (ID != 0)
+		{
+			_1.WriteRawTag(16);
+			_1.WriteInt32(ID);
+		}
+		SelectTimes2RewardDropId_.WriteTo(_1, _repeated_SelectTimes2RewardDropId_codec);
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(_1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (ID != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(ID);
+		}
+		num += SelectTimes2RewardDropId_.CalculateSize(_repeated_SelectTimes2RewardDropId_codec);
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ConfigDataPresentFormInfo _1)
+	{
+		if (_1 == null)
+		{
+			return;
+		}
+		if (_1.ID != 0)
+		{
+			ID = _1.ID;
+		}
+		if (SelectTimes2RewardDropId_ == CommonFields.DefaultPresentFormRewardInfos)
+		{
+			SelectTimes2RewardDropId_ = CommonFields.TempPresentFormRewardInfos;
+			SelectTimes2RewardDropId_.Add(_1.SelectTimes2RewardDropId_);
+			if (SelectTimes2RewardDropId_.Count != 0)
+			{
+				CommonFields.TempPresentFormRewardInfos = new RepeatedField<PresentFormRewardInfo>();
+			}
+			else
+			{
+				SelectTimes2RewardDropId_ = CommonFields.DefaultPresentFormRewardInfos;
+			}
+		}
+		else
+		{
+			SelectTimes2RewardDropId_.Add(_1.SelectTimes2RewardDropId_);
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream _1)
+	{
+		uint num;
+		while ((num = _1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				break;
+			case 16u:
+				ID = _1.ReadInt32();
+				break;
+			case 26u:
+				if (SelectTimes2RewardDropId_ == CommonFields.DefaultPresentFormRewardInfos)
+				{
+					SelectTimes2RewardDropId_ = CommonFields.TempPresentFormRewardInfos;
+					SelectTimes2RewardDropId_.AddEntriesFrom(_1, _repeated_SelectTimes2RewardDropId_codec);
+					if (SelectTimes2RewardDropId_.Count != 0)
+					{
+						CommonFields.TempPresentFormRewardInfos = new RepeatedField<PresentFormRewardInfo>();
+					}
+					else
+					{
+						SelectTimes2RewardDropId_ = CommonFields.DefaultPresentFormRewardInfos;
+					}
+				}
+				else
+				{
+					SelectTimes2RewardDropId_.AddEntriesFrom(_1, _repeated_SelectTimes2RewardDropId_codec);
+				}
+				break;
+			}
+		}
+	}
+}

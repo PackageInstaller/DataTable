@@ -1,0 +1,11687 @@
+[
+  {
+    "ID": 27203017,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      763206181
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27203017
+    ]
+  },
+  {
+    "ID": 27203018,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      421,
+      423
+    ],
+    "Param2": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27203018
+    ]
+  },
+  {
+    "ID": 27203019,
+    "TriggerType": "BattleEventTriggerType_GbufOrFacilityCountLessThanV2",
+    "Param1": [
+      0
+    ],
+    "Param2": [
+      543
+    ],
+    "SceneActionGroupIdLst": [
+      27203019
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27203020,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27203020
+    ]
+  },
+  {
+    "ID": 27203021,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      202
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27203021
+    ]
+  },
+  {
+    "ID": 27203022,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      27203020,
+      27203021
+    ],
+    "SceneActionGroupIdLst": [
+      27203022
+    ]
+  },
+  {
+    "ID": 27203023,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      27203018,
+      27203019,
+      27203022
+    ],
+    "SceneActionGroupIdLst": [
+      27203023
+    ]
+  },
+  {
+    "ID": 27203024,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      763206181
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27203024
+    ]
+  },
+  {
+    "ID": 27203025,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      431,
+      432
+    ],
+    "Param2": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27203025
+    ]
+  },
+  {
+    "ID": 27203026,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      436,
+      437
+    ],
+    "Param2": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27203026
+    ]
+  },
+  {
+    "ID": 27203027,
+    "TriggerType": "BattleEventTriggerType_GbufOrFacilityCountLessThanV2",
+    "Param1": [
+      0
+    ],
+    "Param2": [
+      543
+    ],
+    "SceneActionGroupIdLst": [
+      27203027
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27203028,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      27203026,
+      27203027
+    ],
+    "SceneActionGroupIdLst": [
+      27203028
+    ]
+  },
+  {
+    "ID": 27203029,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27203029
+    ]
+  },
+  {
+    "ID": 27203030,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      202
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27203030
+    ]
+  },
+  {
+    "ID": 27203031,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      203
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27203031
+    ]
+  },
+  {
+    "ID": 27203032,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      27203029,
+      27203030,
+      27203031
+    ],
+    "SceneActionGroupIdLst": [
+      27203032
+    ]
+  },
+  {
+    "ID": 27203033,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      27203025,
+      27203026,
+      27203027,
+      27203028,
+      27203032
+    ],
+    "SceneActionGroupIdLst": [
+      27203033
+    ]
+  },
+  {
+    "ID": 27203034,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      901
+    ],
+    "Param2": [
+      180402
+    ],
+    "SceneActionGroupIdLst": [
+      27203034
+    ]
+  },
+  {
+    "ID": 27203035,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      902
+    ],
+    "Param2": [
+      180402
+    ],
+    "SceneActionGroupIdLst": [
+      27203035
+    ]
+  },
+  {
+    "ID": 27203036,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      903
+    ],
+    "Param2": [
+      180402
+    ],
+    "SceneActionGroupIdLst": [
+      27203036
+    ]
+  },
+  {
+    "ID": 27203037,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27203037
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27203050,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27203050
+    ]
+  },
+  {
+    "ID": 27205103,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27205103
+    ]
+  },
+  {
+    "ID": 27205203,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27205203
+    ]
+  },
+  {
+    "ID": 27300103,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      111
+    ],
+    "Param2": [
+      5000
+    ],
+    "SceneActionGroupIdLst": [
+      27300103
+    ]
+  },
+  {
+    "ID": 27300104,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27300104
+    ]
+  },
+  {
+    "ID": 27300203,
+    "TriggerType": "BattleEventTriggerType_TeamDie",
+    "Param1": [
+      41
+    ],
+    "SceneActionGroupIdLst": [
+      27300203
+    ]
+  },
+  {
+    "ID": 27300303,
+    "TriggerType": "BattleEventTriggerType_TeamDie",
+    "Param1": [
+      42
+    ],
+    "SceneActionGroupIdLst": [
+      27300303
+    ]
+  },
+  {
+    "ID": 27300304,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      9999
+    ],
+    "SceneActionGroupIdLst": [
+      27300304
+    ]
+  },
+  {
+    "ID": 27300305,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27300305
+    ]
+  },
+  {
+    "ID": 27300403,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27300403
+    ]
+  },
+  {
+    "ID": 27300404,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      27300404
+    ]
+  },
+  {
+    "ID": 27300405,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      412
+    ],
+    "SceneActionGroupIdLst": [
+      27300405
+    ]
+  },
+  {
+    "ID": 27300406,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      413
+    ],
+    "SceneActionGroupIdLst": [
+      27300406
+    ]
+  },
+  {
+    "ID": 27300407,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      414
+    ],
+    "SceneActionGroupIdLst": [
+      27300407
+    ]
+  },
+  {
+    "ID": 27300408,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      421
+    ],
+    "SceneActionGroupIdLst": [
+      27300408
+    ]
+  },
+  {
+    "ID": 27300409,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      422
+    ],
+    "SceneActionGroupIdLst": [
+      27300409
+    ]
+  },
+  {
+    "ID": 27300410,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      423
+    ],
+    "SceneActionGroupIdLst": [
+      27300410
+    ]
+  },
+  {
+    "ID": 27300411,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      424
+    ],
+    "SceneActionGroupIdLst": [
+      27300411
+    ]
+  },
+  {
+    "ID": 27300412,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      431
+    ],
+    "SceneActionGroupIdLst": [
+      27300412
+    ]
+  },
+  {
+    "ID": 27300413,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      432
+    ],
+    "SceneActionGroupIdLst": [
+      27300413
+    ]
+  },
+  {
+    "ID": 27300414,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      433
+    ],
+    "SceneActionGroupIdLst": [
+      27300414
+    ]
+  },
+  {
+    "ID": 27300415,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      434
+    ],
+    "SceneActionGroupIdLst": [
+      27300415
+    ]
+  },
+  {
+    "ID": 27300416,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      435
+    ],
+    "SceneActionGroupIdLst": [
+      27300416
+    ]
+  },
+  {
+    "ID": 27300503,
+    "TriggerType": "BattleEventTriggerType_TeamDie",
+    "Param1": [
+      40
+    ],
+    "SceneActionGroupIdLst": [
+      27300503
+    ]
+  },
+  {
+    "ID": 27300504,
+    "TriggerType": "BattleEventTriggerType_ActorNeighbor",
+    "Param1": [
+      111
+    ],
+    "Param2": [
+      221
+    ],
+    "SceneActionGroupIdLst": [
+      27300504
+    ]
+  },
+  {
+    "ID": 27300603,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27300603
+    ]
+  },
+  {
+    "ID": 27300604,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27300604
+    ]
+  },
+  {
+    "ID": 27300605,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27300605
+    ]
+  },
+  {
+    "ID": 27300606,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      402
+    ],
+    "SceneActionGroupIdLst": [
+      27300606
+    ]
+  },
+  {
+    "ID": 27300607,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      211
+    ],
+    "Param3": [
+      {
+        "X": 9
+      },
+      {
+        "X": 10
+      },
+      {
+        "X": 11
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27300607
+    ]
+  },
+  {
+    "ID": 27300703,
+    "TriggerType": "BattleEventTriggerType_DialogChooseConfirm",
+    "Param1": [
+      27300701
+    ],
+    "SceneActionGroupIdLst": [
+      27300703
+    ]
+  },
+  {
+    "ID": 27300704,
+    "TriggerType": "BattleEventTriggerType_DialogChooseConfirm",
+    "Param1": [
+      27300702
+    ],
+    "SceneActionGroupIdLst": [
+      27300704
+    ]
+  },
+  {
+    "ID": 27300705,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      27300705
+    ]
+  },
+  {
+    "ID": 27300706,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      412
+    ],
+    "SceneActionGroupIdLst": [
+      27300706
+    ]
+  },
+  {
+    "ID": 27300707,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      412
+    ],
+    "SceneActionGroupIdLst": [
+      27300707
+    ]
+  },
+  {
+    "ID": 27300708,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      27300708
+    ]
+  },
+  {
+    "ID": 27300803,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27300803
+    ]
+  },
+  {
+    "ID": 27300903,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      111
+    ],
+    "Param2": [
+      5000
+    ],
+    "SceneActionGroupIdLst": [
+      27300903
+    ]
+  },
+  {
+    "ID": 27300904,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27300904
+    ]
+  },
+  {
+    "ID": 27301003,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27301003
+    ]
+  },
+  {
+    "ID": 27301103,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      763207524
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27301103
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27301104,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      763207526
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27301104
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27301105,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      763207527
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27301105
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27301106,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      763207525
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27301106
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27301107,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301107
+    ]
+  },
+  {
+    "ID": 27301108,
+    "TriggerType": "BattleEventTriggerType_TurnCount",
+    "Param1": [
+      0
+    ],
+    "Param2": [
+      4
+    ],
+    "SceneActionGroupIdLst": [
+      27301108
+    ]
+  },
+  {
+    "ID": 27301109,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      499
+    ],
+    "SceneActionGroupIdLst": [
+      27301109
+    ]
+  },
+  {
+    "ID": 27301110,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      911
+    ],
+    "Param2": [
+      181906
+    ],
+    "SceneActionGroupIdLst": [
+      27301110
+    ]
+  },
+  {
+    "ID": 27301111,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      912
+    ],
+    "Param2": [
+      181906
+    ],
+    "SceneActionGroupIdLst": [
+      27301111
+    ]
+  },
+  {
+    "ID": 27301112,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      913
+    ],
+    "Param2": [
+      181906
+    ],
+    "SceneActionGroupIdLst": [
+      27301112
+    ]
+  },
+  {
+    "ID": 27301113,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      914
+    ],
+    "Param2": [
+      181906
+    ],
+    "SceneActionGroupIdLst": [
+      27301113
+    ]
+  },
+  {
+    "ID": 27301114,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      915
+    ],
+    "Param2": [
+      181906
+    ],
+    "SceneActionGroupIdLst": [
+      27301114
+    ]
+  },
+  {
+    "ID": 27301115,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      911
+    ],
+    "Param2": [
+      -1
+    ],
+    "SceneActionGroupIdLst": [
+      27301115
+    ]
+  },
+  {
+    "ID": 27301116,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      912
+    ],
+    "Param2": [
+      -1
+    ],
+    "SceneActionGroupIdLst": [
+      27301116
+    ]
+  },
+  {
+    "ID": 27301117,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      913
+    ],
+    "Param2": [
+      -1
+    ],
+    "SceneActionGroupIdLst": [
+      27301117
+    ]
+  },
+  {
+    "ID": 27301118,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      914
+    ],
+    "Param2": [
+      -1
+    ],
+    "SceneActionGroupIdLst": [
+      27301118
+    ]
+  },
+  {
+    "ID": 27301119,
+    "TriggerType": "BattleEventTriggerType_FacilitieTrigger",
+    "Param1": [
+      915
+    ],
+    "Param2": [
+      -1
+    ],
+    "SceneActionGroupIdLst": [
+      27301119
+    ]
+  },
+  {
+    "ID": 27301120,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      754087507
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27301120
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27301121,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301121
+    ]
+  },
+  {
+    "ID": 27301122,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301122
+    ]
+  },
+  {
+    "ID": 27301123,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301123
+    ]
+  },
+  {
+    "ID": 27301124,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301124
+    ]
+  },
+  {
+    "ID": 27301125,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301125
+    ]
+  },
+  {
+    "ID": 27301126,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301126
+    ]
+  },
+  {
+    "ID": 27301127,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301127
+    ]
+  },
+  {
+    "ID": 27301128,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301128
+    ]
+  },
+  {
+    "ID": 27301129,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301129
+    ]
+  },
+  {
+    "ID": 27301130,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      99
+    ],
+    "SceneActionGroupIdLst": [
+      27301130
+    ]
+  },
+  {
+    "ID": 27301131,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      80
+    ],
+    "SceneActionGroupIdLst": [
+      27301131
+    ]
+  },
+  {
+    "ID": 27301132,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      60
+    ],
+    "SceneActionGroupIdLst": [
+      27301132
+    ]
+  },
+  {
+    "ID": 27301133,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      40
+    ],
+    "SceneActionGroupIdLst": [
+      27301133
+    ]
+  },
+  {
+    "ID": 27301134,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      20
+    ],
+    "SceneActionGroupIdLst": [
+      27301134
+    ]
+  },
+  {
+    "ID": 27301135,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      4
+    ],
+    "Param2": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27301135
+    ]
+  },
+  {
+    "ID": 27301136,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      499
+    ],
+    "SceneActionGroupIdLst": [
+      27301136
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27301137,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301137
+    ]
+  },
+  {
+    "ID": 27301138,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301138
+    ]
+  },
+  {
+    "ID": 27301139,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301139
+    ]
+  },
+  {
+    "ID": 27301140,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301140
+    ]
+  },
+  {
+    "ID": 27301141,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301141
+    ]
+  },
+  {
+    "ID": 27301142,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301142
+    ]
+  },
+  {
+    "ID": 27301143,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301143
+    ]
+  },
+  {
+    "ID": 27301144,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301144
+    ]
+  },
+  {
+    "ID": 27301145,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301145
+    ]
+  },
+  {
+    "ID": 27301146,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301146
+    ]
+  },
+  {
+    "ID": 27301147,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301147
+    ]
+  },
+  {
+    "ID": 27301148,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301148
+    ]
+  },
+  {
+    "ID": 27301149,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301149
+    ]
+  },
+  {
+    "ID": 27301150,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      27301150
+    ]
+  },
+  {
+    "ID": 27301151,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301151
+    ]
+  },
+  {
+    "ID": 27301152,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      200
+    ],
+    "SceneActionGroupIdLst": [
+      27301152
+    ]
+  },
+  {
+    "ID": 27301153,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      200
+    ],
+    "SceneActionGroupIdLst": [
+      27301153
+    ]
+  },
+  {
+    "ID": 27301154,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      200
+    ],
+    "SceneActionGroupIdLst": [
+      27301154
+    ]
+  },
+  {
+    "ID": 27301155,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      200
+    ],
+    "SceneActionGroupIdLst": [
+      27301155
+    ]
+  },
+  {
+    "ID": 27301156,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301156
+    ]
+  },
+  {
+    "ID": 27301157,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301157
+    ]
+  },
+  {
+    "ID": 27301158,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301158
+    ]
+  },
+  {
+    "ID": 27301159,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301159
+    ]
+  },
+  {
+    "ID": 27301160,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301160
+    ]
+  },
+  {
+    "ID": 27301161,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301161
+    ]
+  },
+  {
+    "ID": 27301162,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301162
+    ]
+  },
+  {
+    "ID": 27301163,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301163
+    ]
+  },
+  {
+    "ID": 27301164,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301164
+    ]
+  },
+  {
+    "ID": 27301165,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301165
+    ]
+  },
+  {
+    "ID": 27301166,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301166
+    ]
+  },
+  {
+    "ID": 27301167,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301167
+    ]
+  },
+  {
+    "ID": 27301168,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301168
+    ]
+  },
+  {
+    "ID": 27301169,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301169
+    ]
+  },
+  {
+    "ID": 27301170,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301170
+    ]
+  },
+  {
+    "ID": 27301171,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301171
+    ]
+  },
+  {
+    "ID": 27301172,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301172
+    ]
+  },
+  {
+    "ID": 27301173,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301173
+    ]
+  },
+  {
+    "ID": 27301174,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301174
+    ]
+  },
+  {
+    "ID": 27301175,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301175
+    ]
+  },
+  {
+    "ID": 27301176,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301176
+    ]
+  },
+  {
+    "ID": 27301177,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301177
+    ]
+  },
+  {
+    "ID": 27301178,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301178
+    ]
+  },
+  {
+    "ID": 27301179,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301179
+    ]
+  },
+  {
+    "ID": 27301180,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301180
+    ]
+  },
+  {
+    "ID": 27301181,
+    "TriggerType": "BattleEventTriggerType_BattleCtxTempParamCompare",
+    "Param1": [
+      7
+    ],
+    "Param2": [
+      2
+    ],
+    "Param4": [
+      5
+    ],
+    "SceneActionGroupIdLst": [
+      27301181
+    ]
+  },
+  {
+    "ID": 27301182,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      763207533
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27301182
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27301183,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27301183
+    ]
+  },
+  {
+    "ID": 27302703,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302703
+    ]
+  },
+  {
+    "ID": 27302803,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302803
+    ]
+  },
+  {
+    "ID": 27302804,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      202
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302804
+    ]
+  },
+  {
+    "ID": 27302805,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      203
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302805
+    ]
+  },
+  {
+    "ID": 27302903,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302903
+    ]
+  },
+  {
+    "ID": 27302904,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      202
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302904
+    ]
+  },
+  {
+    "ID": 27302905,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      203
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302905
+    ]
+  },
+  {
+    "ID": 27302906,
+    "TriggerType": "BattleEventTriggerType_ActorHpPercentGreaterThan",
+    "Param1": [
+      204
+    ],
+    "Param2": [
+      10000
+    ],
+    "SceneActionGroupIdLst": [
+      27302906
+    ]
+  },
+  {
+    "ID": 27302907,
+    "TriggerType": "BattleEventTriggerType_ActorKillActor",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      430
+    ],
+    "SceneActionGroupIdLst": [
+      27302907
+    ]
+  },
+  {
+    "ID": 27302908,
+    "TriggerType": "BattleEventTriggerType_ActorKillActor",
+    "Param1": [
+      202
+    ],
+    "Param2": [
+      430
+    ],
+    "SceneActionGroupIdLst": [
+      27302908
+    ]
+  },
+  {
+    "ID": 27302909,
+    "TriggerType": "BattleEventTriggerType_ActorKillActor",
+    "Param1": [
+      203
+    ],
+    "Param2": [
+      430
+    ],
+    "SceneActionGroupIdLst": [
+      27302909
+    ]
+  },
+  {
+    "ID": 27302910,
+    "TriggerType": "BattleEventTriggerType_ActorKillActor",
+    "Param1": [
+      204
+    ],
+    "Param2": [
+      430
+    ],
+    "SceneActionGroupIdLst": [
+      27302910
+    ]
+  },
+  {
+    "ID": 27303303,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303303
+    ]
+  },
+  {
+    "ID": 27303304,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303304
+    ]
+  },
+  {
+    "ID": 27303305,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      2
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303305
+    ]
+  },
+  {
+    "ID": 27303306,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      201
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303306
+    ]
+  },
+  {
+    "ID": 27303307,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param2": [
+      201
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303307
+    ]
+  },
+  {
+    "ID": 27303403,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      401
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303403
+    ]
+  },
+  {
+    "ID": 27303404,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      411
+    ],
+    "Param3": [
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 15,
+        "Y": 14
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303404
+    ]
+  },
+  {
+    "ID": 27303405,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      421
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303405
+    ]
+  },
+  {
+    "ID": 27303406,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303406
+    ]
+  },
+  {
+    "ID": 27303407,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303407
+    ]
+  },
+  {
+    "ID": 27303408,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 15,
+        "Y": 14
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303408
+    ]
+  },
+  {
+    "ID": 27303409,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 15,
+        "Y": 14
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303409
+    ]
+  },
+  {
+    "ID": 27303410,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303410
+    ]
+  },
+  {
+    "ID": 27303411,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 8
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303411
+    ]
+  },
+  {
+    "ID": 27303503,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      406
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303503
+    ]
+  },
+  {
+    "ID": 27303504,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      407
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303504
+    ]
+  },
+  {
+    "ID": 27303505,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      408
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303505
+    ]
+  },
+  {
+    "ID": 27303506,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303506
+    ]
+  },
+  {
+    "ID": 27303507,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303507
+    ]
+  },
+  {
+    "ID": 27303508,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303508
+    ]
+  },
+  {
+    "ID": 27303509,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 8
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303509
+    ]
+  },
+  {
+    "ID": 27303510,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27303510
+    ]
+  },
+  {
+    "ID": 27303511,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 8
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27303511
+    ]
+  },
+  {
+    "ID": 27303603,
+    "TriggerType": "BattleEventTriggerType_CharacterGetAttack",
+    "Param1": [
+      152132803
+    ],
+    "Param2": [
+      152132780,
+      152132781
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27303603
+    ]
+  },
+  {
+    "ID": 27303604,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      8000
+    ],
+    "SceneActionGroupIdLst": [
+      27303604
+    ]
+  },
+  {
+    "ID": 27303605,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      6000
+    ],
+    "SceneActionGroupIdLst": [
+      27303605
+    ]
+  },
+  {
+    "ID": 27303606,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303606
+    ]
+  },
+  {
+    "ID": 27303607,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      2000
+    ],
+    "SceneActionGroupIdLst": [
+      27303607
+    ]
+  },
+  {
+    "ID": 27303608,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      406
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303608
+    ]
+  },
+  {
+    "ID": 27303609,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      407
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303609
+    ]
+  },
+  {
+    "ID": 27303610,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      408
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303610
+    ]
+  },
+  {
+    "ID": 27303611,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      409
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303611
+    ]
+  },
+  {
+    "ID": 27303612,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303612
+    ]
+  },
+  {
+    "ID": 27303613,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      421
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303613
+    ]
+  },
+  {
+    "ID": 27303614,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      4
+    ],
+    "Param3": [
+      {
+        "X": 4,
+        "Y": 17
+      },
+      {
+        "X": 5,
+        "Y": 17
+      },
+      {
+        "X": 6,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      763207343
+    ],
+    "SceneActionGroupIdLst": [
+      27303614
+    ]
+  },
+  {
+    "ID": 27303703,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303703
+    ]
+  },
+  {
+    "ID": 27303704,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      8000
+    ],
+    "SceneActionGroupIdLst": [
+      27303704
+    ]
+  },
+  {
+    "ID": 27303705,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      6000
+    ],
+    "SceneActionGroupIdLst": [
+      27303705
+    ]
+  },
+  {
+    "ID": 27303706,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303706
+    ]
+  },
+  {
+    "ID": 27303707,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      2000
+    ],
+    "SceneActionGroupIdLst": [
+      27303707
+    ]
+  },
+  {
+    "ID": 27303708,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303708
+    ]
+  },
+  {
+    "ID": 27303709,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      407
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303709
+    ]
+  },
+  {
+    "ID": 27303710,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      408
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303710
+    ]
+  },
+  {
+    "ID": 27303711,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      409
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303711
+    ]
+  },
+  {
+    "ID": 27303712,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      410
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303712
+    ]
+  },
+  {
+    "ID": 27303713,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303713
+    ]
+  },
+  {
+    "ID": 27303714,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      401,
+      407,
+      408,
+      409,
+      410,
+      411
+    ],
+    "Param3": [
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      }
+    ],
+    "Param4": [
+      763207343
+    ],
+    "SceneActionGroupIdLst": [
+      27303714
+    ]
+  },
+  {
+    "ID": 27303715,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27303715
+    ]
+  },
+  {
+    "ID": 27303803,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      8000
+    ],
+    "SceneActionGroupIdLst": [
+      27303803
+    ]
+  },
+  {
+    "ID": 27303804,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      6000
+    ],
+    "SceneActionGroupIdLst": [
+      27303804
+    ]
+  },
+  {
+    "ID": 27303805,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303805
+    ]
+  },
+  {
+    "ID": 27303806,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      201
+    ],
+    "Param2": [
+      2000
+    ],
+    "SceneActionGroupIdLst": [
+      27303806
+    ]
+  },
+  {
+    "ID": 27303807,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303807
+    ]
+  },
+  {
+    "ID": 27303808,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      407
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303808
+    ]
+  },
+  {
+    "ID": 27303809,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      408
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303809
+    ]
+  },
+  {
+    "ID": 27303810,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      409
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303810
+    ]
+  },
+  {
+    "ID": 27303811,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      410
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303811
+    ]
+  },
+  {
+    "ID": 27303812,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303812
+    ]
+  },
+  {
+    "ID": 27303813,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      412
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303813
+    ]
+  },
+  {
+    "ID": 27303814,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      413
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27303814
+    ]
+  },
+  {
+    "ID": 27303815,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27303815
+    ]
+  },
+  {
+    "ID": 27303816,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      4
+    ],
+    "Param3": [
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 1
+      }
+    ],
+    "Param4": [
+      763250270
+    ],
+    "SceneActionGroupIdLst": [
+      27303816
+    ]
+  },
+  {
+    "ID": 27303817,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      4
+    ],
+    "Param3": [
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 1
+      }
+    ],
+    "Param4": [
+      763250270
+    ],
+    "SceneActionGroupIdLst": [
+      27303817
+    ]
+  },
+  {
+    "ID": 27304103,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      27304103
+    ]
+  },
+  {
+    "ID": 27304104,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      421
+    ],
+    "SceneActionGroupIdLst": [
+      27304104
+    ]
+  },
+  {
+    "ID": 27304105,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      431
+    ],
+    "SceneActionGroupIdLst": [
+      27304105
+    ]
+  },
+  {
+    "ID": 27304106,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      441
+    ],
+    "SceneActionGroupIdLst": [
+      27304106
+    ]
+  },
+  {
+    "ID": 27304107,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27304107
+    ]
+  },
+  {
+    "ID": 27304108,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27304108
+    ]
+  },
+  {
+    "ID": 27304203,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27304203
+    ]
+  },
+  {
+    "ID": 27304204,
+    "TriggerType": "BattleEventTriggerType_ActorCountLess",
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27304204
+    ]
+  },
+  {
+    "ID": 27304205,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      111
+    ],
+    "Param3": [
+      {
+        "X": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27304205
+    ]
+  },
+  {
+    "ID": 27400103,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      6000
+    ],
+    "SceneActionGroupIdLst": [
+      27400103
+    ]
+  },
+  {
+    "ID": 27400104,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      2000
+    ],
+    "SceneActionGroupIdLst": [
+      27400104
+    ]
+  },
+  {
+    "ID": 27400203,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      763250307
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27400203
+    ]
+  },
+  {
+    "ID": 27400303,
+    "TriggerType": "BattleEventTriggerType_BattleCampStart",
+    "Param1": [
+      0
+    ],
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27400303
+    ]
+  },
+  {
+    "ID": 27400304,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      5000
+    ],
+    "SceneActionGroupIdLst": [
+      27400304
+    ]
+  },
+  {
+    "ID": 27400305,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400305
+    ]
+  },
+  {
+    "ID": 27400306,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 14,
+        "Y": 2
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400306
+    ]
+  },
+  {
+    "ID": 27400307,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27400307
+    ]
+  },
+  {
+    "ID": 27400308,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400308
+    ]
+  },
+  {
+    "ID": 27400309,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 14,
+        "Y": 2
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400309
+    ]
+  },
+  {
+    "ID": 27400310,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1,
+      2,
+      4
+    ],
+    "Param3": [
+      {
+        "X": 15,
+        "Y": 4
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400310
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27400311,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1,
+      2,
+      4
+    ],
+    "Param3": [
+      {
+        "X": 15,
+        "Y": 5
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400311
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27400312,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1,
+      2,
+      4
+    ],
+    "Param3": [
+      {
+        "X": 15,
+        "Y": 6
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400312
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27400403,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400403
+    ]
+  },
+  {
+    "ID": 27400404,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 13
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400404
+    ]
+  },
+  {
+    "ID": 27400405,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 9,
+        "Y": 4
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400405
+    ]
+  },
+  {
+    "ID": 27400406,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 4,
+        "Y": 12
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400406
+    ]
+  },
+  {
+    "ID": 27400503,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      101
+    ],
+    "Param3": [
+      {
+        "X": 2,
+        "Y": 8
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400503
+    ]
+  },
+  {
+    "ID": 27400504,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      101
+    ],
+    "Param3": [
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400504
+    ]
+  },
+  {
+    "ID": 27400505,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      101
+    ],
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 10
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      27400505
+    ]
+  },
+  {
+    "ID": 27400506,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      27400503,
+      27400504,
+      27400505
+    ],
+    "SceneActionGroupIdLst": [
+      27400506
+    ]
+  },
+  {
+    "ID": 27400507,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      421,
+      422,
+      423,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436
+    ],
+    "Param2": [
+      3
+    ],
+    "SceneActionGroupIdLst": [
+      27400507
+    ]
+  },
+  {
+    "ID": 27400508,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      421,
+      422,
+      423,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436
+    ],
+    "Param2": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27400508
+    ]
+  },
+  {
+    "ID": 27400509,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      421,
+      422,
+      423,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436
+    ],
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27400509
+    ]
+  },
+  {
+    "ID": 27400510,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27400510
+    ]
+  },
+  {
+    "ID": 27400511,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27400511
+    ]
+  },
+  {
+    "ID": 27400803,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27400803
+    ]
+  },
+  {
+    "ID": 27401203,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27401203
+    ]
+  },
+  {
+    "ID": 27401303,
+    "TriggerType": "BattleEventTriggerType_ActorGetAttack",
+    "Param1": [
+      412
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401303
+    ]
+  },
+  {
+    "ID": 27401403,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27401403
+    ]
+  },
+  {
+    "ID": 27401503,
+    "SceneActionGroupIdLst": [
+      27401503
+    ]
+  },
+  {
+    "ID": 27401504,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27401504
+    ]
+  },
+  {
+    "ID": 27401505,
+    "TriggerType": "BattleEventTriggerType_BattleCtxTempParamCompare",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      0
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401505
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27401506,
+    "TriggerType": "BattleEventTriggerType_BattleCtxTempParamCompare",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      0
+    ],
+    "Param4": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27401506
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27401507,
+    "TriggerType": "BattleEventTriggerType_BattleCtxTempParamCompare",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      0
+    ],
+    "Param4": [
+      3
+    ],
+    "SceneActionGroupIdLst": [
+      27401507
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27401508,
+    "TriggerType": "BattleEventTriggerType_BattleCtxTempParamCompare",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      0
+    ],
+    "Param4": [
+      4
+    ],
+    "SceneActionGroupIdLst": [
+      27401508
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27401509,
+    "TriggerType": "BattleEventTriggerType_BossLoseHpPoint",
+    "SceneActionGroupIdLst": [
+      27401509
+    ]
+  },
+  {
+    "ID": 27401510,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27401510
+    ]
+  },
+  {
+    "ID": 27401511,
+    "TriggerType": "BattleEventTriggerType_TeamTypeGetBuffAccumu",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      763208092
+    ],
+    "Param3": [
+      {
+        "X": 1
+      }
+    ],
+    "Param4": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27401511
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27401512,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      763208060
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401512
+    ],
+    "Param5": [
+      0
+    ]
+  },
+  {
+    "ID": 27401513,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27401513
+    ]
+  },
+  {
+    "ID": 27401514,
+    "TriggerType": "BattleEventTriggerType_BossLoseHpPoint",
+    "SceneActionGroupIdLst": [
+      27401514
+    ]
+  },
+  {
+    "ID": 27401515,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27401515
+    ]
+  },
+  {
+    "ID": 27401516,
+    "TriggerType": "BattleEventTriggerType_TeamTypeGetBuffAccumu",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      763208093
+    ],
+    "Param3": [
+      {
+        "X": 1
+      }
+    ],
+    "Param4": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27401516
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27401517,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      763208060
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401517
+    ],
+    "Param5": [
+      0
+    ]
+  },
+  {
+    "ID": 27401518,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27401518
+    ]
+  },
+  {
+    "ID": 27401519,
+    "TriggerType": "BattleEventTriggerType_BossLoseHpPoint",
+    "SceneActionGroupIdLst": [
+      27401519
+    ]
+  },
+  {
+    "ID": 27401520,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27401520
+    ]
+  },
+  {
+    "ID": 27401521,
+    "TriggerType": "BattleEventTriggerType_TeamTypeGetBuffAccumu",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      763208090
+    ],
+    "Param3": [
+      {
+        "X": 1
+      }
+    ],
+    "Param4": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27401521
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27401522,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      763208060
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401522
+    ],
+    "Param5": [
+      0
+    ]
+  },
+  {
+    "ID": 27401523,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27401523
+    ]
+  },
+  {
+    "ID": 27401524,
+    "TriggerType": "BattleEventTriggerType_BossLoseHpPoint",
+    "SceneActionGroupIdLst": [
+      27401524
+    ]
+  },
+  {
+    "ID": 27401525,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      27401525
+    ]
+  },
+  {
+    "ID": 27401526,
+    "TriggerType": "BattleEventTriggerType_TeamTypeGetBuffAccumu",
+    "Param1": [
+      1
+    ],
+    "Param2": [
+      763208091
+    ],
+    "Param3": [
+      {
+        "X": 1
+      }
+    ],
+    "Param4": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      27401526
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 27401527,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      763208060
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401527
+    ],
+    "Param5": [
+      0
+    ]
+  },
+  {
+    "ID": 27401528,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27401528
+    ]
+  },
+  {
+    "ID": 27401529,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      401
+    ],
+    "SceneActionGroupIdLst": [
+      27401529
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27401803,
+    "TriggerType": "BattleEventTriggerType_ActorCountLess",
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401803
+    ]
+  },
+  {
+    "ID": 27401804,
+    "TriggerType": "BattleEventTriggerType_ActorCountLess",
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401804
+    ]
+  },
+  {
+    "ID": 27401805,
+    "TriggerType": "BattleEventTriggerType_ActorCountLess",
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401805
+    ]
+  },
+  {
+    "ID": 27401806,
+    "TriggerType": "BattleEventTriggerType_ActorCountLess",
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401806
+    ]
+  },
+  {
+    "ID": 27401807,
+    "TriggerType": "BattleEventTriggerType_ActorCountLess",
+    "Param2": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27401807
+    ]
+  },
+  {
+    "ID": 27401808,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      441
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401808
+    ]
+  },
+  {
+    "ID": 27401809,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      442
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401809
+    ]
+  },
+  {
+    "ID": 27401810,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      443
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401810
+    ]
+  },
+  {
+    "ID": 27401811,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      444
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401811
+    ]
+  },
+  {
+    "ID": 27401812,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      445
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401812
+    ]
+  },
+  {
+    "ID": 27401813,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      446
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401813
+    ]
+  },
+  {
+    "ID": 27401814,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      447
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401814
+    ]
+  },
+  {
+    "ID": 27401815,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      448
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401815
+    ]
+  },
+  {
+    "ID": 27401816,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      449
+    ],
+    "Param2": [
+      4000
+    ],
+    "SceneActionGroupIdLst": [
+      27401816
+    ]
+  },
+  {
+    "ID": 27401903,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      491
+    ],
+    "SceneActionGroupIdLst": [
+      27401903
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 27402003,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27402003
+    ]
+  },
+  {
+    "ID": 27402303,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27402303
+    ]
+  },
+  {
+    "ID": 27402603,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27402603
+    ]
+  },
+  {
+    "ID": 27402903,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27402903
+    ]
+  },
+  {
+    "ID": 27403203,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403203
+    ]
+  },
+  {
+    "ID": 27403503,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403503
+    ]
+  },
+  {
+    "ID": 27403504,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {},
+      {
+        "X": 1
+      },
+      {
+        "X": 2
+      },
+      {
+        "X": 3
+      },
+      {
+        "X": 4
+      },
+      {
+        "X": 5
+      },
+      {
+        "Y": 1
+      },
+      {
+        "X": 1,
+        "Y": 1
+      },
+      {
+        "X": 2,
+        "Y": 1
+      },
+      {
+        "X": 3,
+        "Y": 1
+      },
+      {
+        "X": 4,
+        "Y": 1
+      },
+      {
+        "X": 5,
+        "Y": 1
+      },
+      {
+        "Y": 2
+      },
+      {
+        "X": 1,
+        "Y": 2
+      },
+      {
+        "X": 2,
+        "Y": 2
+      },
+      {
+        "X": 3,
+        "Y": 2
+      },
+      {
+        "X": 4,
+        "Y": 2
+      },
+      {
+        "X": 5,
+        "Y": 2
+      },
+      {
+        "Y": 3
+      },
+      {
+        "X": 1,
+        "Y": 3
+      },
+      {
+        "X": 2,
+        "Y": 3
+      },
+      {
+        "X": 3,
+        "Y": 3
+      },
+      {
+        "X": 4,
+        "Y": 3
+      },
+      {
+        "X": 5,
+        "Y": 3
+      },
+      {
+        "Y": 4
+      },
+      {
+        "X": 1,
+        "Y": 4
+      },
+      {
+        "X": 2,
+        "Y": 4
+      },
+      {
+        "X": 3,
+        "Y": 4
+      },
+      {
+        "X": 4,
+        "Y": 4
+      },
+      {
+        "X": 5,
+        "Y": 4
+      },
+      {
+        "Y": 5
+      },
+      {
+        "X": 1,
+        "Y": 5
+      },
+      {
+        "X": 2,
+        "Y": 5
+      },
+      {
+        "X": 3,
+        "Y": 5
+      },
+      {
+        "X": 4,
+        "Y": 5
+      },
+      {
+        "X": 5,
+        "Y": 5
+      },
+      {
+        "Y": 6
+      },
+      {
+        "X": 1,
+        "Y": 6
+      },
+      {
+        "X": 2,
+        "Y": 6
+      },
+      {
+        "X": 3,
+        "Y": 6
+      },
+      {
+        "X": 4,
+        "Y": 6
+      },
+      {
+        "X": 5,
+        "Y": 6
+      },
+      {
+        "Y": 7
+      },
+      {
+        "X": 1,
+        "Y": 7
+      },
+      {
+        "X": 2,
+        "Y": 7
+      },
+      {
+        "X": 3,
+        "Y": 7
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "Y": 8
+      },
+      {
+        "X": 1,
+        "Y": 8
+      },
+      {
+        "X": 2,
+        "Y": 8
+      },
+      {
+        "X": 3,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "Y": 9
+      },
+      {
+        "X": 1,
+        "Y": 9
+      },
+      {
+        "X": 2,
+        "Y": 9
+      },
+      {
+        "X": 3,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "Y": 10
+      },
+      {
+        "X": 1,
+        "Y": 10
+      },
+      {
+        "X": 2,
+        "Y": 10
+      },
+      {
+        "X": 3,
+        "Y": 10
+      },
+      {
+        "X": 4,
+        "Y": 10
+      },
+      {
+        "X": 5,
+        "Y": 10
+      },
+      {
+        "Y": 11
+      },
+      {
+        "X": 1,
+        "Y": 11
+      },
+      {
+        "X": 2,
+        "Y": 11
+      },
+      {
+        "X": 3,
+        "Y": 11
+      },
+      {
+        "X": 4,
+        "Y": 11
+      },
+      {
+        "X": 5,
+        "Y": 11
+      },
+      {
+        "Y": 12
+      },
+      {
+        "X": 1,
+        "Y": 12
+      },
+      {
+        "X": 2,
+        "Y": 12
+      },
+      {
+        "X": 3,
+        "Y": 12
+      },
+      {
+        "X": 4,
+        "Y": 12
+      },
+      {
+        "X": 5,
+        "Y": 12
+      },
+      {
+        "Y": 13
+      },
+      {
+        "X": 1,
+        "Y": 13
+      },
+      {
+        "X": 2,
+        "Y": 13
+      },
+      {
+        "X": 3,
+        "Y": 13
+      },
+      {
+        "X": 4,
+        "Y": 13
+      },
+      {
+        "X": 5,
+        "Y": 13
+      },
+      {
+        "Y": 14
+      },
+      {
+        "X": 1,
+        "Y": 14
+      },
+      {
+        "X": 2,
+        "Y": 14
+      },
+      {
+        "X": 3,
+        "Y": 14
+      },
+      {
+        "X": 4,
+        "Y": 14
+      },
+      {
+        "X": 5,
+        "Y": 14
+      },
+      {
+        "Y": 15
+      },
+      {
+        "X": 1,
+        "Y": 15
+      },
+      {
+        "X": 2,
+        "Y": 15
+      },
+      {
+        "X": 3,
+        "Y": 15
+      },
+      {
+        "X": 4,
+        "Y": 15
+      },
+      {
+        "X": 5,
+        "Y": 15
+      },
+      {
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "Y": 17
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      },
+      {
+        "X": 5,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403504
+    ]
+  },
+  {
+    "ID": 27403505,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 5
+      },
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      },
+      {
+        "X": 10
+      },
+      {
+        "X": 5,
+        "Y": 1
+      },
+      {
+        "X": 6,
+        "Y": 1
+      },
+      {
+        "X": 7,
+        "Y": 1
+      },
+      {
+        "X": 8,
+        "Y": 1
+      },
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 5,
+        "Y": 2
+      },
+      {
+        "X": 6,
+        "Y": 2
+      },
+      {
+        "X": 7,
+        "Y": 2
+      },
+      {
+        "X": 8,
+        "Y": 2
+      },
+      {
+        "X": 9,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 5,
+        "Y": 3
+      },
+      {
+        "X": 6,
+        "Y": 3
+      },
+      {
+        "X": 7,
+        "Y": 3
+      },
+      {
+        "X": 8,
+        "Y": 3
+      },
+      {
+        "X": 9,
+        "Y": 3
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 5,
+        "Y": 4
+      },
+      {
+        "X": 6,
+        "Y": 4
+      },
+      {
+        "X": 7,
+        "Y": 4
+      },
+      {
+        "X": 8,
+        "Y": 4
+      },
+      {
+        "X": 9,
+        "Y": 4
+      },
+      {
+        "X": 10,
+        "Y": 4
+      },
+      {
+        "X": 5,
+        "Y": 5
+      },
+      {
+        "X": 6,
+        "Y": 5
+      },
+      {
+        "X": 7,
+        "Y": 5
+      },
+      {
+        "X": 8,
+        "Y": 5
+      },
+      {
+        "X": 9,
+        "Y": 5
+      },
+      {
+        "X": 10,
+        "Y": 5
+      },
+      {
+        "X": 5,
+        "Y": 6
+      },
+      {
+        "X": 6,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 9,
+        "Y": 6
+      },
+      {
+        "X": 10,
+        "Y": 6
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 10,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 7,
+        "Y": 9
+      },
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 10
+      },
+      {
+        "X": 6,
+        "Y": 10
+      },
+      {
+        "X": 7,
+        "Y": 10
+      },
+      {
+        "X": 8,
+        "Y": 10
+      },
+      {
+        "X": 9,
+        "Y": 10
+      },
+      {
+        "X": 10,
+        "Y": 10
+      },
+      {
+        "X": 5,
+        "Y": 11
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      },
+      {
+        "X": 9,
+        "Y": 11
+      },
+      {
+        "X": 10,
+        "Y": 11
+      },
+      {
+        "X": 5,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 10,
+        "Y": 12
+      },
+      {
+        "X": 5,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 5,
+        "Y": 14
+      },
+      {
+        "X": 6,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 5,
+        "Y": 15
+      },
+      {
+        "X": 6,
+        "Y": 15
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 8,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "X": 7,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 9,
+        "Y": 16
+      },
+      {
+        "X": 10,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 17
+      },
+      {
+        "X": 6,
+        "Y": 17
+      },
+      {
+        "X": 7,
+        "Y": 17
+      },
+      {
+        "X": 8,
+        "Y": 17
+      },
+      {
+        "X": 9,
+        "Y": 17
+      },
+      {
+        "X": 10,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403505
+    ]
+  },
+  {
+    "ID": 27403506,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 10
+      },
+      {
+        "X": 11
+      },
+      {
+        "X": 12
+      },
+      {
+        "X": 13
+      },
+      {
+        "X": 14
+      },
+      {
+        "X": 15
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 13,
+        "Y": 1
+      },
+      {
+        "X": 14,
+        "Y": 1
+      },
+      {
+        "X": 15,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 13,
+        "Y": 2
+      },
+      {
+        "X": 14,
+        "Y": 2
+      },
+      {
+        "X": 15,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      },
+      {
+        "X": 13,
+        "Y": 3
+      },
+      {
+        "X": 14,
+        "Y": 3
+      },
+      {
+        "X": 15,
+        "Y": 3
+      },
+      {
+        "X": 10,
+        "Y": 4
+      },
+      {
+        "X": 11,
+        "Y": 4
+      },
+      {
+        "X": 12,
+        "Y": 4
+      },
+      {
+        "X": 13,
+        "Y": 4
+      },
+      {
+        "X": 14,
+        "Y": 4
+      },
+      {
+        "X": 15,
+        "Y": 4
+      },
+      {
+        "X": 10,
+        "Y": 5
+      },
+      {
+        "X": 11,
+        "Y": 5
+      },
+      {
+        "X": 12,
+        "Y": 5
+      },
+      {
+        "X": 13,
+        "Y": 5
+      },
+      {
+        "X": 14,
+        "Y": 5
+      },
+      {
+        "X": 15,
+        "Y": 5
+      },
+      {
+        "X": 10,
+        "Y": 6
+      },
+      {
+        "X": 11,
+        "Y": 6
+      },
+      {
+        "X": 12,
+        "Y": 6
+      },
+      {
+        "X": 13,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 15,
+        "Y": 6
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 11,
+        "Y": 7
+      },
+      {
+        "X": 12,
+        "Y": 7
+      },
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 7
+      },
+      {
+        "X": 15,
+        "Y": 7
+      },
+      {
+        "X": 10,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 8
+      },
+      {
+        "X": 12,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 14,
+        "Y": 8
+      },
+      {
+        "X": 15,
+        "Y": 8
+      },
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 9
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 15,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 10
+      },
+      {
+        "X": 11,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 10
+      },
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 14,
+        "Y": 10
+      },
+      {
+        "X": 15,
+        "Y": 10
+      },
+      {
+        "X": 10,
+        "Y": 11
+      },
+      {
+        "X": 11,
+        "Y": 11
+      },
+      {
+        "X": 12,
+        "Y": 11
+      },
+      {
+        "X": 13,
+        "Y": 11
+      },
+      {
+        "X": 14,
+        "Y": 11
+      },
+      {
+        "X": 15,
+        "Y": 11
+      },
+      {
+        "X": 10,
+        "Y": 12
+      },
+      {
+        "X": 11,
+        "Y": 12
+      },
+      {
+        "X": 12,
+        "Y": 12
+      },
+      {
+        "X": 13,
+        "Y": 12
+      },
+      {
+        "X": 14,
+        "Y": 12
+      },
+      {
+        "X": 15,
+        "Y": 12
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 13
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 15,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 14,
+        "Y": 14
+      },
+      {
+        "X": 15,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      },
+      {
+        "X": 13,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 15,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 16
+      },
+      {
+        "X": 11,
+        "Y": 16
+      },
+      {
+        "X": 12,
+        "Y": 16
+      },
+      {
+        "X": 13,
+        "Y": 16
+      },
+      {
+        "X": 14,
+        "Y": 16
+      },
+      {
+        "X": 15,
+        "Y": 16
+      },
+      {
+        "X": 10,
+        "Y": 17
+      },
+      {
+        "X": 11,
+        "Y": 17
+      },
+      {
+        "X": 12,
+        "Y": 17
+      },
+      {
+        "X": 13,
+        "Y": 17
+      },
+      {
+        "X": 14,
+        "Y": 17
+      },
+      {
+        "X": 15,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403506
+    ]
+  },
+  {
+    "ID": 27403507,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 1
+      },
+      {
+        "X": 2
+      },
+      {
+        "X": 3
+      },
+      {
+        "X": 4
+      },
+      {
+        "X": 1,
+        "Y": 1
+      },
+      {
+        "X": 2,
+        "Y": 1
+      },
+      {
+        "X": 3,
+        "Y": 1
+      },
+      {
+        "X": 4,
+        "Y": 1
+      },
+      {
+        "X": 1,
+        "Y": 2
+      },
+      {
+        "X": 2,
+        "Y": 2
+      },
+      {
+        "X": 3,
+        "Y": 2
+      },
+      {
+        "X": 4,
+        "Y": 2
+      },
+      {
+        "X": 1,
+        "Y": 3
+      },
+      {
+        "X": 2,
+        "Y": 3
+      },
+      {
+        "X": 3,
+        "Y": 3
+      },
+      {
+        "X": 4,
+        "Y": 3
+      },
+      {
+        "X": 1,
+        "Y": 4
+      },
+      {
+        "X": 2,
+        "Y": 4
+      },
+      {
+        "X": 3,
+        "Y": 4
+      },
+      {
+        "X": 4,
+        "Y": 4
+      },
+      {
+        "X": 1,
+        "Y": 5
+      },
+      {
+        "X": 2,
+        "Y": 5
+      },
+      {
+        "X": 3,
+        "Y": 5
+      },
+      {
+        "X": 4,
+        "Y": 5
+      },
+      {
+        "X": 1,
+        "Y": 6
+      },
+      {
+        "X": 2,
+        "Y": 6
+      },
+      {
+        "X": 3,
+        "Y": 6
+      },
+      {
+        "X": 4,
+        "Y": 6
+      },
+      {
+        "X": 1,
+        "Y": 7
+      },
+      {
+        "X": 2,
+        "Y": 7
+      },
+      {
+        "X": 3,
+        "Y": 7
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 1,
+        "Y": 8
+      },
+      {
+        "X": 2,
+        "Y": 8
+      },
+      {
+        "X": 3,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 1,
+        "Y": 9
+      },
+      {
+        "X": 2,
+        "Y": 9
+      },
+      {
+        "X": 3,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 1,
+        "Y": 10
+      },
+      {
+        "X": 2,
+        "Y": 10
+      },
+      {
+        "X": 3,
+        "Y": 10
+      },
+      {
+        "X": 4,
+        "Y": 10
+      },
+      {
+        "X": 1,
+        "Y": 11
+      },
+      {
+        "X": 2,
+        "Y": 11
+      },
+      {
+        "X": 3,
+        "Y": 11
+      },
+      {
+        "X": 4,
+        "Y": 11
+      },
+      {
+        "X": 1,
+        "Y": 12
+      },
+      {
+        "X": 2,
+        "Y": 12
+      },
+      {
+        "X": 3,
+        "Y": 12
+      },
+      {
+        "X": 4,
+        "Y": 12
+      },
+      {
+        "X": 1,
+        "Y": 13
+      },
+      {
+        "X": 2,
+        "Y": 13
+      },
+      {
+        "X": 3,
+        "Y": 13
+      },
+      {
+        "X": 4,
+        "Y": 13
+      },
+      {
+        "X": 1,
+        "Y": 14
+      },
+      {
+        "X": 2,
+        "Y": 14
+      },
+      {
+        "X": 3,
+        "Y": 14
+      },
+      {
+        "X": 4,
+        "Y": 14
+      },
+      {
+        "X": 1,
+        "Y": 15
+      },
+      {
+        "X": 2,
+        "Y": 15
+      },
+      {
+        "X": 3,
+        "Y": 15
+      },
+      {
+        "X": 4,
+        "Y": 15
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403507
+    ]
+  },
+  {
+    "ID": 27403508,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      },
+      {
+        "X": 6,
+        "Y": 1
+      },
+      {
+        "X": 7,
+        "Y": 1
+      },
+      {
+        "X": 8,
+        "Y": 1
+      },
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 6,
+        "Y": 2
+      },
+      {
+        "X": 7,
+        "Y": 2
+      },
+      {
+        "X": 8,
+        "Y": 2
+      },
+      {
+        "X": 9,
+        "Y": 2
+      },
+      {
+        "X": 6,
+        "Y": 3
+      },
+      {
+        "X": 7,
+        "Y": 3
+      },
+      {
+        "X": 8,
+        "Y": 3
+      },
+      {
+        "X": 9,
+        "Y": 3
+      },
+      {
+        "X": 6,
+        "Y": 4
+      },
+      {
+        "X": 7,
+        "Y": 4
+      },
+      {
+        "X": 8,
+        "Y": 4
+      },
+      {
+        "X": 9,
+        "Y": 4
+      },
+      {
+        "X": 6,
+        "Y": 5
+      },
+      {
+        "X": 7,
+        "Y": 5
+      },
+      {
+        "X": 8,
+        "Y": 5
+      },
+      {
+        "X": 9,
+        "Y": 5
+      },
+      {
+        "X": 6,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 9,
+        "Y": 6
+      },
+      {
+        "X": 6,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 7,
+        "Y": 9
+      },
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 10
+      },
+      {
+        "X": 7,
+        "Y": 10
+      },
+      {
+        "X": 8,
+        "Y": 10
+      },
+      {
+        "X": 9,
+        "Y": 10
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      },
+      {
+        "X": 9,
+        "Y": 11
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 6,
+        "Y": 15
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 8,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "X": 7,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 9,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 17
+      },
+      {
+        "X": 7,
+        "Y": 17
+      },
+      {
+        "X": 8,
+        "Y": 17
+      },
+      {
+        "X": 9,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403508
+    ]
+  },
+  {
+    "ID": 27403509,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 11
+      },
+      {
+        "X": 12
+      },
+      {
+        "X": 13
+      },
+      {
+        "X": 14
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 13,
+        "Y": 1
+      },
+      {
+        "X": 14,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 13,
+        "Y": 2
+      },
+      {
+        "X": 14,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      },
+      {
+        "X": 13,
+        "Y": 3
+      },
+      {
+        "X": 14,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 4
+      },
+      {
+        "X": 12,
+        "Y": 4
+      },
+      {
+        "X": 13,
+        "Y": 4
+      },
+      {
+        "X": 14,
+        "Y": 4
+      },
+      {
+        "X": 11,
+        "Y": 5
+      },
+      {
+        "X": 12,
+        "Y": 5
+      },
+      {
+        "X": 13,
+        "Y": 5
+      },
+      {
+        "X": 14,
+        "Y": 5
+      },
+      {
+        "X": 11,
+        "Y": 6
+      },
+      {
+        "X": 12,
+        "Y": 6
+      },
+      {
+        "X": 13,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 11,
+        "Y": 7
+      },
+      {
+        "X": 12,
+        "Y": 7
+      },
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 7
+      },
+      {
+        "X": 11,
+        "Y": 8
+      },
+      {
+        "X": 12,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 14,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 9
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 10
+      },
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 14,
+        "Y": 10
+      },
+      {
+        "X": 11,
+        "Y": 11
+      },
+      {
+        "X": 12,
+        "Y": 11
+      },
+      {
+        "X": 13,
+        "Y": 11
+      },
+      {
+        "X": 14,
+        "Y": 11
+      },
+      {
+        "X": 11,
+        "Y": 12
+      },
+      {
+        "X": 12,
+        "Y": 12
+      },
+      {
+        "X": 13,
+        "Y": 12
+      },
+      {
+        "X": 14,
+        "Y": 12
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 13
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 14,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      },
+      {
+        "X": 13,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 16
+      },
+      {
+        "X": 12,
+        "Y": 16
+      },
+      {
+        "X": 13,
+        "Y": 16
+      },
+      {
+        "X": 14,
+        "Y": 16
+      },
+      {
+        "X": 11,
+        "Y": 17
+      },
+      {
+        "X": 12,
+        "Y": 17
+      },
+      {
+        "X": 13,
+        "Y": 17
+      },
+      {
+        "X": 14,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403509
+    ]
+  },
+  {
+    "ID": 27403603,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403603
+    ]
+  },
+  {
+    "ID": 27403604,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {},
+      {
+        "X": 1
+      },
+      {
+        "X": 2
+      },
+      {
+        "X": 3
+      },
+      {
+        "X": 4
+      },
+      {
+        "X": 5
+      },
+      {
+        "Y": 1
+      },
+      {
+        "X": 1,
+        "Y": 1
+      },
+      {
+        "X": 2,
+        "Y": 1
+      },
+      {
+        "X": 3,
+        "Y": 1
+      },
+      {
+        "X": 4,
+        "Y": 1
+      },
+      {
+        "X": 5,
+        "Y": 1
+      },
+      {
+        "Y": 2
+      },
+      {
+        "X": 1,
+        "Y": 2
+      },
+      {
+        "X": 2,
+        "Y": 2
+      },
+      {
+        "X": 3,
+        "Y": 2
+      },
+      {
+        "X": 4,
+        "Y": 2
+      },
+      {
+        "X": 5,
+        "Y": 2
+      },
+      {
+        "Y": 3
+      },
+      {
+        "X": 1,
+        "Y": 3
+      },
+      {
+        "X": 2,
+        "Y": 3
+      },
+      {
+        "X": 3,
+        "Y": 3
+      },
+      {
+        "X": 4,
+        "Y": 3
+      },
+      {
+        "X": 5,
+        "Y": 3
+      },
+      {
+        "Y": 4
+      },
+      {
+        "X": 1,
+        "Y": 4
+      },
+      {
+        "X": 2,
+        "Y": 4
+      },
+      {
+        "X": 3,
+        "Y": 4
+      },
+      {
+        "X": 4,
+        "Y": 4
+      },
+      {
+        "X": 5,
+        "Y": 4
+      },
+      {
+        "Y": 5
+      },
+      {
+        "X": 1,
+        "Y": 5
+      },
+      {
+        "X": 2,
+        "Y": 5
+      },
+      {
+        "X": 3,
+        "Y": 5
+      },
+      {
+        "X": 4,
+        "Y": 5
+      },
+      {
+        "X": 5,
+        "Y": 5
+      },
+      {
+        "Y": 6
+      },
+      {
+        "X": 1,
+        "Y": 6
+      },
+      {
+        "X": 2,
+        "Y": 6
+      },
+      {
+        "X": 3,
+        "Y": 6
+      },
+      {
+        "X": 4,
+        "Y": 6
+      },
+      {
+        "X": 5,
+        "Y": 6
+      },
+      {
+        "Y": 7
+      },
+      {
+        "X": 1,
+        "Y": 7
+      },
+      {
+        "X": 2,
+        "Y": 7
+      },
+      {
+        "X": 3,
+        "Y": 7
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "Y": 8
+      },
+      {
+        "X": 1,
+        "Y": 8
+      },
+      {
+        "X": 2,
+        "Y": 8
+      },
+      {
+        "X": 3,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "Y": 9
+      },
+      {
+        "X": 1,
+        "Y": 9
+      },
+      {
+        "X": 2,
+        "Y": 9
+      },
+      {
+        "X": 3,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "Y": 10
+      },
+      {
+        "X": 1,
+        "Y": 10
+      },
+      {
+        "X": 2,
+        "Y": 10
+      },
+      {
+        "X": 3,
+        "Y": 10
+      },
+      {
+        "X": 4,
+        "Y": 10
+      },
+      {
+        "X": 5,
+        "Y": 10
+      },
+      {
+        "Y": 11
+      },
+      {
+        "X": 1,
+        "Y": 11
+      },
+      {
+        "X": 2,
+        "Y": 11
+      },
+      {
+        "X": 3,
+        "Y": 11
+      },
+      {
+        "X": 4,
+        "Y": 11
+      },
+      {
+        "X": 5,
+        "Y": 11
+      },
+      {
+        "Y": 12
+      },
+      {
+        "X": 1,
+        "Y": 12
+      },
+      {
+        "X": 2,
+        "Y": 12
+      },
+      {
+        "X": 3,
+        "Y": 12
+      },
+      {
+        "X": 4,
+        "Y": 12
+      },
+      {
+        "X": 5,
+        "Y": 12
+      },
+      {
+        "Y": 13
+      },
+      {
+        "X": 1,
+        "Y": 13
+      },
+      {
+        "X": 2,
+        "Y": 13
+      },
+      {
+        "X": 3,
+        "Y": 13
+      },
+      {
+        "X": 4,
+        "Y": 13
+      },
+      {
+        "X": 5,
+        "Y": 13
+      },
+      {
+        "Y": 14
+      },
+      {
+        "X": 1,
+        "Y": 14
+      },
+      {
+        "X": 2,
+        "Y": 14
+      },
+      {
+        "X": 3,
+        "Y": 14
+      },
+      {
+        "X": 4,
+        "Y": 14
+      },
+      {
+        "X": 5,
+        "Y": 14
+      },
+      {
+        "Y": 15
+      },
+      {
+        "X": 1,
+        "Y": 15
+      },
+      {
+        "X": 2,
+        "Y": 15
+      },
+      {
+        "X": 3,
+        "Y": 15
+      },
+      {
+        "X": 4,
+        "Y": 15
+      },
+      {
+        "X": 5,
+        "Y": 15
+      },
+      {
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "Y": 17
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      },
+      {
+        "X": 5,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403604
+    ]
+  },
+  {
+    "ID": 27403605,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 5
+      },
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      },
+      {
+        "X": 10
+      },
+      {
+        "X": 5,
+        "Y": 1
+      },
+      {
+        "X": 6,
+        "Y": 1
+      },
+      {
+        "X": 7,
+        "Y": 1
+      },
+      {
+        "X": 8,
+        "Y": 1
+      },
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 5,
+        "Y": 2
+      },
+      {
+        "X": 6,
+        "Y": 2
+      },
+      {
+        "X": 7,
+        "Y": 2
+      },
+      {
+        "X": 8,
+        "Y": 2
+      },
+      {
+        "X": 9,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 5,
+        "Y": 3
+      },
+      {
+        "X": 6,
+        "Y": 3
+      },
+      {
+        "X": 7,
+        "Y": 3
+      },
+      {
+        "X": 8,
+        "Y": 3
+      },
+      {
+        "X": 9,
+        "Y": 3
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 5,
+        "Y": 4
+      },
+      {
+        "X": 6,
+        "Y": 4
+      },
+      {
+        "X": 7,
+        "Y": 4
+      },
+      {
+        "X": 8,
+        "Y": 4
+      },
+      {
+        "X": 9,
+        "Y": 4
+      },
+      {
+        "X": 10,
+        "Y": 4
+      },
+      {
+        "X": 5,
+        "Y": 5
+      },
+      {
+        "X": 6,
+        "Y": 5
+      },
+      {
+        "X": 7,
+        "Y": 5
+      },
+      {
+        "X": 8,
+        "Y": 5
+      },
+      {
+        "X": 9,
+        "Y": 5
+      },
+      {
+        "X": 10,
+        "Y": 5
+      },
+      {
+        "X": 5,
+        "Y": 6
+      },
+      {
+        "X": 6,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 9,
+        "Y": 6
+      },
+      {
+        "X": 10,
+        "Y": 6
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 10,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 7,
+        "Y": 9
+      },
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 10
+      },
+      {
+        "X": 6,
+        "Y": 10
+      },
+      {
+        "X": 7,
+        "Y": 10
+      },
+      {
+        "X": 8,
+        "Y": 10
+      },
+      {
+        "X": 9,
+        "Y": 10
+      },
+      {
+        "X": 10,
+        "Y": 10
+      },
+      {
+        "X": 5,
+        "Y": 11
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      },
+      {
+        "X": 9,
+        "Y": 11
+      },
+      {
+        "X": 10,
+        "Y": 11
+      },
+      {
+        "X": 5,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 10,
+        "Y": 12
+      },
+      {
+        "X": 5,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 5,
+        "Y": 14
+      },
+      {
+        "X": 6,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 5,
+        "Y": 15
+      },
+      {
+        "X": 6,
+        "Y": 15
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 8,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "X": 7,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 9,
+        "Y": 16
+      },
+      {
+        "X": 10,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 17
+      },
+      {
+        "X": 6,
+        "Y": 17
+      },
+      {
+        "X": 7,
+        "Y": 17
+      },
+      {
+        "X": 8,
+        "Y": 17
+      },
+      {
+        "X": 9,
+        "Y": 17
+      },
+      {
+        "X": 10,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403605
+    ]
+  },
+  {
+    "ID": 27403606,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 10
+      },
+      {
+        "X": 11
+      },
+      {
+        "X": 12
+      },
+      {
+        "X": 13
+      },
+      {
+        "X": 14
+      },
+      {
+        "X": 15
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 13,
+        "Y": 1
+      },
+      {
+        "X": 14,
+        "Y": 1
+      },
+      {
+        "X": 15,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 13,
+        "Y": 2
+      },
+      {
+        "X": 14,
+        "Y": 2
+      },
+      {
+        "X": 15,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      },
+      {
+        "X": 13,
+        "Y": 3
+      },
+      {
+        "X": 14,
+        "Y": 3
+      },
+      {
+        "X": 15,
+        "Y": 3
+      },
+      {
+        "X": 10,
+        "Y": 4
+      },
+      {
+        "X": 11,
+        "Y": 4
+      },
+      {
+        "X": 12,
+        "Y": 4
+      },
+      {
+        "X": 13,
+        "Y": 4
+      },
+      {
+        "X": 14,
+        "Y": 4
+      },
+      {
+        "X": 15,
+        "Y": 4
+      },
+      {
+        "X": 10,
+        "Y": 5
+      },
+      {
+        "X": 11,
+        "Y": 5
+      },
+      {
+        "X": 12,
+        "Y": 5
+      },
+      {
+        "X": 13,
+        "Y": 5
+      },
+      {
+        "X": 14,
+        "Y": 5
+      },
+      {
+        "X": 15,
+        "Y": 5
+      },
+      {
+        "X": 10,
+        "Y": 6
+      },
+      {
+        "X": 11,
+        "Y": 6
+      },
+      {
+        "X": 12,
+        "Y": 6
+      },
+      {
+        "X": 13,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 15,
+        "Y": 6
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 11,
+        "Y": 7
+      },
+      {
+        "X": 12,
+        "Y": 7
+      },
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 7
+      },
+      {
+        "X": 15,
+        "Y": 7
+      },
+      {
+        "X": 10,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 8
+      },
+      {
+        "X": 12,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 14,
+        "Y": 8
+      },
+      {
+        "X": 15,
+        "Y": 8
+      },
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 9
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 15,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 10
+      },
+      {
+        "X": 11,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 10
+      },
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 14,
+        "Y": 10
+      },
+      {
+        "X": 15,
+        "Y": 10
+      },
+      {
+        "X": 10,
+        "Y": 11
+      },
+      {
+        "X": 11,
+        "Y": 11
+      },
+      {
+        "X": 12,
+        "Y": 11
+      },
+      {
+        "X": 13,
+        "Y": 11
+      },
+      {
+        "X": 14,
+        "Y": 11
+      },
+      {
+        "X": 15,
+        "Y": 11
+      },
+      {
+        "X": 10,
+        "Y": 12
+      },
+      {
+        "X": 11,
+        "Y": 12
+      },
+      {
+        "X": 12,
+        "Y": 12
+      },
+      {
+        "X": 13,
+        "Y": 12
+      },
+      {
+        "X": 14,
+        "Y": 12
+      },
+      {
+        "X": 15,
+        "Y": 12
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 13
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 15,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 14,
+        "Y": 14
+      },
+      {
+        "X": 15,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      },
+      {
+        "X": 13,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 15,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 16
+      },
+      {
+        "X": 11,
+        "Y": 16
+      },
+      {
+        "X": 12,
+        "Y": 16
+      },
+      {
+        "X": 13,
+        "Y": 16
+      },
+      {
+        "X": 14,
+        "Y": 16
+      },
+      {
+        "X": 15,
+        "Y": 16
+      },
+      {
+        "X": 10,
+        "Y": 17
+      },
+      {
+        "X": 11,
+        "Y": 17
+      },
+      {
+        "X": 12,
+        "Y": 17
+      },
+      {
+        "X": 13,
+        "Y": 17
+      },
+      {
+        "X": 14,
+        "Y": 17
+      },
+      {
+        "X": 15,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403606
+    ]
+  },
+  {
+    "ID": 27403607,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 1
+      },
+      {
+        "X": 2
+      },
+      {
+        "X": 3
+      },
+      {
+        "X": 4
+      },
+      {
+        "X": 1,
+        "Y": 1
+      },
+      {
+        "X": 2,
+        "Y": 1
+      },
+      {
+        "X": 3,
+        "Y": 1
+      },
+      {
+        "X": 4,
+        "Y": 1
+      },
+      {
+        "X": 1,
+        "Y": 2
+      },
+      {
+        "X": 2,
+        "Y": 2
+      },
+      {
+        "X": 3,
+        "Y": 2
+      },
+      {
+        "X": 4,
+        "Y": 2
+      },
+      {
+        "X": 1,
+        "Y": 3
+      },
+      {
+        "X": 2,
+        "Y": 3
+      },
+      {
+        "X": 3,
+        "Y": 3
+      },
+      {
+        "X": 4,
+        "Y": 3
+      },
+      {
+        "X": 1,
+        "Y": 4
+      },
+      {
+        "X": 2,
+        "Y": 4
+      },
+      {
+        "X": 3,
+        "Y": 4
+      },
+      {
+        "X": 4,
+        "Y": 4
+      },
+      {
+        "X": 1,
+        "Y": 5
+      },
+      {
+        "X": 2,
+        "Y": 5
+      },
+      {
+        "X": 3,
+        "Y": 5
+      },
+      {
+        "X": 4,
+        "Y": 5
+      },
+      {
+        "X": 1,
+        "Y": 6
+      },
+      {
+        "X": 2,
+        "Y": 6
+      },
+      {
+        "X": 3,
+        "Y": 6
+      },
+      {
+        "X": 4,
+        "Y": 6
+      },
+      {
+        "X": 1,
+        "Y": 7
+      },
+      {
+        "X": 2,
+        "Y": 7
+      },
+      {
+        "X": 3,
+        "Y": 7
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 1,
+        "Y": 8
+      },
+      {
+        "X": 2,
+        "Y": 8
+      },
+      {
+        "X": 3,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 1,
+        "Y": 9
+      },
+      {
+        "X": 2,
+        "Y": 9
+      },
+      {
+        "X": 3,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 1,
+        "Y": 10
+      },
+      {
+        "X": 2,
+        "Y": 10
+      },
+      {
+        "X": 3,
+        "Y": 10
+      },
+      {
+        "X": 4,
+        "Y": 10
+      },
+      {
+        "X": 1,
+        "Y": 11
+      },
+      {
+        "X": 2,
+        "Y": 11
+      },
+      {
+        "X": 3,
+        "Y": 11
+      },
+      {
+        "X": 4,
+        "Y": 11
+      },
+      {
+        "X": 1,
+        "Y": 12
+      },
+      {
+        "X": 2,
+        "Y": 12
+      },
+      {
+        "X": 3,
+        "Y": 12
+      },
+      {
+        "X": 4,
+        "Y": 12
+      },
+      {
+        "X": 1,
+        "Y": 13
+      },
+      {
+        "X": 2,
+        "Y": 13
+      },
+      {
+        "X": 3,
+        "Y": 13
+      },
+      {
+        "X": 4,
+        "Y": 13
+      },
+      {
+        "X": 1,
+        "Y": 14
+      },
+      {
+        "X": 2,
+        "Y": 14
+      },
+      {
+        "X": 3,
+        "Y": 14
+      },
+      {
+        "X": 4,
+        "Y": 14
+      },
+      {
+        "X": 1,
+        "Y": 15
+      },
+      {
+        "X": 2,
+        "Y": 15
+      },
+      {
+        "X": 3,
+        "Y": 15
+      },
+      {
+        "X": 4,
+        "Y": 15
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403607
+    ]
+  },
+  {
+    "ID": 27403608,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      },
+      {
+        "X": 6,
+        "Y": 1
+      },
+      {
+        "X": 7,
+        "Y": 1
+      },
+      {
+        "X": 8,
+        "Y": 1
+      },
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 6,
+        "Y": 2
+      },
+      {
+        "X": 7,
+        "Y": 2
+      },
+      {
+        "X": 8,
+        "Y": 2
+      },
+      {
+        "X": 9,
+        "Y": 2
+      },
+      {
+        "X": 6,
+        "Y": 3
+      },
+      {
+        "X": 7,
+        "Y": 3
+      },
+      {
+        "X": 8,
+        "Y": 3
+      },
+      {
+        "X": 9,
+        "Y": 3
+      },
+      {
+        "X": 6,
+        "Y": 4
+      },
+      {
+        "X": 7,
+        "Y": 4
+      },
+      {
+        "X": 8,
+        "Y": 4
+      },
+      {
+        "X": 9,
+        "Y": 4
+      },
+      {
+        "X": 6,
+        "Y": 5
+      },
+      {
+        "X": 7,
+        "Y": 5
+      },
+      {
+        "X": 8,
+        "Y": 5
+      },
+      {
+        "X": 9,
+        "Y": 5
+      },
+      {
+        "X": 6,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 9,
+        "Y": 6
+      },
+      {
+        "X": 6,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 7,
+        "Y": 9
+      },
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 10
+      },
+      {
+        "X": 7,
+        "Y": 10
+      },
+      {
+        "X": 8,
+        "Y": 10
+      },
+      {
+        "X": 9,
+        "Y": 10
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      },
+      {
+        "X": 9,
+        "Y": 11
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 6,
+        "Y": 15
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 8,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "X": 7,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 9,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 17
+      },
+      {
+        "X": 7,
+        "Y": 17
+      },
+      {
+        "X": 8,
+        "Y": 17
+      },
+      {
+        "X": 9,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403608
+    ]
+  },
+  {
+    "ID": 27403609,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 11
+      },
+      {
+        "X": 12
+      },
+      {
+        "X": 13
+      },
+      {
+        "X": 14
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 13,
+        "Y": 1
+      },
+      {
+        "X": 14,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 13,
+        "Y": 2
+      },
+      {
+        "X": 14,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      },
+      {
+        "X": 13,
+        "Y": 3
+      },
+      {
+        "X": 14,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 4
+      },
+      {
+        "X": 12,
+        "Y": 4
+      },
+      {
+        "X": 13,
+        "Y": 4
+      },
+      {
+        "X": 14,
+        "Y": 4
+      },
+      {
+        "X": 11,
+        "Y": 5
+      },
+      {
+        "X": 12,
+        "Y": 5
+      },
+      {
+        "X": 13,
+        "Y": 5
+      },
+      {
+        "X": 14,
+        "Y": 5
+      },
+      {
+        "X": 11,
+        "Y": 6
+      },
+      {
+        "X": 12,
+        "Y": 6
+      },
+      {
+        "X": 13,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 11,
+        "Y": 7
+      },
+      {
+        "X": 12,
+        "Y": 7
+      },
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 7
+      },
+      {
+        "X": 11,
+        "Y": 8
+      },
+      {
+        "X": 12,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 14,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 9
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 10
+      },
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 14,
+        "Y": 10
+      },
+      {
+        "X": 11,
+        "Y": 11
+      },
+      {
+        "X": 12,
+        "Y": 11
+      },
+      {
+        "X": 13,
+        "Y": 11
+      },
+      {
+        "X": 14,
+        "Y": 11
+      },
+      {
+        "X": 11,
+        "Y": 12
+      },
+      {
+        "X": 12,
+        "Y": 12
+      },
+      {
+        "X": 13,
+        "Y": 12
+      },
+      {
+        "X": 14,
+        "Y": 12
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 13
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 14,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      },
+      {
+        "X": 13,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 16
+      },
+      {
+        "X": 12,
+        "Y": 16
+      },
+      {
+        "X": 13,
+        "Y": 16
+      },
+      {
+        "X": 14,
+        "Y": 16
+      },
+      {
+        "X": 11,
+        "Y": 17
+      },
+      {
+        "X": 12,
+        "Y": 17
+      },
+      {
+        "X": 13,
+        "Y": 17
+      },
+      {
+        "X": 14,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403609
+    ]
+  },
+  {
+    "ID": 27403703,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403703
+    ]
+  },
+  {
+    "ID": 27403704,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {},
+      {
+        "X": 1
+      },
+      {
+        "X": 2
+      },
+      {
+        "X": 3
+      },
+      {
+        "X": 4
+      },
+      {
+        "X": 5
+      },
+      {
+        "Y": 1
+      },
+      {
+        "X": 1,
+        "Y": 1
+      },
+      {
+        "X": 2,
+        "Y": 1
+      },
+      {
+        "X": 3,
+        "Y": 1
+      },
+      {
+        "X": 4,
+        "Y": 1
+      },
+      {
+        "X": 5,
+        "Y": 1
+      },
+      {
+        "Y": 2
+      },
+      {
+        "X": 1,
+        "Y": 2
+      },
+      {
+        "X": 2,
+        "Y": 2
+      },
+      {
+        "X": 3,
+        "Y": 2
+      },
+      {
+        "X": 4,
+        "Y": 2
+      },
+      {
+        "X": 5,
+        "Y": 2
+      },
+      {
+        "Y": 3
+      },
+      {
+        "X": 1,
+        "Y": 3
+      },
+      {
+        "X": 2,
+        "Y": 3
+      },
+      {
+        "X": 3,
+        "Y": 3
+      },
+      {
+        "X": 4,
+        "Y": 3
+      },
+      {
+        "X": 5,
+        "Y": 3
+      },
+      {
+        "Y": 4
+      },
+      {
+        "X": 1,
+        "Y": 4
+      },
+      {
+        "X": 2,
+        "Y": 4
+      },
+      {
+        "X": 3,
+        "Y": 4
+      },
+      {
+        "X": 4,
+        "Y": 4
+      },
+      {
+        "X": 5,
+        "Y": 4
+      },
+      {
+        "Y": 5
+      },
+      {
+        "X": 1,
+        "Y": 5
+      },
+      {
+        "X": 2,
+        "Y": 5
+      },
+      {
+        "X": 3,
+        "Y": 5
+      },
+      {
+        "X": 4,
+        "Y": 5
+      },
+      {
+        "X": 5,
+        "Y": 5
+      },
+      {
+        "Y": 6
+      },
+      {
+        "X": 1,
+        "Y": 6
+      },
+      {
+        "X": 2,
+        "Y": 6
+      },
+      {
+        "X": 3,
+        "Y": 6
+      },
+      {
+        "X": 4,
+        "Y": 6
+      },
+      {
+        "X": 5,
+        "Y": 6
+      },
+      {
+        "Y": 7
+      },
+      {
+        "X": 1,
+        "Y": 7
+      },
+      {
+        "X": 2,
+        "Y": 7
+      },
+      {
+        "X": 3,
+        "Y": 7
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "Y": 8
+      },
+      {
+        "X": 1,
+        "Y": 8
+      },
+      {
+        "X": 2,
+        "Y": 8
+      },
+      {
+        "X": 3,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "Y": 9
+      },
+      {
+        "X": 1,
+        "Y": 9
+      },
+      {
+        "X": 2,
+        "Y": 9
+      },
+      {
+        "X": 3,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "Y": 10
+      },
+      {
+        "X": 1,
+        "Y": 10
+      },
+      {
+        "X": 2,
+        "Y": 10
+      },
+      {
+        "X": 3,
+        "Y": 10
+      },
+      {
+        "X": 4,
+        "Y": 10
+      },
+      {
+        "X": 5,
+        "Y": 10
+      },
+      {
+        "Y": 11
+      },
+      {
+        "X": 1,
+        "Y": 11
+      },
+      {
+        "X": 2,
+        "Y": 11
+      },
+      {
+        "X": 3,
+        "Y": 11
+      },
+      {
+        "X": 4,
+        "Y": 11
+      },
+      {
+        "X": 5,
+        "Y": 11
+      },
+      {
+        "Y": 12
+      },
+      {
+        "X": 1,
+        "Y": 12
+      },
+      {
+        "X": 2,
+        "Y": 12
+      },
+      {
+        "X": 3,
+        "Y": 12
+      },
+      {
+        "X": 4,
+        "Y": 12
+      },
+      {
+        "X": 5,
+        "Y": 12
+      },
+      {
+        "Y": 13
+      },
+      {
+        "X": 1,
+        "Y": 13
+      },
+      {
+        "X": 2,
+        "Y": 13
+      },
+      {
+        "X": 3,
+        "Y": 13
+      },
+      {
+        "X": 4,
+        "Y": 13
+      },
+      {
+        "X": 5,
+        "Y": 13
+      },
+      {
+        "Y": 14
+      },
+      {
+        "X": 1,
+        "Y": 14
+      },
+      {
+        "X": 2,
+        "Y": 14
+      },
+      {
+        "X": 3,
+        "Y": 14
+      },
+      {
+        "X": 4,
+        "Y": 14
+      },
+      {
+        "X": 5,
+        "Y": 14
+      },
+      {
+        "Y": 15
+      },
+      {
+        "X": 1,
+        "Y": 15
+      },
+      {
+        "X": 2,
+        "Y": 15
+      },
+      {
+        "X": 3,
+        "Y": 15
+      },
+      {
+        "X": 4,
+        "Y": 15
+      },
+      {
+        "X": 5,
+        "Y": 15
+      },
+      {
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "Y": 17
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      },
+      {
+        "X": 5,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403704
+    ]
+  },
+  {
+    "ID": 27403705,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 5
+      },
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      },
+      {
+        "X": 10
+      },
+      {
+        "X": 5,
+        "Y": 1
+      },
+      {
+        "X": 6,
+        "Y": 1
+      },
+      {
+        "X": 7,
+        "Y": 1
+      },
+      {
+        "X": 8,
+        "Y": 1
+      },
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 5,
+        "Y": 2
+      },
+      {
+        "X": 6,
+        "Y": 2
+      },
+      {
+        "X": 7,
+        "Y": 2
+      },
+      {
+        "X": 8,
+        "Y": 2
+      },
+      {
+        "X": 9,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 5,
+        "Y": 3
+      },
+      {
+        "X": 6,
+        "Y": 3
+      },
+      {
+        "X": 7,
+        "Y": 3
+      },
+      {
+        "X": 8,
+        "Y": 3
+      },
+      {
+        "X": 9,
+        "Y": 3
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 5,
+        "Y": 4
+      },
+      {
+        "X": 6,
+        "Y": 4
+      },
+      {
+        "X": 7,
+        "Y": 4
+      },
+      {
+        "X": 8,
+        "Y": 4
+      },
+      {
+        "X": 9,
+        "Y": 4
+      },
+      {
+        "X": 10,
+        "Y": 4
+      },
+      {
+        "X": 5,
+        "Y": 5
+      },
+      {
+        "X": 6,
+        "Y": 5
+      },
+      {
+        "X": 7,
+        "Y": 5
+      },
+      {
+        "X": 8,
+        "Y": 5
+      },
+      {
+        "X": 9,
+        "Y": 5
+      },
+      {
+        "X": 10,
+        "Y": 5
+      },
+      {
+        "X": 5,
+        "Y": 6
+      },
+      {
+        "X": 6,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 9,
+        "Y": 6
+      },
+      {
+        "X": 10,
+        "Y": 6
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 10,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 7,
+        "Y": 9
+      },
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 10
+      },
+      {
+        "X": 6,
+        "Y": 10
+      },
+      {
+        "X": 7,
+        "Y": 10
+      },
+      {
+        "X": 8,
+        "Y": 10
+      },
+      {
+        "X": 9,
+        "Y": 10
+      },
+      {
+        "X": 10,
+        "Y": 10
+      },
+      {
+        "X": 5,
+        "Y": 11
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      },
+      {
+        "X": 9,
+        "Y": 11
+      },
+      {
+        "X": 10,
+        "Y": 11
+      },
+      {
+        "X": 5,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 10,
+        "Y": 12
+      },
+      {
+        "X": 5,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 5,
+        "Y": 14
+      },
+      {
+        "X": 6,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 5,
+        "Y": 15
+      },
+      {
+        "X": 6,
+        "Y": 15
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 8,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 5,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "X": 7,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 9,
+        "Y": 16
+      },
+      {
+        "X": 10,
+        "Y": 16
+      },
+      {
+        "X": 5,
+        "Y": 17
+      },
+      {
+        "X": 6,
+        "Y": 17
+      },
+      {
+        "X": 7,
+        "Y": 17
+      },
+      {
+        "X": 8,
+        "Y": 17
+      },
+      {
+        "X": 9,
+        "Y": 17
+      },
+      {
+        "X": 10,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403705
+    ]
+  },
+  {
+    "ID": 27403706,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountLessThan",
+    "Param1": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 10
+      },
+      {
+        "X": 11
+      },
+      {
+        "X": 12
+      },
+      {
+        "X": 13
+      },
+      {
+        "X": 14
+      },
+      {
+        "X": 15
+      },
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 13,
+        "Y": 1
+      },
+      {
+        "X": 14,
+        "Y": 1
+      },
+      {
+        "X": 15,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 13,
+        "Y": 2
+      },
+      {
+        "X": 14,
+        "Y": 2
+      },
+      {
+        "X": 15,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      },
+      {
+        "X": 13,
+        "Y": 3
+      },
+      {
+        "X": 14,
+        "Y": 3
+      },
+      {
+        "X": 15,
+        "Y": 3
+      },
+      {
+        "X": 10,
+        "Y": 4
+      },
+      {
+        "X": 11,
+        "Y": 4
+      },
+      {
+        "X": 12,
+        "Y": 4
+      },
+      {
+        "X": 13,
+        "Y": 4
+      },
+      {
+        "X": 14,
+        "Y": 4
+      },
+      {
+        "X": 15,
+        "Y": 4
+      },
+      {
+        "X": 10,
+        "Y": 5
+      },
+      {
+        "X": 11,
+        "Y": 5
+      },
+      {
+        "X": 12,
+        "Y": 5
+      },
+      {
+        "X": 13,
+        "Y": 5
+      },
+      {
+        "X": 14,
+        "Y": 5
+      },
+      {
+        "X": 15,
+        "Y": 5
+      },
+      {
+        "X": 10,
+        "Y": 6
+      },
+      {
+        "X": 11,
+        "Y": 6
+      },
+      {
+        "X": 12,
+        "Y": 6
+      },
+      {
+        "X": 13,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 15,
+        "Y": 6
+      },
+      {
+        "X": 10,
+        "Y": 7
+      },
+      {
+        "X": 11,
+        "Y": 7
+      },
+      {
+        "X": 12,
+        "Y": 7
+      },
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 7
+      },
+      {
+        "X": 15,
+        "Y": 7
+      },
+      {
+        "X": 10,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 8
+      },
+      {
+        "X": 12,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 14,
+        "Y": 8
+      },
+      {
+        "X": 15,
+        "Y": 8
+      },
+      {
+        "X": 10,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 9
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 15,
+        "Y": 9
+      },
+      {
+        "X": 10,
+        "Y": 10
+      },
+      {
+        "X": 11,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 10
+      },
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 14,
+        "Y": 10
+      },
+      {
+        "X": 15,
+        "Y": 10
+      },
+      {
+        "X": 10,
+        "Y": 11
+      },
+      {
+        "X": 11,
+        "Y": 11
+      },
+      {
+        "X": 12,
+        "Y": 11
+      },
+      {
+        "X": 13,
+        "Y": 11
+      },
+      {
+        "X": 14,
+        "Y": 11
+      },
+      {
+        "X": 15,
+        "Y": 11
+      },
+      {
+        "X": 10,
+        "Y": 12
+      },
+      {
+        "X": 11,
+        "Y": 12
+      },
+      {
+        "X": 12,
+        "Y": 12
+      },
+      {
+        "X": 13,
+        "Y": 12
+      },
+      {
+        "X": 14,
+        "Y": 12
+      },
+      {
+        "X": 15,
+        "Y": 12
+      },
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 13
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 15,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 14,
+        "Y": 14
+      },
+      {
+        "X": 15,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      },
+      {
+        "X": 13,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 15,
+        "Y": 15
+      },
+      {
+        "X": 10,
+        "Y": 16
+      },
+      {
+        "X": 11,
+        "Y": 16
+      },
+      {
+        "X": 12,
+        "Y": 16
+      },
+      {
+        "X": 13,
+        "Y": 16
+      },
+      {
+        "X": 14,
+        "Y": 16
+      },
+      {
+        "X": 15,
+        "Y": 16
+      },
+      {
+        "X": 10,
+        "Y": 17
+      },
+      {
+        "X": 11,
+        "Y": 17
+      },
+      {
+        "X": 12,
+        "Y": 17
+      },
+      {
+        "X": 13,
+        "Y": 17
+      },
+      {
+        "X": 14,
+        "Y": 17
+      },
+      {
+        "X": 15,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      27403706
+    ]
+  },
+  {
+    "ID": 27403707,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 1
+      },
+      {
+        "X": 2
+      },
+      {
+        "X": 3
+      },
+      {
+        "X": 4
+      },
+      {
+        "X": 1,
+        "Y": 1
+      },
+      {
+        "X": 2,
+        "Y": 1
+      },
+      {
+        "X": 3,
+        "Y": 1
+      },
+      {
+        "X": 4,
+        "Y": 1
+      },
+      {
+        "X": 1,
+        "Y": 2
+      },
+      {
+        "X": 2,
+        "Y": 2
+      },
+      {
+        "X": 3,
+        "Y": 2
+      },
+      {
+        "X": 4,
+        "Y": 2
+      },
+      {
+        "X": 1,
+        "Y": 3
+      },
+      {
+        "X": 2,
+        "Y": 3
+      },
+      {
+        "X": 3,
+        "Y": 3
+      },
+      {
+        "X": 4,
+        "Y": 3
+      },
+      {
+        "X": 1,
+        "Y": 4
+      },
+      {
+        "X": 2,
+        "Y": 4
+      },
+      {
+        "X": 3,
+        "Y": 4
+      },
+      {
+        "X": 4,
+        "Y": 4
+      },
+      {
+        "X": 1,
+        "Y": 5
+      },
+      {
+        "X": 2,
+        "Y": 5
+      },
+      {
+        "X": 3,
+        "Y": 5
+      },
+      {
+        "X": 4,
+        "Y": 5
+      },
+      {
+        "X": 1,
+        "Y": 6
+      },
+      {
+        "X": 2,
+        "Y": 6
+      },
+      {
+        "X": 3,
+        "Y": 6
+      },
+      {
+        "X": 4,
+        "Y": 6
+      },
+      {
+        "X": 1,
+        "Y": 7
+      },
+      {
+        "X": 2,
+        "Y": 7
+      },
+      {
+        "X": 3,
+        "Y": 7
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 1,
+        "Y": 8
+      },
+      {
+        "X": 2,
+        "Y": 8
+      },
+      {
+        "X": 3,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 1,
+        "Y": 9
+      },
+      {
+        "X": 2,
+        "Y": 9
+      },
+      {
+        "X": 3,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 1,
+        "Y": 10
+      },
+      {
+        "X": 2,
+        "Y": 10
+      },
+      {
+        "X": 3,
+        "Y": 10
+      },
+      {
+        "X": 4,
+        "Y": 10
+      },
+      {
+        "X": 1,
+        "Y": 11
+      },
+      {
+        "X": 2,
+        "Y": 11
+      },
+      {
+        "X": 3,
+        "Y": 11
+      },
+      {
+        "X": 4,
+        "Y": 11
+      },
+      {
+        "X": 1,
+        "Y": 12
+      },
+      {
+        "X": 2,
+        "Y": 12
+      },
+      {
+        "X": 3,
+        "Y": 12
+      },
+      {
+        "X": 4,
+        "Y": 12
+      },
+      {
+        "X": 1,
+        "Y": 13
+      },
+      {
+        "X": 2,
+        "Y": 13
+      },
+      {
+        "X": 3,
+        "Y": 13
+      },
+      {
+        "X": 4,
+        "Y": 13
+      },
+      {
+        "X": 1,
+        "Y": 14
+      },
+      {
+        "X": 2,
+        "Y": 14
+      },
+      {
+        "X": 3,
+        "Y": 14
+      },
+      {
+        "X": 4,
+        "Y": 14
+      },
+      {
+        "X": 1,
+        "Y": 15
+      },
+      {
+        "X": 2,
+        "Y": 15
+      },
+      {
+        "X": 3,
+        "Y": 15
+      },
+      {
+        "X": 4,
+        "Y": 15
+      },
+      {
+        "X": 1,
+        "Y": 16
+      },
+      {
+        "X": 2,
+        "Y": 16
+      },
+      {
+        "X": 3,
+        "Y": 16
+      },
+      {
+        "X": 4,
+        "Y": 16
+      },
+      {
+        "X": 1,
+        "Y": 17
+      },
+      {
+        "X": 2,
+        "Y": 17
+      },
+      {
+        "X": 3,
+        "Y": 17
+      },
+      {
+        "X": 4,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403707
+    ]
+  },
+  {
+    "ID": 27403708,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      },
+      {
+        "X": 9
+      },
+      {
+        "X": 6,
+        "Y": 1
+      },
+      {
+        "X": 7,
+        "Y": 1
+      },
+      {
+        "X": 8,
+        "Y": 1
+      },
+      {
+        "X": 9,
+        "Y": 1
+      },
+      {
+        "X": 6,
+        "Y": 2
+      },
+      {
+        "X": 7,
+        "Y": 2
+      },
+      {
+        "X": 8,
+        "Y": 2
+      },
+      {
+        "X": 9,
+        "Y": 2
+      },
+      {
+        "X": 6,
+        "Y": 3
+      },
+      {
+        "X": 7,
+        "Y": 3
+      },
+      {
+        "X": 8,
+        "Y": 3
+      },
+      {
+        "X": 9,
+        "Y": 3
+      },
+      {
+        "X": 6,
+        "Y": 4
+      },
+      {
+        "X": 7,
+        "Y": 4
+      },
+      {
+        "X": 8,
+        "Y": 4
+      },
+      {
+        "X": 9,
+        "Y": 4
+      },
+      {
+        "X": 6,
+        "Y": 5
+      },
+      {
+        "X": 7,
+        "Y": 5
+      },
+      {
+        "X": 8,
+        "Y": 5
+      },
+      {
+        "X": 9,
+        "Y": 5
+      },
+      {
+        "X": 6,
+        "Y": 6
+      },
+      {
+        "X": 7,
+        "Y": 6
+      },
+      {
+        "X": 8,
+        "Y": 6
+      },
+      {
+        "X": 9,
+        "Y": 6
+      },
+      {
+        "X": 6,
+        "Y": 7
+      },
+      {
+        "X": 7,
+        "Y": 7
+      },
+      {
+        "X": 8,
+        "Y": 7
+      },
+      {
+        "X": 9,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 7,
+        "Y": 8
+      },
+      {
+        "X": 8,
+        "Y": 8
+      },
+      {
+        "X": 9,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 7,
+        "Y": 9
+      },
+      {
+        "X": 8,
+        "Y": 9
+      },
+      {
+        "X": 9,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 10
+      },
+      {
+        "X": 7,
+        "Y": 10
+      },
+      {
+        "X": 8,
+        "Y": 10
+      },
+      {
+        "X": 9,
+        "Y": 10
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      },
+      {
+        "X": 9,
+        "Y": 11
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 9,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 9,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 14
+      },
+      {
+        "X": 7,
+        "Y": 14
+      },
+      {
+        "X": 8,
+        "Y": 14
+      },
+      {
+        "X": 9,
+        "Y": 14
+      },
+      {
+        "X": 6,
+        "Y": 15
+      },
+      {
+        "X": 7,
+        "Y": 15
+      },
+      {
+        "X": 8,
+        "Y": 15
+      },
+      {
+        "X": 9,
+        "Y": 15
+      },
+      {
+        "X": 6,
+        "Y": 16
+      },
+      {
+        "X": 7,
+        "Y": 16
+      },
+      {
+        "X": 8,
+        "Y": 16
+      },
+      {
+        "X": 9,
+        "Y": 16
+      },
+      {
+        "X": 6,
+        "Y": 17
+      },
+      {
+        "X": 7,
+        "Y": 17
+      },
+      {
+        "X": 8,
+        "Y": 17
+      },
+      {
+        "X": 9,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403708
+    ]
+  },
+  {
+    "ID": 27403709,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 11
+      },
+      {
+        "X": 12
+      },
+      {
+        "X": 13
+      },
+      {
+        "X": 14
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 13,
+        "Y": 1
+      },
+      {
+        "X": 14,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 13,
+        "Y": 2
+      },
+      {
+        "X": 14,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      },
+      {
+        "X": 13,
+        "Y": 3
+      },
+      {
+        "X": 14,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 4
+      },
+      {
+        "X": 12,
+        "Y": 4
+      },
+      {
+        "X": 13,
+        "Y": 4
+      },
+      {
+        "X": 14,
+        "Y": 4
+      },
+      {
+        "X": 11,
+        "Y": 5
+      },
+      {
+        "X": 12,
+        "Y": 5
+      },
+      {
+        "X": 13,
+        "Y": 5
+      },
+      {
+        "X": 14,
+        "Y": 5
+      },
+      {
+        "X": 11,
+        "Y": 6
+      },
+      {
+        "X": 12,
+        "Y": 6
+      },
+      {
+        "X": 13,
+        "Y": 6
+      },
+      {
+        "X": 14,
+        "Y": 6
+      },
+      {
+        "X": 11,
+        "Y": 7
+      },
+      {
+        "X": 12,
+        "Y": 7
+      },
+      {
+        "X": 13,
+        "Y": 7
+      },
+      {
+        "X": 14,
+        "Y": 7
+      },
+      {
+        "X": 11,
+        "Y": 8
+      },
+      {
+        "X": 12,
+        "Y": 8
+      },
+      {
+        "X": 13,
+        "Y": 8
+      },
+      {
+        "X": 14,
+        "Y": 8
+      },
+      {
+        "X": 11,
+        "Y": 9
+      },
+      {
+        "X": 12,
+        "Y": 9
+      },
+      {
+        "X": 13,
+        "Y": 9
+      },
+      {
+        "X": 14,
+        "Y": 9
+      },
+      {
+        "X": 11,
+        "Y": 10
+      },
+      {
+        "X": 12,
+        "Y": 10
+      },
+      {
+        "X": 13,
+        "Y": 10
+      },
+      {
+        "X": 14,
+        "Y": 10
+      },
+      {
+        "X": 11,
+        "Y": 11
+      },
+      {
+        "X": 12,
+        "Y": 11
+      },
+      {
+        "X": 13,
+        "Y": 11
+      },
+      {
+        "X": 14,
+        "Y": 11
+      },
+      {
+        "X": 11,
+        "Y": 12
+      },
+      {
+        "X": 12,
+        "Y": 12
+      },
+      {
+        "X": 13,
+        "Y": 12
+      },
+      {
+        "X": 14,
+        "Y": 12
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 13,
+        "Y": 13
+      },
+      {
+        "X": 14,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 13,
+        "Y": 14
+      },
+      {
+        "X": 14,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      },
+      {
+        "X": 13,
+        "Y": 15
+      },
+      {
+        "X": 14,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 16
+      },
+      {
+        "X": 12,
+        "Y": 16
+      },
+      {
+        "X": 13,
+        "Y": 16
+      },
+      {
+        "X": 14,
+        "Y": 16
+      },
+      {
+        "X": 11,
+        "Y": 17
+      },
+      {
+        "X": 12,
+        "Y": 17
+      },
+      {
+        "X": 13,
+        "Y": 17
+      },
+      {
+        "X": 14,
+        "Y": 17
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403709
+    ]
+  },
+  {
+    "ID": 27403803,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      27403803
+    ]
+  },
+  {
+    "ID": 28010412,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      28010412
+    ]
+  },
+  {
+    "ID": 28010413,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      3
+    ],
+    "SceneActionGroupIdLst": [
+      28010413
+    ]
+  },
+  {
+    "ID": 28010414,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      5
+    ],
+    "SceneActionGroupIdLst": [
+      28010414
+    ]
+  },
+  {
+    "ID": 28011601,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      28011601
+    ]
+  },
+  {
+    "ID": 28011602,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      211
+    ],
+    "Param2": [
+      759200063
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      28011602
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 28011603,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      212
+    ],
+    "Param2": [
+      759200063
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      28011603
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 28011604,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      213
+    ],
+    "Param2": [
+      759200063
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      28011604
+    ],
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 28011605,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      28011605
+    ]
+  },
+  {
+    "ID": 28011606,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      421
+    ],
+    "SceneActionGroupIdLst": [
+      28011606
+    ]
+  },
+  {
+    "ID": 28011607,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      423
+    ],
+    "SceneActionGroupIdLst": [
+      28011607
+    ]
+  },
+  {
+    "ID": 28012111,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      5000
+    ],
+    "SceneActionGroupIdLst": [
+      28012111
+    ]
+  },
+  {
+    "ID": 28012121,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      421
+    ],
+    "SceneActionGroupIdLst": [
+      28012121
+    ]
+  },
+  {
+    "ID": 28012122,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      422
+    ],
+    "SceneActionGroupIdLst": [
+      28012122
+    ]
+  },
+  {
+    "ID": 28012123,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      423
+    ],
+    "SceneActionGroupIdLst": [
+      28012123
+    ]
+  },
+  {
+    "ID": 28012131,
+    "TriggerType": "BattleEventTriggerType_MultiTrigger",
+    "Param1": [
+      28012121,
+      28012122,
+      28012123
+    ],
+    "Param2": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      28012131
+    ]
+  },
+  {
+    "ID": 28022401,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      28022401
+    ]
+  },
+  {
+    "ID": 28022402,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      28022402
+    ]
+  },
+  {
+    "ID": 28022403,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      28022403
+    ]
+  },
+  {
+    "ID": 28022404,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      3
+    ],
+    "SceneActionGroupIdLst": [
+      28022404
+    ]
+  },
+  {
+    "ID": 28022405,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      4
+    ],
+    "SceneActionGroupIdLst": [
+      28022405
+    ]
+  },
+  {
+    "ID": 28022406,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      5
+    ],
+    "SceneActionGroupIdLst": [
+      28022406
+    ]
+  },
+  {
+    "ID": 28022407,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      6
+    ],
+    "SceneActionGroupIdLst": [
+      28022407
+    ]
+  },
+  {
+    "ID": 28022408,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      7
+    ],
+    "SceneActionGroupIdLst": [
+      28022408
+    ]
+  },
+  {
+    "ID": 28022409,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      8
+    ],
+    "SceneActionGroupIdLst": [
+      28022409
+    ]
+  },
+  {
+    "ID": 28022410,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      9
+    ],
+    "SceneActionGroupIdLst": [
+      28022410
+    ]
+  },
+  {
+    "ID": 28022411,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      10
+    ],
+    "SceneActionGroupIdLst": [
+      28022411
+    ]
+  },
+  {
+    "ID": 28022412,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      11
+    ],
+    "SceneActionGroupIdLst": [
+      28022412
+    ]
+  },
+  {
+    "ID": 28022413,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      12
+    ],
+    "SceneActionGroupIdLst": [
+      28022413
+    ]
+  },
+  {
+    "ID": 28022414,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      13
+    ],
+    "SceneActionGroupIdLst": [
+      28022414
+    ]
+  },
+  {
+    "ID": 28022415,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      14
+    ],
+    "SceneActionGroupIdLst": [
+      28022415
+    ]
+  },
+  {
+    "ID": 28022421,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      2
+    ],
+    "Param2": [
+      40
+    ],
+    "SceneActionGroupIdLst": [
+      28022421
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 28022423,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      2
+    ],
+    "Param2": [
+      80
+    ],
+    "SceneActionGroupIdLst": [
+      28022423
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 28022431,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      3
+    ],
+    "Param2": [
+      40
+    ],
+    "SceneActionGroupIdLst": [
+      28022431
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 28022432,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      3
+    ],
+    "Param2": [
+      80
+    ],
+    "SceneActionGroupIdLst": [
+      28022432
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 28022441,
+    "TriggerType": "BattleEventTriggerType_MoralePointCompare",
+    "Param1": [
+      2
+    ],
+    "Param2": [
+      100
+    ],
+    "SceneActionGroupIdLst": [
+      28022441
+    ]
+  },
+  {
+    "ID": 29000111,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      29000111
+    ]
+  },
+  {
+    "ID": 29000113,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      4
+    ],
+    "SceneActionGroupIdLst": [
+      29000113
+    ]
+  },
+  {
+    "ID": 29000115,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      7
+    ],
+    "SceneActionGroupIdLst": [
+      29000115
+    ]
+  },
+  {
+    "ID": 29000121,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      721600227
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      29000121
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 29000122,
+    "TriggerType": "BattleEventTriggerType_ActorGetBuff",
+    "Param1": [
+      411
+    ],
+    "Param2": [
+      721600228
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      29000122
+    ],
+    "CanRepeat": true,
+    "Param5": [
+      1
+    ]
+  },
+  {
+    "ID": 29000131,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      29000131
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 29000141,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      29000141
+    ]
+  },
+  {
+    "ID": 29000151,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      29000151
+    ]
+  },
+  {
+    "ID": 29000161,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      29000161
+    ]
+  },
+  {
+    "ID": 29000311,
+    "TriggerType": "BattleEventTriggerType_BattleTurnEnd",
+    "Param1": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      29000311
+    ]
+  },
+  {
+    "ID": 29000321,
+    "TriggerType": "BattleEventTriggerType_BattleTurnEnd",
+    "Param1": [
+      5
+    ],
+    "SceneActionGroupIdLst": [
+      29000321
+    ]
+  },
+  {
+    "ID": 29000331,
+    "TriggerType": "BattleEventTriggerType_BattleTurnEnd",
+    "Param1": [
+      8
+    ],
+    "SceneActionGroupIdLst": [
+      29000331
+    ]
+  },
+  {
+    "ID": 29000341,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      411
+    ],
+    "SceneActionGroupIdLst": [
+      29000341
+    ],
+    "CanRepeat": true
+  },
+  {
+    "ID": 29011302,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      29011302
+    ]
+  },
+  {
+    "ID": 29014300,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      29014300
+    ]
+  },
+  {
+    "ID": 29014301,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      2
+    ],
+    "SceneActionGroupIdLst": [
+      29014306
+    ]
+  },
+  {
+    "ID": 29014302,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      3
+    ],
+    "SceneActionGroupIdLst": [
+      29014300
+    ]
+  },
+  {
+    "ID": 29014303,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      4
+    ],
+    "SceneActionGroupIdLst": [
+      29014307
+    ]
+  },
+  {
+    "ID": 29014304,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      6
+    ],
+    "SceneActionGroupIdLst": [
+      29014300
+    ]
+  },
+  {
+    "ID": 29014305,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      7
+    ],
+    "SceneActionGroupIdLst": [
+      29014308
+    ]
+  },
+  {
+    "ID": 29014400,
+    "TriggerType": "BattleEventTriggerType_ActorHpLess",
+    "Param1": [
+      401
+    ],
+    "Param2": [
+      6000
+    ],
+    "SceneActionGroupIdLst": [
+      29014400
+    ]
+  },
+  {
+    "ID": 29014401,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      402
+    ],
+    "SceneActionGroupIdLst": [
+      29014401
+    ]
+  },
+  {
+    "ID": 29014402,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      403
+    ],
+    "SceneActionGroupIdLst": [
+      29014401
+    ]
+  },
+  {
+    "ID": 29014403,
+    "TriggerType": "BattleEventTriggerType_ActorDie",
+    "Param1": [
+      404
+    ],
+    "SceneActionGroupIdLst": [
+      29014401
+    ]
+  },
+  {
+    "ID": 29014404,
+    "TriggerType": "BattleEventTriggerType_ActorDieCount",
+    "Param1": [
+      402,
+      403,
+      404
+    ],
+    "Param2": [
+      3
+    ],
+    "SceneActionGroupIdLst": [
+      29014402
+    ]
+  },
+  {
+    "ID": 29014405,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      4
+    ],
+    "Param3": [
+      {
+        "X": 4,
+        "Y": 14
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014411
+    ]
+  },
+  {
+    "ID": 29014406,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 4,
+        "Y": 14
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014414
+    ]
+  },
+  {
+    "ID": 29014407,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      4
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014412
+    ]
+  },
+  {
+    "ID": 29014408,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 7
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014415
+    ]
+  },
+  {
+    "ID": 29014409,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      4
+    ],
+    "Param3": [
+      {
+        "X": 12,
+        "Y": 10
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014413
+    ]
+  },
+  {
+    "ID": 29014410,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 12,
+        "Y": 10
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014416
+    ]
+  },
+  {
+    "ID": 29014411,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      29014417
+    ]
+  },
+  {
+    "ID": 29014600,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 14
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      29014600
+    ]
+  },
+  {
+    "ID": 29014601,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 14
+      }
+    ],
+    "Param4": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      29014601
+    ]
+  },
+  {
+    "ID": 29014602,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      0
+    ],
+    "SceneActionGroupIdLst": [
+      29014602
+    ]
+  },
+  {
+    "ID": 29014603,
+    "TriggerType": "BattleEventTriggerType_ActorReachPosition",
+    "Param1": [
+      401
+    ],
+    "Param3": [
+      {
+        "X": 6,
+        "Y": 13
+      },
+      {
+        "X": 7,
+        "Y": 13
+      },
+      {
+        "X": 8,
+        "Y": 13
+      },
+      {
+        "X": 6,
+        "Y": 12
+      },
+      {
+        "X": 7,
+        "Y": 12
+      },
+      {
+        "X": 8,
+        "Y": 12
+      },
+      {
+        "X": 6,
+        "Y": 11
+      },
+      {
+        "X": 7,
+        "Y": 11
+      },
+      {
+        "X": 8,
+        "Y": 11
+      }
+    ],
+    "SceneActionGroupIdLst": [
+      29014603
+    ]
+  },
+  {
+    "ID": 29014604,
+    "TriggerType": "BattleEventTriggerType_ZoneActorCountGreaterThan",
+    "Param1": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 3,
+        "Y": 14
+      }
+    ],
+    "Param4": [
+      1
+    ],
+    "SceneActionGroupIdLst": [
+      29014604
+    ]
+  },
+  {
+    "ID": 29014605,
+    "TriggerType": "BattleEventTriggerType_BattleTurnStart",
+    "Param1": [
+      4
+    ],
+    "SceneActionGroupIdLst": [
+      29014605
+    ]
+  },
+  {
+    "ID": 29014606,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      29014606
+    ]
+  },
+  {
+    "ID": 29014607,
+    "TriggerType": "BattleEventTriggerType_Delay",
+    "SceneActionGroupIdLst": [
+      29014607
+    ]
+  }
+]
