@@ -152,8 +152,16 @@ def cmd_status(args) -> int:
         a_dir = assets_platform_dir(args.out, plat, env=env)
         if a_dir.is_dir():
             has_assets = True
-            n_files = sum(1 for f in a_dir.rglob("*") if f.is_file())
-            console.print(f"  {assets_root_name}/{plat}: {n_files} 个文件 -> {a_dir}")
+            counts = []
+            for sub in ("Bundle", "Video", "Audio", "Cri"):
+                sd = a_dir / sub
+                if sd.is_dir():
+                    c = sum(1 for f in sd.iterdir() if f.is_file())
+                    if c:
+                        counts.append(f"{sub}={c}")
+            total_f = sum(1 for f in a_dir.rglob("*") if f.is_file())
+            detail = f" ({', '.join(counts)})" if counts else ""
+            console.print(f"  {assets_root_name}/{plat}: {total_f} 个文件{detail} -> {a_dir}")
     if not has_assets:
         console.print(f"  {assets_root_name}: (无)")
     return 0

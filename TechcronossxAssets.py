@@ -40,6 +40,116 @@ from TechcronossxCommon import (
 )
 from UnityCatalogReader import UnityCatalogReader
 
+# 资产分类子目录：普通 Unity AssetBundle 与 CRI 音视频分开放置
+BUNDLE_SUBDIR = "Bundle"
+VIDEO_SUBDIR = "Video"
+AUDIO_SUBDIR = "Audio"
+CRI_FALLBACK_SUBDIR = "Cri"
+CRI_CANDIDATE_LAYOUTS: Tuple[Tuple[str, str], ...] = (
+    (VIDEO_SUBDIR, ".usm"),
+    (AUDIO_SUBDIR, ".acb"),
+    (AUDIO_SUBDIR, ".awb"),
+    (AUDIO_SUBDIR, ".acf"),
+    (CRI_FALLBACK_SUBDIR, ""),
+)
+
+
+def classify_cri_file(path: Path) -> Tuple[str, str]:
+    """根据文件魔数区分 CRI 音视频类型，返回 (目标子目录, 推荐扩展名)。"""
+    try:
+        with open(path, "rb") as f:
+            head = f.read(4096)
+    except OSError:
+        return CRI_FALLBACK_SUBDIR, ""
+
+    magic = head[:4]
+    if magic == b"CRID":
+        return VIDEO_SUBDIR, ".usm"
+    if magic == b"AFS2":
+        return AUDIO_SUBDIR, ".awb"
+    if magic == b"@UTF":
+        # CRI Atom CueSheet 包含 CueTable -> .acb；否则为全局配置 .acf
+        if b"CueTable" in head:
+            return AUDIO_SUBDIR, ".acb"
+        return AUDIO_SUBDIR, ".acf"
+    return CRI_FALLBACK_SUBDIR, ""
+
+
+def _resolve_existing_entry_path(
+    out_dir: Path,
+    entry: Dict[str, Any],
+    rec: Dict[str, Any],
+) -> Optional[Path]:
+    """定位某条资源在本地分类目录中是否已存在。"""
+    rel = rec.get("rel_path")
+    if rel:
+        p = out_dir / rel
+        if p.is_file():
+            return p
+
+    name = entry["name"]
+    if entry["kind"] == "bundle":
+        p = out_dir / BUNDLE_SUBDIR / name
+        return p if p.is_file() else None
+
+    for subdir, ext in CRI_CANDIDATE_LAYOUTS:
+        p = out_dir / subdir / f"{name}{ext}"
+        if p.is_file():
+            return p
+    return None
+
+
+def _migrate_legacy_flat_files(
+    out_dir: Path,
+    entries_all: List[Dict[str, Any]],
+    files_state: Dict[str, Dict[str, Any]],
+) -> int:
+    """将早期平铺在 Assets/<platform>/ 根目录的旧文件原地归类迁移到 Bundle/Video/Audio，避免重复下载。"""
+    entry_by_name = {e["name"]: e for e in entries_all}
+    moved = 0
+    for p in list(out_dir.iterdir()):
+        if not p.is_file():
+            continue
+        name = p.name
+        entry = entry_by_name.get(name)
+        if entry is None:
+            # 跳过 catalog_*.bin/.hash 与 assets_*.json 等元数据文件
+            if name.endswith(".bundle"):
+                dest = out_dir / BUNDLE_SUBDIR / name
+            elif p.suffix == "" and len(name) == 32:
+                subdir, ext = classify_cri_file(p)
+                dest = out_dir / subdir / f"{name}{ext}"
+            else:
+                continue
+        elif entry["kind"] == "bundle":
+            dest = out_dir / BUNDLE_SUBDIR / name
+        else:
+            subdir, ext = classify_cri_file(p)
+            dest = out_dir / subdir / f"{name}{ext}"
+
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        os.replace(p, dest)
+        moved += 1
+        rel_path = dest.relative_to(out_dir).as_posix()
+        rec = dict(files_state.get(name) or {})
+        if entry is not None:
+            rec.update(
+                {
+                    "kind": entry["kind"],
+                    "bundle_name": entry["bundle_name"],
+                    "hash": entry["hash"],
+                    "size": entry["size"] or dest.stat().st_size,
+                }
+            )
+        rec["rel_path"] = rel_path
+        files_state[name] = rec
+
+    if moved:
+        console.print(
+            f"[cyan]已原地归类迁移旧平铺文件[/cyan] {moved} 个 -> Bundle / Video / Audio（零重下）"
+        )
+    return moved
+
 
 def _build_session(proxy: Optional[str] = None) -> requests.Session:
     sess = requests.Session()
@@ -47,6 +157,56 @@ def _build_session(proxy: Optional[str] = None) -> requests.Session:
     if proxy:
         sess.proxies.update({"http": proxy, "https": proxy})
     return sess
+
+
+def _download_entry(
+    sess: requests.Session,
+    out_dir: Path,
+    entry: Dict[str, Any],
+    retries: int = DEFAULT_RETRIES,
+    verify_bundle: bool = False,
+) -> Tuple[bool, int, str]:
+    """流式原子下载单条资产，并按类型/魔数归类落盘到 Bundle/Video/Audio，返回 (成功, 字节数, 相对路径)。"""
+    name = entry["name"]
+    kind = entry["kind"]
+    expected_size = int(entry.get("size") or 0)
+    tmp = out_dir / f".{name}.tmp"
+
+    for attempt in range(1, max(1, retries) + 1):
+        try:
+            got = 0
+            with sess.get(entry["url"], stream=True, timeout=(15, 120)) as resp:
+                resp.raise_for_status()
+                declared = int(resp.headers.get("Content-Length", "0") or 0)
+                with open(tmp, "wb") as f:
+                    for chunk in resp.iter_content(chunk_size=256 * 1024):
+                        if chunk:
+                            f.write(chunk)
+                            got += len(chunk)
+            if declared and got != declared:
+                raise RuntimeError(f"传输不完整 {got} != {declared}")
+            if expected_size and got != expected_size:
+                raise RuntimeError(f"大小不匹配 {got} != {expected_size}")
+
+            if kind == "bundle":
+                if verify_bundle and not is_unity_bundle_file(tmp):
+                    raise RuntimeError("非标准 UnityFS 资源包头")
+                dest = out_dir / BUNDLE_SUBDIR / name
+            else:
+                subdir, ext = classify_cri_file(tmp)
+                dest = out_dir / subdir / f"{name}{ext}"
+
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            os.replace(tmp, dest)
+            return True, got, dest.relative_to(out_dir).as_posix()
+        except Exception as exc:  # noqa: BLE001
+            if tmp.exists():
+                tmp.unlink(missing_ok=True)
+            if attempt >= retries:
+                console.print(f"[yellow]⚠ 下载失败 {name}: {exc}[/yellow]")
+            else:
+                time.sleep(0.6 * attempt)
+    return False, 0, ""
 
 
 def _download_file(
@@ -207,6 +367,9 @@ def sync_assets(
     state = {} if force else load_json_file(state_path)
     files_state: Dict[str, Dict[str, Any]] = dict(state.get("files") or {})
 
+    # 先自动把早期平铺在根目录的资源原地归类迁移到 Bundle/Video/Audio
+    _migrate_legacy_flat_files(out_dir, entries_all, files_state)
+
     # 识别同逻辑 bundle_name 已换新 hash 的旧文件，下载完后自动清理
     latest_by_bname: Dict[str, str] = {
         e["bundle_name"]: e["name"] for e in entries_all if e.get("bundle_name")
@@ -215,10 +378,11 @@ def sync_assets(
     targets: List[Dict[str, Any]] = []
     skipped = 0
     for e in entries:
-        dest = out_dir / e["name"]
-        if not force and dest.is_file():
-            size_ok = not e["size"] or dest.stat().st_size == e["size"]
-            bundle_ok = (not verify) or e["kind"] != "bundle" or is_unity_bundle_file(dest)
+        rec = files_state.get(e["name"]) or {}
+        existing = None if force else _resolve_existing_entry_path(out_dir, e, rec)
+        if existing is not None:
+            size_ok = not e["size"] or existing.stat().st_size == e["size"]
+            bundle_ok = (not verify) or e["kind"] != "bundle" or is_unity_bundle_file(existing)
             if size_ok and bundle_ok:
                 skipped += 1
                 files_state[e["name"]] = {
@@ -226,6 +390,7 @@ def sync_assets(
                     "bundle_name": e["bundle_name"],
                     "hash": e["hash"],
                     "size": e["size"],
+                    "rel_path": existing.relative_to(out_dir).as_posix(),
                 }
                 continue
         targets.append(e)
@@ -265,21 +430,20 @@ def sync_assets(
                 total=total_bytes if total_bytes > 0 else len(targets),
             )
 
-            def _worker(entry: Dict[str, Any]) -> Tuple[Dict[str, Any], bool, int]:
-                success, got = _download_file(
+            def _worker(entry: Dict[str, Any]) -> Tuple[Dict[str, Any], bool, int, str]:
+                success, got, rel_path = _download_entry(
                     _get_sess(),
-                    entry["url"],
-                    out_dir / entry["name"],
-                    expected_size=entry["size"],
+                    out_dir,
+                    entry,
                     retries=retries,
                     verify_bundle=verify,
                 )
-                return entry, success, got
+                return entry, success, got, rel_path
 
             with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
                 futs = [pool.submit(_worker, e) for e in targets]
                 for fut in as_completed(futs):
-                    entry, success, got = fut.result()
+                    entry, success, got, rel_path = fut.result()
                     with lock:
                         if success:
                             ok += 1
@@ -288,6 +452,7 @@ def sync_assets(
                                 "bundle_name": entry["bundle_name"],
                                 "hash": entry["hash"],
                                 "size": entry["size"] or got,
+                                "rel_path": rel_path,
                             }
                         else:
                             fail += 1
@@ -300,10 +465,18 @@ def sync_assets(
             rec = files_state.get(old_name) or {}
             bname = rec.get("bundle_name")
             if bname and bname in latest_by_bname and latest_by_bname[bname] != old_name:
-                old_p = out_dir / old_name
-                if old_p.is_file():
-                    old_p.unlink(missing_ok=True)
-                    cleaned += 1
+                candidates = []
+                if rec.get("rel_path"):
+                    candidates.append(out_dir / rec["rel_path"])
+                candidates.append(out_dir / old_name)
+                candidates.append(out_dir / BUNDLE_SUBDIR / old_name)
+                for subdir, ext in CRI_CANDIDATE_LAYOUTS:
+                    candidates.append(out_dir / subdir / f"{old_name}{ext}")
+                for old_p in candidates:
+                    if old_p.is_file():
+                        old_p.unlink(missing_ok=True)
+                        cleaned += 1
+                        break
                 files_state.pop(old_name, None)
 
     save_json_file(
